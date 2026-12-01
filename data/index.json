@@ -1330,7 +1330,7 @@
     "id": "se-80",
     "setIdJa": "se",
     "nameJa": "カイオーガ",
-    "nameEn": "",
+    "nameEn": "Kyogre",
     "supertype": "Pokémon",
     "subtypes": [
       "Basic"
@@ -1340,8 +1340,8 @@
     ],
     "regulationMark": "J",
     "imageJa": "images/sets/se/jp/80.jpg",
-    "imageEn": null,
-    "enAvailable": false
+    "imageEn": "images/sets/megapromos/117.jpg",
+    "enAvailable": true
   },
   {
     "id": "se-81",
@@ -1594,7 +1594,7 @@
     "id": "se-95",
     "setIdJa": "se",
     "nameJa": "メガレックウザex",
-    "nameEn": "",
+    "nameEn": "Mega Rayquaza ex",
     "supertype": "Pokémon",
     "subtypes": [
       "Stage 1",
@@ -1606,8 +1606,8 @@
     ],
     "regulationMark": "J",
     "imageJa": "images/sets/se/jp/95.jpg",
-    "imageEn": null,
-    "enAvailable": false
+    "imageEn": "images/sets/megapromos/118.jpg",
+    "enAvailable": true
   },
   {
     "id": "se-96",

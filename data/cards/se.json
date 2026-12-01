@@ -4290,11 +4290,11 @@
     {
         "id": "se-80",
         "setIdJa": "se",
-        "setIdEn": "",
+        "setIdEn": "mep",
         "numberJa": "080/076",
-        "numberEn": "",
+        "numberEn": "117/200",
         "nameJa": "カイオーガ",
-        "nameEn": "",
+        "nameEn": "Kyogre",
         "supertype": "Pokémon",
         "subtypes": [
             "Basic"
@@ -4308,7 +4308,7 @@
         "attacks": [
             {
                 "nameJa": "たきのぼり",
-                "nameEn": "",
+                "nameEn": "Waterfall",
                 "cost": [
                     "Water",
                     "Colorless"
@@ -4320,7 +4320,7 @@
             },
             {
                 "nameJa": "あらぶるうず",
-                "nameEn": "",
+                "nameEn": "Brutal Whirlpool",
                 "cost": [
                     "Water",
                     "Water",
@@ -4329,7 +4329,7 @@
                 "convertedEnergyCost": 3,
                 "damage": "100",
                 "textJa": "名前に「伝説」とつくスタジアムが場に出ているなら、相手のベンチポケモン全員にも、それぞれ50ダメージ。[ベンチは弱点・抵抗力を計算しない。]",
-                "textEn": null
+                "textEn": "If a Stadium that has 'Legendary' in its name is in play, this attack also does 50 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
             }
         ],
         "weaknesses": [
@@ -4351,8 +4351,8 @@
         "artist": "Nurikabe",
         "nationalPokedexNumber": 382,
         "imageJa": "images/sets/se/jp/80.jpg",
-        "imageEn": null,
-        "enAvailable": false
+        "imageEn": "images/sets/megapromos/117.jpg",
+        "enAvailable": true
     },
     {
         "id": "se-81",
@@ -5230,11 +5230,11 @@
     {
         "id": "se-95",
         "setIdJa": "se",
-        "setIdEn": "",
+        "setIdEn": "mep",
         "numberJa": "095/076",
-        "numberEn": "",
+        "numberEn": "118/200",
         "nameJa": "メガレックウザex",
-        "nameEn": "",
+        "nameEn": "Mega Rayquaza ex",
         "supertype": "Pokémon",
         "subtypes": [
             "Stage 1",
@@ -5249,15 +5249,15 @@
         "abilities": [
             {
                 "nameJa": "はしゃのほうこう",
-                "nameEn": "",
+                "nameEn": "Ruler's Roar",
                 "textJa": "自分の番に、このカードを手札からベンチに出したとき、1回使える。自分の山札を上から4枚見て、その中から基本エネルギーを1枚選び、このポケモンにつける。残りのカードはウラにして切り、山札の下にもどす。",
-                "textEn": null
+                "textEn": "Once during your turn, when you play this Pokémon from your hand onto your Bench, you may use this Ability. Look at the top 4 cards of your deck and attach a Basic Energy card you find there to this Pokémon. Shuffle the other cards and put them on the bottom of your deck."
             }
         ],
         "attacks": [
             {
                 "nameJa": "ストームエメラルダ",
-                "nameEn": "",
+                "nameEn": "Storm Emerald",
                 "cost": [
                     "Fire",
                     "Lightning",
@@ -5266,7 +5266,7 @@
                 "convertedEnergyCost": 3,
                 "damage": "50×",
                 "textJa": "自分のポケモン全員についている〈草〉エネルギーと〈雷〉エネルギーの数×50ダメージ。",
-                "textEn": null
+                "textEn": "This attack does 50 damage for each Fire Energy and each Lightning Energy attached to all of your Pokémon."
             }
         ],
         "weaknesses": [
@@ -5287,15 +5287,15 @@
             "Colorless"
         ],
         "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。メガシンカexルール: メガシンカexをきぜつしたとき、相手はサイドを3枚とる。",
-        "textEn": null,
+        "textEn": "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards.",
         "regulationMark": "J",
         "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "5ban Graphics",
         "nationalPokedexNumber": 384,
         "imageJa": "images/sets/se/jp/95.jpg",
-        "imageEn": null,
-        "enAvailable": false
+        "imageEn": "images/sets/megapromos/118.jpg",
+        "enAvailable": true
     },
     {
         "id": "se-96",
