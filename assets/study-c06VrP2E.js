@@ -1,4 +1,4 @@
-import{r as t,u as B,j as e,S as P,c as T}from"./SiteNav-BOAyos7E.js";
+﻿import{r as t,u as B,j as e,S as P,c as T}from"./SiteNav-BOAyos7E.js";
 function D(j){const c=[...j];for(let l=c.length-1;l>0;l--){const f=Math.floor(Math.random()*(l+1));[c[l],c[f]]=[c[f],c[l]]}return c}
 function X(){
   const cv=document.createElement('canvas');
@@ -114,7 +114,7 @@ function W(){
   const progress=totalCards>0?(correct/totalCards)*100:0;
 
   return e.jsxs("div",{className:"study-page",children:[
-    e.jsx(P,{links:[{href:"/cardsearch.html",label:"カード検索"},{href:"/study.html",label:"カード勉強",active:true},{href:"/quiz.html",label:"クイズ"},{href:"/favorites.html",label:"気に入りカード"},{href:"/vocablist.html",label:"日英単語リスト"}]}),
+    e.jsx(P,{links:[{href:"/cardsearch.html",label:"カード検索"},{href:"/study.html",label:"カード勉強",active:true},{href:"/favorites.html",label:"気に入りカード"},{href:"/vocablist.html",label:"日英単語リスト"}]}),
     e.jsx("div",{className:"study-progress-bar",role:"progressbar","aria-valuenow":correct,"aria-valuemax":totalCards,children:e.jsx("div",{className:"study-progress-bar-fill",style:{width:`${progress}%`}})}),
     showSummary
       ?e.jsx("main",{className:"study-main",children:
