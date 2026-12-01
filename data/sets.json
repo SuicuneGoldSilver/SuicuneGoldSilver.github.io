@@ -1,5 +1,15 @@
 [
   {
+    "id": "se",
+    "language": "ja",
+    "name": "ストームエメラルダ",
+    "series": "Scarlet & Violet",
+    "releaseDate": "2026-10-10",
+    "printedTotal": 76,
+    "regulationMark": "J",
+    "logo": "images/sets/se/logo.png"
+  },
+  {
     "id": "tc30",
     "language": "ja",
     "name": "30周年記念セット",

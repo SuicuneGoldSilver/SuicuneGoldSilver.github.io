@@ -1,0 +1,5971 @@
+[
+    {
+        "id": "se-1",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "001/076",
+        "numberEn": "001/103",
+        "nameJa": "ヘラクロス",
+        "nameEn": "Heracross",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Grass"
+        ],
+        "hp": 130,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "スパイクドロー",
+                "nameEn": "Spike Draw",
+                "cost": [
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "20",
+                "textJa": "自分の山札を2枚引く。",
+                "textEn": "Draw 2 cards."
+            },
+            {
+                "nameJa": "10まんばりき",
+                "nameEn": "High Horsepower",
+                "cost": [
+                    "Grass",
+                    "Grass",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "130",
+                "textJa": "このポケモンにも30ダメージ。",
+                "textEn": "This Pokémon also does 30 damage to itself."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Satoshi Ito",
+        "nationalPokedexNumber": 214,
+        "imageJa": "images/sets/se/jp/1.jpg",
+        "imageEn": "images/sets/se/en/1.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-2",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "002/076",
+        "numberEn": "002/103",
+        "nameJa": "アメタマ",
+        "nameEn": "Surskit",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Grass"
+        ],
+        "hp": 50,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "ふえる",
+                "nameEn": "Multiply",
+                "cost": [
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "",
+                "textJa": "自分の山札からアメタマを2枚まで選び、ベンチに出す。そして山札を切る。",
+                "textEn": "Search your deck for up to 2 Surskit and put them onto your Bench. Then, shuffle your deck."
+            },
+            {
+                "nameJa": "むしくい",
+                "nameEn": "Bug Bite",
+                "cost": [
+                    "Grass"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "10",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Gemi",
+        "nationalPokedexNumber": 283,
+        "imageJa": "images/sets/se/jp/2.jpg",
+        "imageEn": "images/sets/se/en/2.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-3",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "003/076",
+        "numberEn": "003/103",
+        "nameJa": "アメモース",
+        "nameEn": "Masquerain",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Grass"
+        ],
+        "hp": 110,
+        "evolvesFrom": "アメタマ",
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "こわいもよう",
+                "nameEn": "Frightening Pattern",
+                "cost": [
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "30",
+                "textJa": "次の相手の番、相手のバトルポケモンはワザを使えない。",
+                "textEn": "During your opponent's next turn, the Defending Pokémon can't use attacks."
+            },
+            {
+                "nameJa": "バグパニック",
+                "nameEn": "Bug Out",
+                "cost": [
+                    "Grass"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "50×",
+                "textJa": "自分の山札を下から7枚オモテにして、その中にある、ワザ「バグパニック」を持つポケモンの枚数×50ダメージ。オモテにしたポケモンは山札にもどして切る。残りのカードはトラッシュする。",
+                "textEn": "Reveal the bottom 7 cards of your deck, and this attack does 50 damage for each Pokémon you find there that has the Bug Out attack. Then, shuffle any revealed Pokémon back into your deck. Discard the other cards."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Kazumasa Yasukuni",
+        "nationalPokedexNumber": 284,
+        "imageJa": "images/sets/se/jp/3.jpg",
+        "imageEn": "images/sets/se/en/3.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-4",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "004/076",
+        "numberEn": "004/103",
+        "nameJa": "サボネア",
+        "nameEn": "Cacnea",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Grass"
+        ],
+        "hp": 70,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "はねとばす",
+                "nameEn": "Knock Away",
+                "cost": [
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "10+",
+                "textJa": "コインを1回投げオモテなら、10ダメージ追加。",
+                "textEn": "Flip a coin. If heads, this attack does 10 more damage."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Minato",
+        "nationalPokedexNumber": 331,
+        "imageJa": "images/sets/se/jp/4.jpg",
+        "imageEn": "images/sets/se/en/4.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-5",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "005/076",
+        "numberEn": "005/103",
+        "nameJa": "ノクタス",
+        "nameEn": "Cacturne",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Grass"
+        ],
+        "hp": 130,
+        "evolvesFrom": "サボネア",
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "ちょくげきだん",
+                "nameEn": "Linear Attack",
+                "cost": [
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "30",
+                "textJa": "相手のどこにでもいるポケモン1匹に、30ダメージ。〔ベンチポケモンに対しての弱点・抵抗力は計算しない。〕",
+                "textEn": "This attack does 30 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+            },
+            {
+                "nameJa": "パニッシュニードル",
+                "nameEn": "Punishing Needles",
+                "cost": [
+                    "Grass"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "10+",
+                "textJa": "相手の場にいる特性を持つポケモンの枚数×50ダメージ追加。",
+                "textEn": "This attack does 50 more damage for each of your opponent's Pokémon in play that has an Ability."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Rare",
+        "rarityJa": "R",
+        "artist": "okayamatakatoshi",
+        "nationalPokedexNumber": 332,
+        "imageJa": "images/sets/se/jp/5.jpg",
+        "imageEn": "images/sets/se/en/5.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-6",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "006/076",
+        "numberEn": "006/103",
+        "nameJa": "ミツハニー",
+        "nameEn": "Combee",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Grass"
+        ],
+        "hp": 50,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "ぱっときえる",
+                "nameEn": "Fade Out",
+                "cost": [
+                    "Grass"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "10",
+                "textJa": "このポケモンと、ついているすべてのカードを、手札にもどす。",
+                "textEn": "Put this Pokémon and all attached cards into your hand."
+            },
+            {
+                "nameJa": "バグパニック",
+                "nameEn": "Bug Out",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "50×",
+                "textJa": "自分の山札を下から7枚オモテにして、その中にある、ワザ「バグパニック」を持つポケモンの枚数×50ダメージ。オモテにしたポケモンは山札にもどして切る。残りのカードはトラッシュする。",
+                "textEn": "Reveal the bottom 7 cards of your deck, and this attack does 50 damage for each Pokémon you find there that has the Bug Out attack. Then, shuffle any revealed Pokémon back into your deck. Discard the other cards."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "nisimono",
+        "nationalPokedexNumber": 415,
+        "imageJa": "images/sets/se/jp/6.jpg",
+        "imageEn": "images/sets/se/en/6.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-7",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "007/076",
+        "numberEn": "007/103",
+        "nameJa": "ビークイン",
+        "nameEn": "Vespiquen",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Grass"
+        ],
+        "hp": 120,
+        "evolvesFrom": "ミツハニー",
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "つきさす",
+                "nameEn": "Pierce",
+                "cost": [
+                    "Grass"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "40",
+                "textJa": null,
+                "textEn": null
+            },
+            {
+                "nameJa": "クリーンヒット",
+                "nameEn": "Clean Hit",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "80+",
+                "textJa": "相手のバトルポケモンが進化ポケモンなら、80ダメージ追加。",
+                "textEn": "If your opponent's Active Pokémon is an Evolution Pokémon, this attack does 80 more damage."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Masako Tomii",
+        "nationalPokedexNumber": 416,
+        "imageJa": "images/sets/se/jp/7.jpg",
+        "imageEn": "images/sets/se/en/7.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-8",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "008/076",
+        "numberEn": "010/103",
+        "nameJa": "コソクムシ",
+        "nameEn": "Wimpod",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Grass"
+        ],
+        "hp": 70,
+        "evolvesFrom": null,
+        "abilities": [
+            {
+                "nameJa": "よわこし",
+                "nameEn": "Punk Out",
+                "textJa": "相手の場に「ポケモンex」がいるなら、このポケモンはにげるためのエネルギーが、すべてなくなる。",
+                "textEn": "If your opponent has any Pokémon ex in play, this Pokémon has no Retreat Cost."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ぶつかる",
+                "nameEn": "Ram",
+                "cost": [
+                    "Grass"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "10",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Jerky",
+        "nationalPokedexNumber": 67,
+        "imageJa": "images/sets/se/jp/8.jpg",
+        "imageEn": "images/sets/se/en/10.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-9",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "009/076",
+        "numberEn": "011/103",
+        "nameJa": "メガグソクムシャex",
+        "nameEn": "Mega Golisopod ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1",
+            "MEGA",
+            "ex"
+        ],
+        "types": [
+            "Grass"
+        ],
+        "hp": 340,
+        "evolvesFrom": "コソクムシ",
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "とどめをさす",
+                "nameEn": "Finishing Blow",
+                "cost": [
+                    "Grass"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "60+",
+                "textJa": "相手のバトルポケモンにダメカンがのっているなら、100ダメージ追加。",
+                "textEn": "If your opponent's Active Pokémon already has any damage counters on it, this attack does 160 more damage."
+            },
+            {
+                "nameJa": "クワトロホールド",
+                "nameEn": "Quadruple Hold",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "160",
+                "textJa": "次の相手の番、このワザを受けたポケモンは、にげられない。",
+                "textEn": "During your opponent's next turn, the Defending Pokémon can't retreat."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。メガシンカexルール: メガシンカexをきぜつしたとき、相手はサイドを3枚とる。",
+        "textEn": "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Double Rare",
+        "rarityJa": "RR",
+        "artist": "5ban Graphics",
+        "nationalPokedexNumber": null,
+        "imageJa": "images/sets/se/jp/9.jpg",
+        "imageEn": "images/sets/se/en/11.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-10",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "010/076",
+        "numberEn": "018/103",
+        "nameJa": "ガーディ",
+        "nameEn": "Growlithe",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Fire"
+        ],
+        "hp": 80,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "ほえる",
+                "nameEn": "Roar",
+                "cost": [
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "",
+                "textJa": "相手のバトルポケモンをベンチポケモンと入れ替える。〔バトル場に出すポケモンは相手が選ぶ。〕",
+                "textEn": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)"
+            },
+            {
+                "nameJa": "うしろげり",
+                "nameEn": "Rear Kick",
+                "cost": [
+                    "Fire",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "50",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Teeziro",
+        "nationalPokedexNumber": 58,
+        "imageJa": "images/sets/se/jp/10.jpg",
+        "imageEn": "images/sets/se/en/18.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-11",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "011/076",
+        "numberEn": "019/103",
+        "nameJa": "ウインディ",
+        "nameEn": "Arcanine",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Fire"
+        ],
+        "hp": 150,
+        "evolvesFrom": "ガーディ",
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "はりきりファング",
+                "nameEn": "Fervent Fang",
+                "cost": [
+                    "Fire",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "90+",
+                "textJa": "相手のサイドの残り枚数が4枚以下なら、90ダメージ追加。",
+                "textEn": "If your opponent has 4 or fewer Prize cards remaining, this attack does 90 more damage."
+            },
+            {
+                "nameJa": "ヒートタックル",
+                "nameEn": "Heat Tackle",
+                "cost": [
+                    "Fire",
+                    "Fire",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 4,
+                "damage": "200",
+                "textJa": "このポケモンにも50ダメージ。",
+                "textEn": "This Pokémon also does 50 damage to itself."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Rare",
+        "rarityJa": "R",
+        "artist": "Felicia Chen",
+        "nationalPokedexNumber": 59,
+        "imageJa": "images/sets/se/jp/11.jpg",
+        "imageEn": "images/sets/se/en/19.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-12",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "012/076",
+        "numberEn": "020/103",
+        "nameJa": "ブーバー",
+        "nameEn": "Magmar",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Fire"
+        ],
+        "hp": 90,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "ちからをあつめる",
+                "nameEn": "Gather Strength",
+                "cost": [
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "",
+                "textJa": "自分の山札から基本エネルギーを2枚まで選び、相手に見せて、手札に加える。そして山札を切る。",
+                "textEn": "Search your deck for up to 2 Basic Energy cards, reveal them, and put them into your hand. Then, shuffle your deck."
+            },
+            {
+                "nameJa": "かえん",
+                "nameEn": "Combustion",
+                "cost": [
+                    "Fire",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "30",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "GOSSAN",
+        "nationalPokedexNumber": 126,
+        "imageJa": "images/sets/se/jp/12.jpg",
+        "imageEn": "images/sets/se/en/20.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-13",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "013/076",
+        "numberEn": "021/103",
+        "nameJa": "ブーバーン",
+        "nameEn": "Magmortar",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Fire"
+        ],
+        "hp": 140,
+        "evolvesFrom": "ブーバー",
+        "abilities": [
+            {
+                "nameJa": "バディブースト",
+                "nameEn": "Buddy Boost",
+                "textJa": "自分の番に1回使える。自分の手札から「基本 火エネルギー」と「基本 無エネルギー」をそれぞれ1枚まで選び、自分の「エレキブル」または「ブーバーン」に好きなようにつける。",
+                "textEn": "Once during your turn, you may use this Ability. Attach a Basic Fire Energy card, a Basic Lightning Energy card, or 1 of each from your hand to your Electivire and Magmortar in any way you like."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ヒートスタンプ",
+                "nameEn": "Heat Crash",
+                "cost": [
+                    "Fire",
+                    "Fire",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "80",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "Ryuta Fuse",
+        "nationalPokedexNumber": 467,
+        "imageJa": "images/sets/se/jp/13.jpg",
+        "imageEn": "images/sets/se/en/21.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-14",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "014/076",
+        "numberEn": "022/103",
+        "nameJa": "コータス",
+        "nameEn": "Torkoal",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Fire"
+        ],
+        "hp": 130,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "やきこがす",
+                "nameEn": "Searing Flame",
+                "cost": [
+                    "Fire",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "30",
+                "textJa": "相手のバトルポケモンをやけどにする。",
+                "textEn": "Your opponent's Active Pokémon is now Burned."
+            },
+            {
+                "nameJa": "かえんばく",
+                "nameEn": "Combustion Blast",
+                "cost": [
+                    "Fire",
+                    "Fire",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "120",
+                "textJa": "次の自分の番、このポケモンは「かえんばく」が使えない。",
+                "textEn": "During your next turn, this Pokémon can't use Combustion Blast."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Tonji Matsuno",
+        "nationalPokedexNumber": 324,
+        "imageJa": "images/sets/se/jp/14.jpg",
+        "imageEn": "images/sets/se/en/22.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-15",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "015/076",
+        "numberEn": "023/103",
+        "nameJa": "ヒートロトムex",
+        "nameEn": "Heat Rotom ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic",
+            "ex"
+        ],
+        "types": [
+            "Fire"
+        ],
+        "hp": 190,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "さいかねつ",
+                "nameEn": "Rewarm",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "30×",
+                "textJa": "自分のトラッシュにある「基本 火エネルギー」をすべて相手に見せて、その枚数×30ダメージ。その後、見せたエネルギーを山札にもどして切る。",
+                "textEn": "This attack does 30 damage for each Basic Fire Energy card in your discard pile. Then, shuffle those cards into your deck."
+            },
+            {
+                "nameJa": "ストロングフレア",
+                "nameEn": "Strong Flare",
+                "cost": [
+                    "Fire",
+                    "Fire",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "170",
+                "textJa": "このポケモンについているエネルギーを2個選び、トラッシュする。",
+                "textEn": "Discard 2 Energy from this Pokémon."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。",
+        "textEn": "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Double Rare",
+        "rarityJa": "RR",
+        "artist": "5ban Graphics",
+        "nationalPokedexNumber": 479,
+        "imageJa": "images/sets/se/jp/15.jpg",
+        "imageEn": "images/sets/se/en/23.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-16",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "016/076",
+        "numberEn": "024/103",
+        "nameJa": "クイタラン",
+        "nameEn": "Heatmor",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Fire"
+        ],
+        "hp": 110,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "はかいび",
+                "nameEn": "Destructive Flame",
+                "cost": [
+                    "Fire"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "30",
+                "textJa": "コインを1回投げオモテなら、相手のバトルポケモンについているエネルギーを1個選び、トラッシュする。",
+                "textEn": "Flip a coin. If heads, discard an Energy from your opponent's Active Pokémon."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Takeshi Nakamura",
+        "nationalPokedexNumber": 631,
+        "imageJa": "images/sets/se/jp/16.jpg",
+        "imageEn": "images/sets/se/en/24.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-17",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "017/076",
+        "numberEn": "025/103",
+        "nameJa": "マンタイン",
+        "nameEn": "Mantine",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Water"
+        ],
+        "hp": 110,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "なみをおこす",
+                "nameEn": "Make Waves",
+                "cost": [
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "",
+                "textJa": "おたがいのプレイヤーは、それぞれ手札をすべて山札にもどして切る。その後、それぞれ山札を4枚引く。",
+                "textEn": "Each player shuffles their hand into their deck and draws 4 cards."
+            },
+            {
+                "nameJa": "バブルドレイン",
+                "nameEn": "Bubble Drain",
+                "cost": [
+                    "Water",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "30",
+                "textJa": "このポケモンのHPを「30」かいふくする。",
+                "textEn": "Heal 30 damage from this Pokémon."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "kodama",
+        "nationalPokedexNumber": 226,
+        "imageJa": "images/sets/se/jp/17.jpg",
+        "imageEn": "images/sets/se/en/25.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-18",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "018/076",
+        "numberEn": "026/103",
+        "nameJa": "カイオーガ",
+        "nameEn": "Kyogre",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Water"
+        ],
+        "hp": 150,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "たきのぼり",
+                "nameEn": "Waterfall",
+                "cost": [
+                    "Water",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "40",
+                "textJa": null,
+                "textEn": null
+            },
+            {
+                "nameJa": "あらぶるうず",
+                "nameEn": "Brutal Whirlpool",
+                "cost": [
+                    "Water",
+                    "Water",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "100",
+                "textJa": "名前に「伝説」とつくスタジアムが場に出ているなら、相手のベンチポケモン全員に、それぞれ50ダメージ。〔ベンチには弱点・抵抗力を計算しない。〕",
+                "textEn": "If a Stadium that has \"Legendary\" in its name is in play, this attack also does 50 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Rare",
+        "rarityJa": "R",
+        "artist": "Anderson",
+        "nationalPokedexNumber": 382,
+        "imageJa": "images/sets/se/jp/18.jpg",
+        "imageEn": "images/sets/se/en/26.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-19",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "019/076",
+        "numberEn": "027/103",
+        "nameJa": "プルリル",
+        "nameEn": "Frillish",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Water"
+        ],
+        "hp": 80,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "ひっかける",
+                "nameEn": "Hook",
+                "cost": [
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "10",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Mousho",
+        "nationalPokedexNumber": 592,
+        "imageJa": "images/sets/se/jp/19.jpg",
+        "imageEn": "images/sets/se/en/27.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-20",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "020/076",
+        "numberEn": "028/103",
+        "nameJa": "ブルンゲル",
+        "nameEn": "Jellicent",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Water"
+        ],
+        "hp": 120,
+        "evolvesFrom": "プルリル",
+        "abilities": [
+            {
+                "nameJa": "しんかいドロー",
+                "nameEn": "Deep Sea Draw",
+                "textJa": "自分の番に1回使える。自分の山札を1枚引く。その後、のぞむなら、自分の手札を1枚選び、山札の下にもどす。",
+                "textEn": "Once during your turn, you may use this Ability. Draw a card. If you do, you may put a card from your hand on the bottom of your deck."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ひっぱたく",
+                "nameEn": "Gentle Slap",
+                "cost": [
+                    "Water",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "100",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "Nurikabe",
+        "nationalPokedexNumber": 593,
+        "imageJa": "images/sets/se/jp/20.jpg",
+        "imageEn": "images/sets/se/en/28.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-21",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "021/076",
+        "numberEn": "029/103",
+        "nameJa": "ヨワシex",
+        "nameEn": "Wishiwashi ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic",
+            "ex"
+        ],
+        "types": [
+            "Water"
+        ],
+        "hp": 260,
+        "evolvesFrom": null,
+        "abilities": [
+            {
+                "nameJa": "オーシャンゲイン",
+                "nameEn": "Oceanic Gain",
+                "textJa": "このポケモンがバトル場にいるなら、自分の番に1回使える。このポケモンのHPを「50」回復する。",
+                "textEn": "Once during your turn, if this Pokémon is in the Active Spot, you may use this Ability. Heal 50 damage from this Pokémon."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ハイドロスプラッシュ",
+                "nameEn": "Hydro Splash",
+                "cost": [
+                    "Water",
+                    "Water",
+                    "Water",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 4,
+                "damage": "220",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。",
+        "textEn": "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Double Rare",
+        "rarityJa": "RR",
+        "artist": "5ban Graphics",
+        "nationalPokedexNumber": 746,
+        "imageJa": "images/sets/se/jp/21.jpg",
+        "imageEn": "images/sets/se/en/29.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-22",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "022/076",
+        "numberEn": "030/103",
+        "nameJa": "エレブー",
+        "nameEn": "Electabuzz",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Lightning"
+        ],
+        "hp": 90,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "なかまをよぶ",
+                "nameEn": "Call for Family",
+                "cost": [
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "",
+                "textJa": "自分の山札からたねポケモンを2枚まで選び、ベンチに出す。そして山札を切る。",
+                "textEn": "Search your deck for up to 2 Basic Pokémon and put them onto your Bench. Then, shuffle your deck."
+            },
+            {
+                "nameJa": "ずつき",
+                "nameEn": "Headbutt",
+                "cost": [
+                    "Lightning",
+                    "Lightning",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "60",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "kurumitsu",
+        "nationalPokedexNumber": 125,
+        "imageJa": "images/sets/se/jp/22.jpg",
+        "imageEn": "images/sets/se/en/30.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-23",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "023/076",
+        "numberEn": "031/103",
+        "nameJa": "エレキブル",
+        "nameEn": "Electivire",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Lightning"
+        ],
+        "hp": 140,
+        "evolvesFrom": "エレブー",
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "のしかかり",
+                "nameEn": "Body Slam",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "30",
+                "textJa": "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。",
+                "textEn": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+            },
+            {
+                "nameJa": "ボルテージハンマー",
+                "nameEn": "Voltaic Hammer",
+                "cost": [
+                    "Lightning",
+                    "Lightning",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 4,
+                "damage": "60×",
+                "textJa": "このポケモンについている基本エネルギーを好きなだけトラッシュし、その枚数×60ダメージ。",
+                "textEn": "Discard any amount of Basic Energy from this Pokémon, and this attack does 60 damage for each card you discarded in this way."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "hncl",
+        "nationalPokedexNumber": 466,
+        "imageJa": "images/sets/se/jp/23.jpg",
+        "imageEn": "images/sets/se/en/31.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-24",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "024/076",
+        "numberEn": "033/103",
+        "nameJa": "ライコウex",
+        "nameEn": "Raikou ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic",
+            "ex"
+        ],
+        "types": [
+            "Lightning"
+        ],
+        "hp": 200,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "いかずちをまとう",
+                "nameEn": "Thunder-Clad",
+                "cost": [
+                    "Lightning"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "",
+                "textJa": "このワザは、先攻プレイヤーの最初の番でも使える。自分の山札からエネルギーを1枚選び、このポケモンにつける。そして山札を切る。",
+                "textEn": "If you go first, you can use this attack during your first turn. Search your deck for an Energy card and attach it to this Pokémon. Then, shuffle your deck."
+            },
+            {
+                "nameJa": "パワーラッシュ",
+                "nameEn": "Power Rush",
+                "cost": [
+                    "Lightning",
+                    "Lightning",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "200",
+                "textJa": "コインを1回投げウラなら、次の自分の番、このポケモンはワザが使えない。",
+                "textEn": "Flip a coin. If tails, during your next turn, this Pokémon can't use attacks."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。",
+        "textEn": "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Double Rare",
+        "rarityJa": "RR",
+        "artist": "aky, CG.Works",
+        "nationalPokedexNumber": 243,
+        "imageJa": "images/sets/se/jp/24.jpg",
+        "imageEn": "images/sets/se/en/33.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-25",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "025/076",
+        "numberEn": "035/103",
+        "nameJa": "ボルトロス",
+        "nameEn": "Thundurus",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Lightning"
+        ],
+        "hp": 120,
+        "evolvesFrom": null,
+        "abilities": [
+            {
+                "nameJa": "けしんだんけつ",
+                "nameEn": "Incarnate Solidarity",
+                "textJa": "自分の場に「トルネロス」「ボルトロス」「ランドロス」「ラフトロス」がいるなら、このポケモンはワザを使うための★エネルギーが、すべてなくなる。",
+                "textEn": "If you have Tornadus, Thundurus, Landorus, and Enamorus in play, ignore all Colorless Energy in the costs of attacks used by this Pokémon."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "サンダーエッジ",
+                "nameEn": "Thunderous Edge",
+                "cost": [
+                    "Lightning",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "90",
+                "textJa": "このワザのダメージは、相手のバトルポケモンにかかっている効果を計算しない。",
+                "textEn": "This attack's damage isn't affected by any effects on your opponent's Active Pokémon."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "Takumi Wada",
+        "nationalPokedexNumber": 642,
+        "imageJa": "images/sets/se/jp/25.jpg",
+        "imageEn": "images/sets/se/en/35.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-26",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "026/076",
+        "numberEn": "036/103",
+        "nameJa": "バチンウニ",
+        "nameEn": "Pincurchin",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Lightning"
+        ],
+        "hp": 80,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "エナジークラッシュ",
+                "nameEn": "Energy Crush",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "20×",
+                "textJa": "相手のポケモン全員についているエネルギーの数×20ダメージ。",
+                "textEn": "This attack does 20 damage for each Energy attached to all of your opponent's Pokémon."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "OKUBO",
+        "nationalPokedexNumber": 871,
+        "imageJa": "images/sets/se/jp/26.jpg",
+        "imageEn": "images/sets/se/en/36.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-27",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "027/076",
+        "numberEn": "040/103",
+        "nameJa": "カイデン",
+        "nameEn": "Wattrel",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Lightning"
+        ],
+        "hp": 60,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "こうそくいどう",
+                "nameEn": "Agility",
+                "cost": [
+                    "Lightning"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "10",
+                "textJa": "コインを1回投げオモテなら、次の相手の番、このポケモンはワザのダメージや効果を受けない。",
+                "textEn": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from and effects of attacks done to this Pokémon."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Yukihiro Toda",
+        "nationalPokedexNumber": 940,
+        "imageJa": "images/sets/se/jp/27.jpg",
+        "imageEn": "images/sets/se/en/40.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-28",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "028/076",
+        "numberEn": "041/103",
+        "nameJa": "タイカイデン",
+        "nameEn": "Kilowattrel",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Lightning"
+        ],
+        "hp": 120,
+        "evolvesFrom": "カイデン",
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "しゅうげき",
+                "nameEn": "Raid",
+                "cost": [
+                    "Lightning"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "30+",
+                "textJa": "この番に、このポケモンが「カイデン」から進化していたなら、90ダメージ追加。",
+                "textEn": "If this Pokémon evolved from Wattrel during this turn, this attack does 90 more damage."
+            },
+            {
+                "nameJa": "スピードひこう",
+                "nameEn": "Speed Dive",
+                "cost": [
+                    "Lightning",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "70",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "OKACHEKE",
+        "nationalPokedexNumber": 941,
+        "imageJa": "images/sets/se/jp/28.jpg",
+        "imageEn": "images/sets/se/en/41.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-29",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "029/076",
+        "numberEn": "043/103",
+        "nameJa": "スリープ",
+        "nameEn": "Drowzee",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Psychic"
+        ],
+        "hp": 80,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "はたく",
+                "nameEn": "Pound",
+                "cost": [
+                    "Psychic"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "20",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Darkness",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Hachinana",
+        "nationalPokedexNumber": 96,
+        "imageJa": "images/sets/se/jp/29.jpg",
+        "imageEn": "images/sets/se/en/43.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-30",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "030/076",
+        "numberEn": "044/103",
+        "nameJa": "スリーパー",
+        "nameEn": "Hypno",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Psychic"
+        ],
+        "hp": 120,
+        "evolvesFrom": "スリープ",
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "マインドルーラー",
+                "nameEn": "Mind Ruler",
+                "cost": [
+                    "Psychic"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "20×",
+                "textJa": "相手の手札の枚数×20ダメージ。",
+                "textEn": "This attack does 20 damage for each card in your opponent's hand."
+            },
+            {
+                "nameJa": "さいみんはどう",
+                "nameEn": "Hypnoblast",
+                "cost": [
+                    "Psychic",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "50",
+                "textJa": "相手のバトルポケモンをねむりにする。",
+                "textEn": "Your opponent's Active Pokémon is now Asleep."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Darkness",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Yuta Kawazu",
+        "nationalPokedexNumber": 97,
+        "imageJa": "images/sets/se/jp/30.jpg",
+        "imageEn": "images/sets/se/en/44.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-31",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "031/076",
+        "numberEn": "045/103",
+        "nameJa": "ギラティナ",
+        "nameEn": "Giratina",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Psychic"
+        ],
+        "hp": 130,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "カオスクローラー",
+                "nameEn": "Chaos Crawler",
+                "cost": [
+                    "Psychic",
+                    "Psychic",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "120",
+                "textJa": "次の相手の番、このポケモンはワザのダメージを受けない。前の自分の番に、自分のポケモンが「カオスクローラー」を使っていたなら、このワザは使えない。",
+                "textEn": "During your opponent's next turn, prevent all damage from attacks done to this Pokémon. If 1 of your Pokémon used Chaos Crawler during your last turn, this attack can't be used."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Darkness",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Rare",
+        "rarityJa": "R",
+        "artist": "toriyufu",
+        "nationalPokedexNumber": 487,
+        "imageJa": "images/sets/se/jp/31.jpg",
+        "imageEn": "images/sets/se/en/45.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-32",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "032/076",
+        "numberEn": "046/103",
+        "nameJa": "ゴビット",
+        "nameEn": "Golett",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Psychic"
+        ],
+        "hp": 90,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "なぐる",
+                "nameEn": "Light Punch",
+                "cost": [
+                    "Psychic",
+                    "Psychic"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "50",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Darkness",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Hideki Ishikawa",
+        "nationalPokedexNumber": 622,
+        "imageJa": "images/sets/se/jp/32.jpg",
+        "imageEn": "images/sets/se/en/46.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-33",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "033/076",
+        "numberEn": "047/103",
+        "nameJa": "メガゴルーグex",
+        "nameEn": "Mega Golurk ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1",
+            "MEGA",
+            "ex"
+        ],
+        "types": [
+            "Psychic"
+        ],
+        "hp": 350,
+        "evolvesFrom": "ゴビット",
+        "abilities": [
+            {
+                "nameJa": "きどうせいげん",
+                "nameEn": "Restricted Activation",
+                "textJa": "自分の手札が10枚以上のときにしか、このポケモンはワザが使えない。",
+                "textEn": "This Pokémon can't use attacks unless you have 10 or more cards in your hand."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ゴライアスパンチ",
+                "nameEn": "Goliath's Punch",
+                "cost": [
+                    "Psychic",
+                    "Psychic"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "300",
+                "textJa": "このポケモンにも30ダメージ。",
+                "textEn": "This Pokémon also does 30 damage to itself."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Darkness",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。メガシンカexルール: メガシンカexをきぜつしたとき、相手はサイドを3枚とる。",
+        "textEn": "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Double Rare",
+        "rarityJa": "RR",
+        "artist": "5ban Graphics",
+        "nationalPokedexNumber": 623,
+        "imageJa": "images/sets/se/jp/33.jpg",
+        "imageEn": "images/sets/se/en/47.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-34",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "034/076",
+        "numberEn": "048/103",
+        "nameJa": "ラブトロス",
+        "nameEn": "Enamorus",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Psychic"
+        ],
+        "hp": 120,
+        "evolvesFrom": null,
+        "abilities": [
+            {
+                "nameJa": "けしんだんけつ",
+                "nameEn": "Incarnate Solidarity",
+                "textJa": "自分の場に「トルネロス」「ボルトロス」「ランドロス」「ラフトロス」がいるなら、このポケモンはワザを使うための★エネルギーが、すべてなくなる。",
+                "textEn": "If you have Tornadus, Thundurus, Landorus, and Enamorus in play, ignore all Colorless Energy in the costs of attacks used by this Pokémon."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ライジングハート",
+                "nameEn": "Rising Heart",
+                "cost": [
+                    "Psychic",
+                    "Psychic",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 4,
+                "damage": "100+",
+                "textJa": "相手のバトルポケモンが「ポケモンex」なら、100ダメージ追加。",
+                "textEn": "If your opponent's Active Pokémon is a Pokémon ex, this attack does 100 more damage."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Darkness",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "Anesaki Dynamic",
+        "nationalPokedexNumber": 905,
+        "imageJa": "images/sets/se/jp/34.jpg",
+        "imageEn": "images/sets/se/en/48.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-35",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "035/076",
+        "numberEn": "049/103",
+        "nameJa": "サンド",
+        "nameEn": "Sandshrew",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Fighting"
+        ],
+        "hp": 60,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "かくせい",
+                "nameEn": "Ascension",
+                "cost": [
+                    "Fighting"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "",
+                "textJa": "このポケモンから進化するカードを、自分の山札から1枚選び、このポケモンにのせて進化させる。そして山札を切る。",
+                "textEn": "Search your deck for a card that evolves from this Pokémon and put it onto this Pokémon to evolve it. Then, shuffle your deck."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Grass",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Izucch",
+        "nationalPokedexNumber": 27,
+        "imageJa": "images/sets/se/jp/35.jpg",
+        "imageEn": "images/sets/se/en/49.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-36",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "036/076",
+        "numberEn": "050/103",
+        "nameJa": "サンドパン",
+        "nameEn": "Sandslash",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Fighting"
+        ],
+        "hp": 110,
+        "evolvesFrom": "サンド",
+        "abilities": [
+            {
+                "nameJa": "はんげきばり",
+                "nameEn": "Counterattack Quills",
+                "textJa": "このポケモンが、バトル場で相手のポケモンからワザのダメージを受けたとき、ワザを使ったポケモンにダメカンを3個のせる。",
+                "textEn": "If this Pokémon is in the Active Spot and is damaged by an attack from your opponent's Pokémon (even if this Pokémon is Knocked Out), place 3 damage counters on the Attacking Pokémon."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "あなほりクロー",
+                "nameEn": "Digging Claw",
+                "cost": [
+                    "Fighting"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "60",
+                "textJa": "相手の山札を上から1枚トラッシュする。",
+                "textEn": "Discard the top card of your opponent's deck."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Grass",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "aoki",
+        "nationalPokedexNumber": 28,
+        "imageJa": "images/sets/se/jp/36.jpg",
+        "imageEn": "images/sets/se/en/50.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-37",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "037/076",
+        "numberEn": "051/103",
+        "nameJa": "イワーク",
+        "nameEn": "Onix",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Fighting"
+        ],
+        "hp": 120,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "ガードプレス",
+                "nameEn": "Guard Press",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "80",
+                "textJa": "次の相手の番、このポケモンが受けるワザのダメージは「-30」される。",
+                "textEn": "During your opponent's next turn, this Pokémon takes 30 less damage from attacks (after applying Weakness and Resistance)."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Grass",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Kedamahadaitai Yowarakai",
+        "nationalPokedexNumber": 95,
+        "imageJa": "images/sets/se/jp/37.jpg",
+        "imageEn": "images/sets/se/en/51.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-38",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "038/076",
+        "numberEn": "052/103",
+        "nameJa": "ハガネール",
+        "nameEn": "Steelix",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Fighting"
+        ],
+        "hp": 190,
+        "evolvesFrom": "イワーク",
+        "abilities": [
+            {
+                "nameJa": "こうみつどアーマー",
+                "nameEn": "High Density Armor",
+                "textJa": "このポケモンのHPがまんたんの状態なら、このポケモンが相手のポケモンから受けるワザのダメージは「-60」される。",
+                "textEn": "If this Pokémon has full HP, it takes 60 less damage from attacks from your opponent's Pokémon (after applying Weakness and Resistance)."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ハードスイング",
+                "nameEn": "Tough Swing",
+                "cost": [
+                    "Fighting",
+                    "Fighting",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 4,
+                "damage": "150",
+                "textJa": "このワザのダメージは抵抗力を計算しない。",
+                "textEn": "This attack's damage isn't affected by Resistance."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Grass",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "Shin Nagasawa",
+        "nationalPokedexNumber": 208,
+        "imageJa": "images/sets/se/jp/38.jpg",
+        "imageEn": "images/sets/se/en/52.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-39",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "039/076",
+        "numberEn": "053/103",
+        "nameJa": "グラードン",
+        "nameEn": "Groudon",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Fighting"
+        ],
+        "hp": 150,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "かいりき",
+                "nameEn": "Strength",
+                "cost": [
+                    "Fighting",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "40",
+                "textJa": null,
+                "textEn": null
+            },
+            {
+                "nameJa": "あらぶるだいち",
+                "nameEn": "Brutal Lands",
+                "cost": [
+                    "Fighting",
+                    "Fighting",
+                    "Fighting",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 4,
+                "damage": "100+",
+                "textJa": "名前に「伝説」とつくスタジアムが場に出ているなら、70ダメージ追加。",
+                "textEn": "If a Stadium that has \"Legendary\" in its name is in play, this attack does 170 more damage."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Grass",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Rare",
+        "rarityJa": "R",
+        "artist": "Nisota Niso",
+        "nationalPokedexNumber": 383,
+        "imageJa": "images/sets/se/jp/39.jpg",
+        "imageEn": "images/sets/se/en/53.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-40",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "040/076",
+        "numberEn": "054/103",
+        "nameJa": "ランドロス",
+        "nameEn": "Landorus",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Fighting"
+        ],
+        "hp": 130,
+        "evolvesFrom": null,
+        "abilities": [
+            {
+                "nameJa": "けしんだんけつ",
+                "nameEn": "Incarnate Solidarity",
+                "textJa": "自分の場に「トルネロス」「ボルトロス」「ランドロス」「ラフトロス」がいるなら、このポケモンはワザを使うための★エネルギーが、すべてなくなる。",
+                "textEn": "If you have Tornadus, Thundurus, Landorus, and Enamorus in play, ignore all Colorless Energy in the costs of attacks used by this Pokémon."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ガイアクラッシュ",
+                "nameEn": "Gaia Crush",
+                "cost": [
+                    "Fighting",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "110",
+                "textJa": "場に出ているスタジアムをトラッシュする。",
+                "textEn": "Discard a Stadium in play."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Grass",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "Oku",
+        "nationalPokedexNumber": 645,
+        "imageJa": "images/sets/se/jp/40.jpg",
+        "imageEn": "images/sets/se/en/54.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-41",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "041/076",
+        "numberEn": "055/103",
+        "nameJa": "ニドラン♀",
+        "nameEn": "Nidoran♀",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Darkness"
+        ],
+        "hp": 60,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "ともだちをさがす",
+                "nameEn": "Find a Friend",
+                "cost": [
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "",
+                "textJa": "自分の山札からポケモンを1枚選び、相手に見せて、手札に加える。そして山札を切る。",
+                "textEn": "Search your deck for a Pokémon, reveal it, and put it into your hand. Then, shuffle your deck."
+            },
+            {
+                "nameJa": "かじる",
+                "nameEn": "Gnaw",
+                "cost": [
+                    "Darkness"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "10",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "toyu",
+        "nationalPokedexNumber": 29,
+        "imageJa": "images/sets/se/jp/41.jpg",
+        "imageEn": "images/sets/se/en/55.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-42",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "042/076",
+        "numberEn": "056/103",
+        "nameJa": "ニドリーナ",
+        "nameEn": "Nidorina",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Darkness"
+        ],
+        "hp": 90,
+        "evolvesFrom": "ニドラン♀",
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "たいあたり",
+                "nameEn": "Tackle",
+                "cost": [
+                    "Darkness",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "60",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Jiro Sasumo",
+        "nationalPokedexNumber": 30,
+        "imageJa": "images/sets/se/jp/42.jpg",
+        "imageEn": "images/sets/se/en/56.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-43",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "043/076",
+        "numberEn": "057/103",
+        "nameJa": "ニドクイン",
+        "nameEn": "Nidoqueen",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 2"
+        ],
+        "types": [
+            "Darkness"
+        ],
+        "hp": 170,
+        "evolvesFrom": "ニドリーナ",
+        "abilities": [
+            {
+                "nameJa": "はのいざない",
+                "nameEn": "Maternal Call",
+                "textJa": "自分の番に1回使える。コインを1回投げ、オモテなら、相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。",
+                "textEn": "Once during your turn, you may use this Ability. Flip a coin. If heads, switch in 1 of your opponent's Benched Pokémon to the Active Spot."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ギガインパクト",
+                "nameEn": "Giga Impact",
+                "cost": [
+                    "Darkness",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "150",
+                "textJa": "次の自分の番、このポケモンはワザが使えない。",
+                "textEn": "During your next turn, this Pokémon can't use attacks."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Rare",
+        "rarityJa": "R",
+        "artist": "Aliya Chen",
+        "nationalPokedexNumber": 31,
+        "imageJa": "images/sets/se/jp/43.jpg",
+        "imageEn": "images/sets/se/en/57.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-44",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "044/076",
+        "numberEn": "058/103",
+        "nameJa": "イトマル",
+        "nameEn": "Spinarak",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Darkness"
+        ],
+        "hp": 60,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "どくばり",
+                "nameEn": "Poison Sting",
+                "cost": [
+                    "Darkness"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "",
+                "textJa": "相手のバトルポケモンをどくにする。",
+                "textEn": "Your opponent's Active Pokémon is now Poisoned."
+            },
+            {
+                "nameJa": "バグパニック",
+                "nameEn": "Bug Out",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "50×",
+                "textJa": "自分の山札を下から7枚オモテにして、その中にある、ワザ「バグパニック」を持つポケモンの枚数×50ダメージ。オモテにしたポケモンは山札にもどして切る。残りのカードはトラッシュする。",
+                "textEn": "Reveal the bottom 7 cards of your deck, and this attack does 50 damage for each Pokémon you find there that has the Bug Out attack. Then, shuffle any revealed Pokémon back into your deck. Discard the other cards."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Apios",
+        "nationalPokedexNumber": 167,
+        "imageJa": "images/sets/se/jp/44.jpg",
+        "imageEn": "images/sets/se/en/58.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-45",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "045/076",
+        "numberEn": "059/103",
+        "nameJa": "アリアドス",
+        "nameEn": "Ariados",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Darkness"
+        ],
+        "hp": 100,
+        "evolvesFrom": "イトマル",
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "げきつうどく",
+                "nameEn": "Tormenting Poison",
+                "cost": [
+                    "Darkness"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "",
+                "textJa": "相手のバトルポケモンをどくにする。このどくでのせるダメカンの数が4個になる。",
+                "textEn": "Your opponent's Active Pokémon is now Poisoned. During Pokémon Checkup, place 4 damage counters on that Pokémon instead of 1."
+            },
+            {
+                "nameJa": "おんみつばり",
+                "nameEn": "Stealthy Sting",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "80",
+                "textJa": "次の自分の番、相手のバトルポケモンはたねポケモンからワザのダメージを受けない。",
+                "textEn": "During your opponent's next turn, prevent all damage done to this Pokémon by attacks from Basic Pokémon."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "UKUMO uiti",
+        "nationalPokedexNumber": 168,
+        "imageJa": "images/sets/se/jp/45.jpg",
+        "imageEn": "images/sets/se/en/59.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-46",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "046/076",
+        "numberEn": "060/103",
+        "nameJa": "ヤミラミ",
+        "nameEn": "Sableye",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Darkness"
+        ],
+        "hp": 80,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "おびきだす",
+                "nameEn": "Lure Out",
+                "cost": [
+                    "Darkness"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "",
+                "textJa": "相手の山札を上から5枚オモテにして、その中からたねポケモンを好きなだけ選び、相手のベンチに出す。残りのカードは山札にもどして切る。",
+                "textEn": "Reveal the top 5 cards of your opponent's deck. You may choose any number of Basic Pokémon you find there and put those Pokémon onto their Bench. Your opponent shuffles the other cards back into their deck."
+            },
+            {
+                "nameJa": "ふきつなめ",
+                "nameEn": "Ominous Eyes",
+                "cost": [
+                    "Darkness",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "",
+                "textJa": "相手のポケモン1匹に、ダメカンを5個のせる。",
+                "textEn": "Place 5 damage counters on 1 of your opponent's Pokémon."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Grass",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Shinji Kanda",
+        "nationalPokedexNumber": 302,
+        "imageJa": "images/sets/se/jp/46.jpg",
+        "imageEn": "images/sets/se/en/60.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-47",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "047/076",
+        "numberEn": "068/103",
+        "nameJa": "マーイーカ",
+        "nameEn": "Inkay",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Darkness"
+        ],
+        "hp": 60,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "はたきおとす",
+                "nameEn": "Knock Off",
+                "cost": [
+                    "Darkness"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "10",
+                "textJa": "相手の手札からオモテを見ないで1枚選び、トラッシュする。",
+                "textEn": "Discard a random card from your opponent's hand."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Grass",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "kawayoo",
+        "nationalPokedexNumber": 686,
+        "imageJa": "images/sets/se/jp/47.jpg",
+        "imageEn": "images/sets/se/en/68.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-48",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "048/076",
+        "numberEn": "069/103",
+        "nameJa": "メガカラマネロex",
+        "nameEn": "Mega Malamar ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1",
+            "MEGA",
+            "ex"
+        ],
+        "types": [
+            "Darkness"
+        ],
+        "hp": 320,
+        "evolvesFrom": "マーイーカ",
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "サイコマリオネット",
+                "nameEn": "Psychic Marionette",
+                "cost": [
+                    "Darkness",
+                    "Darkness"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "70×",
+                "textJa": "相手のベンチポケモンの数×70ダメージ。",
+                "textEn": "This attack does 70 damage for each of your opponent's Benched Pokémon."
+            },
+            {
+                "nameJa": "ぶきみなねんぱ",
+                "nameEn": "Eerie Wave",
+                "cost": [
+                    "Darkness",
+                    "Darkness",
+                    "Darkness"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "200",
+                "textJa": "相手のバトルポケモンをこんらんにする。",
+                "textEn": "Your opponent's Active Pokémon is now Confused."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Grass",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。メガシンカexルール: メガシンカexをきぜつしたとき、相手はサイドを3枚とる。",
+        "textEn": "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Double Rare",
+        "rarityJa": "RR",
+        "artist": "3ban Graphics",
+        "nationalPokedexNumber": 691,
+        "imageJa": "images/sets/se/jp/48.jpg",
+        "imageEn": "images/sets/se/en/69.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-49",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "049/076",
+        "numberEn": "072/103",
+        "nameJa": "クリムガン",
+        "nameEn": "Druddigon",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Dragon"
+        ],
+        "hp": 120,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "ひきずりだす",
+                "nameEn": "Drag Off",
+                "cost": [
+                    "Fire",
+                    "Water"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "",
+                "textJa": "相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。その後、新しく出てきたポケモンに40ダメージ。",
+                "textEn": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. This attack does 40 damage to the new Active Pokémon."
+            },
+            {
+                "nameJa": "ツメできりさく",
+                "nameEn": "Claw Slash",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "80",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "AKIRA EGAWA",
+        "nationalPokedexNumber": 621,
+        "imageJa": "images/sets/se/jp/49.jpg",
+        "imageEn": "images/sets/se/en/72.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-50",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "050/076",
+        "numberEn": "073/103",
+        "nameJa": "ジャラコ",
+        "nameEn": "Jangmo-o",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Dragon"
+        ],
+        "hp": 70,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "かたいあたま",
+                "nameEn": "Hard Head",
+                "cost": [
+                    "Lightning",
+                    "Fighting"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "30",
+                "textJa": "次の相手の番、このポケモンが受けるワザのダメージは「-30」される。",
+                "textEn": "During your opponent's next turn, this Pokémon takes 30 less damage from attacks (after applying Weakness and Resistance)."
+            }
+        ],
+        "weaknesses": [],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "June",
+        "nationalPokedexNumber": 782,
+        "imageJa": "images/sets/se/jp/50.jpg",
+        "imageEn": "images/sets/se/en/73.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-51",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "051/076",
+        "numberEn": "074/103",
+        "nameJa": "ジャランゴ",
+        "nameEn": "Hakamo-o",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Dragon"
+        ],
+        "hp": 100,
+        "evolvesFrom": "ジャラコ",
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "ダブルスマッシュ",
+                "nameEn": "Double Smash",
+                "cost": [
+                    "Lightning",
+                    "Fighting"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "70×",
+                "textJa": "コインを2回投げ、オモテの数×70ダメージ。",
+                "textEn": "Flip 2 coins. This attack does 70 damage for each heads."
+            }
+        ],
+        "weaknesses": [],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Scav",
+        "nationalPokedexNumber": 783,
+        "imageJa": "images/sets/se/jp/51.jpg",
+        "imageEn": "images/sets/se/en/74.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-52",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "052/076",
+        "numberEn": "075/103",
+        "nameJa": "ジャラランガ",
+        "nameEn": "Kommo-o",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 2"
+        ],
+        "types": [
+            "Dragon"
+        ],
+        "hp": 160,
+        "evolvesFrom": "ジャランゴ",
+        "abilities": [
+            {
+                "nameJa": "スケイルビート",
+                "nameEn": "Beat Scales",
+                "textJa": "自分の番に1回使える。自分の山札を上から6枚見て、その中から基本エネルギーを好きなだけ選び、自分のドラゴンポケモンに好きなようにつける。残りのカードは山札にもどして切る。",
+                "textEn": "Once during your turn, you may use this Ability. Look at the top 6 cards of your deck and attach any number of Basic Energy cards you find there to your Dragon Pokémon in any way you like. Shuffle the other cards back into your deck."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ぶちかます",
+                "nameEn": "Hammer In",
+                "cost": [
+                    "Lightning",
+                    "Fighting",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "170",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Rare",
+        "rarityJa": "R",
+        "artist": "Mitsuhiro Arita",
+        "nationalPokedexNumber": 784,
+        "imageJa": "images/sets/se/jp/52.jpg",
+        "imageEn": "images/sets/se/en/75.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-53",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "053/076",
+        "numberEn": "076/103",
+        "nameJa": "モトトカゲ",
+        "nameEn": "Cyclizar",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Dragon"
+        ],
+        "hp": 120,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "かみつく",
+                "nameEn": "Bite",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "30",
+                "textJa": null,
+                "textEn": null
+            },
+            {
+                "nameJa": "ブレイクスルー",
+                "nameEn": "Break Through",
+                "cost": [
+                    "Grass",
+                    "Water",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "110",
+                "textJa": "相手のベンチポケモン1匹にも、30ダメージ。[ベンチは弱点・抵抗力を計算しない。]",
+                "textEn": "This attack also does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+            }
+        ],
+        "weaknesses": [],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Saboteri",
+        "nationalPokedexNumber": 967,
+        "imageJa": "images/sets/se/jp/53.jpg",
+        "imageEn": "images/sets/se/en/76.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-54",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "054/076",
+        "numberEn": "080/103",
+        "nameJa": "ルリリ",
+        "nameEn": "Azurill",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Colorless"
+        ],
+        "hp": 30,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "ぴょんぴょんチャージ",
+                "nameEn": "Bouncy-Bounce Charge",
+                "cost": [
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "",
+                "textJa": "自分の山札からエネルギーを1枚選び、ベンチポケモンにつける。そして山札を切る。",
+                "textEn": "Search your deck for an Energy card and attach it to 1 of your Benched Pokémon. Then, shuffle your deck."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "TOMATO MARKET",
+        "nationalPokedexNumber": 298,
+        "imageJa": "images/sets/se/jp/54.jpg",
+        "imageEn": "images/sets/se/en/80.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-55",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "055/076",
+        "numberEn": "081/103",
+        "nameJa": "チルット",
+        "nameEn": "Swablu",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Colorless"
+        ],
+        "hp": 50,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "はしゃぐ",
+                "nameEn": "Run Around",
+                "cost": [
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "",
+                "textJa": "このポケモンをベンチポケモンと入れ替える。",
+                "textEn": "Switch this Pokémon with 1 of your Benched Pokémon."
+            },
+            {
+                "nameJa": "つつく",
+                "nameEn": "Peck",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "20",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Shiburingaru",
+        "nationalPokedexNumber": 333,
+        "imageJa": "images/sets/se/jp/55.jpg",
+        "imageEn": "images/sets/se/en/81.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-56",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "056/076",
+        "numberEn": "082/103",
+        "nameJa": "チルタリス",
+        "nameEn": "Altaria",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Colorless"
+        ],
+        "hp": 110,
+        "evolvesFrom": "チルット",
+        "abilities": [
+            {
+                "nameJa": "コットンキャリー",
+                "nameEn": "Cottony Carrier",
+                "textJa": "このポケモンがいるかぎり、自分のたねポケモン全員は、にげるためのエネルギーが、すべてなくなる。",
+                "textEn": "Your Basic Pokémon in play have no Retreat Cost."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "はばたく",
+                "nameEn": "Flap",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "80",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Rare",
+        "rarityJa": "R",
+        "artist": "Atsushi Furusawa",
+        "nationalPokedexNumber": 334,
+        "imageJa": "images/sets/se/jp/56.jpg",
+        "imageEn": "images/sets/se/en/82.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-57",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "057/076",
+        "numberEn": "083/103",
+        "nameJa": "カクレオン",
+        "nameEn": "Kecleon",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Colorless"
+        ],
+        "hp": 90,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "カラフルウィップ",
+                "nameEn": "Colorful Whip",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "30×",
+                "textJa": "自分の手札からポケモンを好きなだけ相手に見せて、見せたポケモンのタイプの数×30ダメージ。",
+                "textEn": "Reveal any number of Pokémon from your hand, and this attack does 30 damage for each different type of Pokémon you revealed in this way."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Akira Komayama",
+        "nationalPokedexNumber": 352,
+        "imageJa": "images/sets/se/jp/57.jpg",
+        "imageEn": "images/sets/se/en/83.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-58",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "058/076",
+        "numberEn": "084/103",
+        "nameJa": "メガレックウザex",
+        "nameEn": "Mega Rayquaza ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1",
+            "MEGA",
+            "ex"
+        ],
+        "types": [
+            "Colorless"
+        ],
+        "hp": 280,
+        "evolvesFrom": "レックウザ",
+        "abilities": [
+            {
+                "nameJa": "はしゃのほうこう",
+                "nameEn": "Ruler's Roar",
+                "textJa": "自分の番に、このカードを手札からベンチに出したとき、1回使える。自分の山札を上から4枚見て、その中から基本エネルギーを1枚選び、このポケモンにつける。残りのカードはウラにして切り、山札の下にもどす。",
+                "textEn": "Once during your turn, when you play this Pokémon from your hand onto your Bench, you may use this Ability. Look at the top 4 cards of your deck and attach a Basic Energy card you find there to this Pokémon. Shuffle the other cards and put them on the bottom of your deck."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ストームエメラルダ",
+                "nameEn": "Storm Emerald",
+                "cost": [
+                    "Fire",
+                    "Lightning",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "50×",
+                "textJa": "自分のポケモン全員についている〈草〉と〈雷〉エネルギーの数×50ダメージ。",
+                "textEn": "This attack does 50 damage for each Fire Energy and each Lightning Energy attached to all of your Pokémon."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。メガシンカexルール: メガシンカexをきぜつしたとき、相手はサイドを3枚とる。",
+        "textEn": "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Double Rare",
+        "rarityJa": "RR",
+        "artist": "takuyoa",
+        "nationalPokedexNumber": 384,
+        "imageJa": "images/sets/se/jp/58.jpg",
+        "imageEn": "images/sets/se/en/84.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-59",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "059/076",
+        "numberEn": "085/103",
+        "nameJa": "トルネロス",
+        "nameEn": "Tornadus",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Colorless"
+        ],
+        "hp": 110,
+        "evolvesFrom": null,
+        "abilities": [
+            {
+                "nameJa": "けしんだんけつ",
+                "nameEn": "Incarnate Solidarity",
+                "textJa": "自分の場に「トルネロス」「ボルトロス」「ランドロス」「ラフトロス」がいるなら、このポケモンはワザを使うための★エネルギーが、すべてなくなる。",
+                "textEn": "If you have Tornadus, Thundurus, Landorus, and Enamorus in play, ignore all Colorless Energy in the costs of attacks used by this Pokémon."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "スクリューダイブ",
+                "nameEn": "Corkscrew Dive",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "70",
+                "textJa": "のぞむなら、自分の手札が6枚になるように、山札を引く。",
+                "textEn": "You may draw cards until you have 6 cards in your hand."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "Uta",
+        "nationalPokedexNumber": 641,
+        "imageJa": "images/sets/se/jp/59.jpg",
+        "imageEn": "images/sets/se/en/85.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-60",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "060/076",
+        "numberEn": "086/103",
+        "nameJa": "ヤヤコマ",
+        "nameEn": "Fletchling",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Colorless"
+        ],
+        "hp": 60,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "ふいをつく",
+                "nameEn": "Surprise Attack",
+                "cost": [
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "30",
+                "textJa": "コインを1回投げウラなら、このワザは失敗。",
+                "textEn": "Flip a coin. If tails, this attack does nothing."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "takashi shiraishi",
+        "nationalPokedexNumber": 661,
+        "imageJa": "images/sets/se/jp/60.jpg",
+        "imageEn": "images/sets/se/en/86.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-61",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "061/076",
+        "numberEn": "087/103",
+        "nameJa": "ヒノヤコマ",
+        "nameEn": "Fletchinder",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Colorless"
+        ],
+        "hp": 80,
+        "evolvesFrom": "ヤヤコマ",
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "わしづかみ",
+                "nameEn": "Clutch",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "40",
+                "textJa": "次の相手の番、このワザを受けたポケモンは、にげられない。",
+                "textEn": "During your opponent's next turn, the Defending Pokémon can't retreat."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [],
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "Souichirou Gunjima",
+        "nationalPokedexNumber": 662,
+        "imageJa": "images/sets/se/jp/61.jpg",
+        "imageEn": "images/sets/se/en/87.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-62",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "062/076",
+        "numberEn": "088/103",
+        "nameJa": "ファイアローex",
+        "nameEn": "Talonflame ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 2",
+            "ex"
+        ],
+        "types": [
+            "Colorless"
+        ],
+        "hp": 280,
+        "evolvesFrom": "ヒノヤコマ",
+        "abilities": [
+            {
+                "nameJa": "エキサイトダイブ",
+                "nameEn": "Excited Dive",
+                "textJa": "自分の番に、このカードが手札にあり、自分の場に★タイプの「メガシンカex」がいるなら、1回使える。このカードをベンチに出す。",
+                "textEn": "Once during your turn, if this Pokémon is in your hand, and if you have any Colorless Mega Evolution Pokémon ex in play, you may use this Ability. Put this Pokémon onto your Bench."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "かぎづめハント",
+                "nameEn": "Talon Hunt",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "150",
+                "textJa": "のぞむなら、自分の山札から好きなカードを2枚まで選び、手札に加える。そして山札を切る。",
+                "textEn": "You may search your deck for up to 2 cards and put them into your hand. Then, shuffle your deck."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。",
+        "textEn": "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Double Rare",
+        "rarityJa": "RR",
+        "artist": "5ban Graphics",
+        "nationalPokedexNumber": 663,
+        "imageJa": "images/sets/se/jp/62.jpg",
+        "imageEn": "images/sets/se/en/88.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-63",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "063/076",
+        "numberEn": "101/103",
+        "nameJa": "おいしいおむすび",
+        "nameEn": "Tasty Rice Ball",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Item"
+        ],
+        "textJa": "自分のバトルポケモンのHPを「30」回復する。自分のトラッシュにある「おいしいおむすび」(このカードをのぞく）1枚につき、回復するHPは「30」多くなる。",
+        "textEn": "Heal 30 damage from your Active Pokémon. For each Tasty Rice Ball card (not including this card) in your discard pile, heal 30 more damage.",
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "AYUMI ODASHIMA",
+        "imageJa": "images/sets/se/jp/63.jpg",
+        "imageEn": "images/sets/se/en/101.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-64",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "064/076",
+        "numberEn": "090/103",
+        "nameJa": "ぼうけんのランタン",
+        "nameEn": "Adventure Lantern",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Item"
+        ],
+        "textJa": "自分の山札から「基本〈炎〉エネルギー」と「基本〈雷〉エネルギー」を1枚ずつ選び、相手に見せて、手札に加える。そして山札を切る。",
+        "textEn": "Search your deck for a Basic Fire Energy card and a Basic Lightning Energy card, reveal them, and put them into your hand. Then, shuffle your deck.",
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "inose yukie",
+        "imageJa": "images/sets/se/jp/64.jpg",
+        "imageEn": "images/sets/se/en/90.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-65",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "065/076",
+        "numberEn": "091/103",
+        "nameJa": "とくちゅうチョッキ",
+        "nameEn": "Custom Vest",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Pokémon Tool"
+        ],
+        "textJa": "このカードをつけているポケモン（「メガシンカex」をのぞく）が、相手の「メガシンカex」から受けるワザのダメージは「-60」される。",
+        "textEn": "If the Pokémon this card is attached to isn't a Mega Evolution Pokémon ex, it takes 60 less damage from attacks from your opponent's Mega Evolution Pokémon ex (after applying Weakness and Resistance).",
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "Toyste Beach",
+        "imageJa": "images/sets/se/jp/65.jpg",
+        "imageEn": "images/sets/se/en/91.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-66",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "066/076",
+        "numberEn": "100/103",
+        "nameJa": "メガレックウザキャップ",
+        "nameEn": "Mega Rayquaza Cap",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Pokémon Tool"
+        ],
+        "textJa": "このカードをつけているポケモンは、このカードに書かれているワザを使える。[ワザを使うためのエネルギーは必要。] [★] デルタギフト 「メガレックウザキャップ」がついている自分のポケモン全員に、山札から基本エネルギーを1枚ずつつける。そして山札を切る。",
+        "textEn": "The Pokémon this card is attached to can use the attack on this card. (You still need the necessary Energy to use this attack.)",
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "AYUMI ODASHIMA",
+        "imageJa": "images/sets/se/jp/66.jpg",
+        "imageEn": "images/sets/se/en/100.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-67",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "067/076",
+        "numberEn": "092/103",
+        "nameJa": "MCの盛り上げ",
+        "nameEn": "Emcee's Hype",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Supporter"
+        ],
+        "textJa": "自分の山札を2枚引く。相手のサイドの残り枚数が3枚以下なら、さらに2枚引く。",
+        "textEn": "Draw 2 cards. If your opponent has 3 or fewer Prize cards remaining, draw 2 more cards.",
+        "regulationMark": "J",
+        "rarity": "Common",
+        "rarityJa": "C",
+        "artist": "DOM",
+        "imageJa": "images/sets/se/jp/67.jpg",
+        "imageEn": "images/sets/se/en/92.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-68",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "068/076",
+        "numberEn": "089/103",
+        "nameJa": "ギリー",
+        "nameEn": "Aarune",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Supporter"
+        ],
+        "textJa": "自分の山札からサポートとスタジアムを合計3枚まで選び、相手に見せて、手札に加える。そして山札を切る。",
+        "textEn": "Search your deck for up to 3 in any combination of Supporter and Stadium cards, reveal them, and put them into your hand. Then, shuffle your deck.",
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "Sanosuke Sakuma",
+        "imageJa": "images/sets/se/jp/68.jpg",
+        "imageEn": "images/sets/se/en/89.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-69",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "069/076",
+        "numberEn": "103/103",
+        "nameJa": "ヒガナの信頼",
+        "nameEn": "Zinnia's Trust",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Supporter"
+        ],
+        "textJa": "自分のバトルポケモンをベンチポケモンと入れ替える。その後、ベンチに入れ替えたポケモンについているエネルギーを1個選び、新しいバトルポケモンにつけ替える。",
+        "textEn": "Switch your Active Pokémon with 1 of your Benched Pokémon. If you do, move an Energy from the Pokémon you moved to your Bench to the new Active Pokémon.",
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "GIDORA",
+        "imageJa": "images/sets/se/jp/69.jpg",
+        "imageEn": "images/sets/se/en/103.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-70",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "070/076",
+        "numberEn": "102/103",
+        "nameJa": "フウとランの修行",
+        "nameEn": "Tate & Liza's Training",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Supporter"
+        ],
+        "textJa": "自分の山札を2枚引く。その後、名前に「伝説」とつくスタジアムが場に出ているなら、この「フウとランの修行」はトラッシュせず、手札にもどす。",
+        "textEn": "Draw 2 cards. If you drew any cards in this way, and if a Stadium that has \"Legendary\" in its name is in play, put this Tate & Liza's Training into your hand instead of the discard pile.",
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "Yuu Nishida",
+        "imageJa": "images/sets/se/jp/70.jpg",
+        "imageEn": "images/sets/se/en/102.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-71",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "071/076",
+        "numberEn": "098/103",
+        "nameJa": "伝説の海溝",
+        "nameEn": "Legendary Trench",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Stadium"
+        ],
+        "textJa": "おたがいのポケモン全員は、HPを回復するとき回復するHPが2倍になる。",
+        "textEn": "Whenever a Pokémon (yours or your opponent's) is healed, double the amount of damage healed.",
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "danciao",
+        "imageJa": "images/sets/se/jp/71.jpg",
+        "imageEn": "images/sets/se/en/98.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-72",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "072/076",
+        "numberEn": "099/103",
+        "nameJa": "伝説の海溝",
+        "nameEn": "Legendary Trench",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Stadium"
+        ],
+        "textJa": "おたがいのポケモン全員は、HPを回復するとき回復するHPが2倍になる。",
+        "textEn": "Whenever a Pokémon (yours or your opponent's) is healed, double the amount of damage healed.",
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "danciao",
+        "imageJa": "images/sets/se/jp/72.jpg",
+        "imageEn": "images/sets/se/en/99.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-73",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "073/076",
+        "numberEn": "096/103",
+        "nameJa": "伝説の山頂",
+        "nameEn": "Legendary Summit",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Stadium"
+        ],
+        "textJa": "このスタジアムが場に出ているかぎり、〈炎〉タイプと〈雷〉タイプのポケモンは、ワザのダメージが「30」ふえる。",
+        "textEn": "Whenever a Colorless Pokémon (yours or your opponent's) is Knocked Out by damage from an attack from the opponent's Pokémon, that player takes 1 fewer Prize card.",
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "unknown",
+        "imageJa": "images/sets/se/jp/73.jpg",
+        "imageEn": "images/sets/se/en/96.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-74",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "074/076",
+        "numberEn": "097/103",
+        "nameJa": "伝説の山頂",
+        "nameEn": "Legendary Summit",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Stadium"
+        ],
+        "textJa": "このスタジアムが場に出ているかぎり、〈炎〉タイプと〈雷〉タイプのポケモンは、ワザのダメージが「30」ふえる。",
+        "textEn": "Whenever a Colorless Pokémon (yours or your opponent's) is Knocked Out by damage from an attack from the opponent's Pokémon, that player takes 1 fewer Prize card.",
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "unknown",
+        "imageJa": "images/sets/se/jp/74.jpg",
+        "imageEn": "images/sets/se/en/97.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-75",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "075/076",
+        "numberEn": "094/103",
+        "nameJa": "伝説の溶岩洞",
+        "nameEn": "Legendary Pyroduct",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Stadium"
+        ],
+        "textJa": "このスタジアムが場に出ているかぎり、ドラゴンポケモンのワザのダメージが「30」ふえる。",
+        "textEn": "Evolution Pokémon in play (both yours and your opponent's) have no Abilities.",
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "ukoy",
+        "imageJa": "images/sets/se/jp/75.jpg",
+        "imageEn": "images/sets/se/en/94.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-76",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "076/076",
+        "numberEn": "095/103",
+        "nameJa": "伝説の溶岩洞",
+        "nameEn": "Legendary Pyroduct",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Stadium"
+        ],
+        "textJa": "このスタジアムが場に出ているかぎり、ドラゴンポケモンのワザのダメージが「30」ふえる。",
+        "textEn": "Evolution Pokémon in play (both yours and your opponent's) have no Abilities.",
+        "regulationMark": "J",
+        "rarity": "Uncommon",
+        "rarityJa": "U",
+        "artist": "ukoy",
+        "imageJa": "images/sets/se/jp/76.jpg",
+        "imageEn": "images/sets/se/en/95.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-77",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "077/076",
+        "numberEn": "104/103",
+        "nameJa": "アメモース",
+        "nameEn": "Masquerain",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Grass"
+        ],
+        "hp": 110,
+        "evolvesFrom": "アメタマ",
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "こわいもよう",
+                "nameEn": "Frightening Pattern",
+                "cost": [
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "30",
+                "textJa": "次の相手の番、このワザを受けたポケモンは、ワザが使えない。",
+                "textEn": "During your opponent's next turn, the Defending Pokémon can't use attacks."
+            },
+            {
+                "nameJa": "バグパニック",
+                "nameEn": "Bug Out",
+                "cost": [
+                    "Grass"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "50×",
+                "textJa": "自分の山札を下から7枚オモテにして、その中にある、ワザ「バグパニック」を持つポケモンの枚数×50ダメージ。オモテにしたポケモンは山札にもどして切る。残りのカードはトラッシュする。",
+                "textEn": "Reveal the bottom 7 cards of your deck, and this attack does 50 damage for each Pokémon you find there that has the Bug Out attack. Then, shuffle any revealed Pokémon back into your deck. Discard the other cards."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Art Rare",
+        "rarityJa": "AR",
+        "artist": "REND",
+        "nationalPokedexNumber": 284,
+        "imageJa": "images/sets/se/jp/77.jpg",
+        "imageEn": "images/sets/se/en/104.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-78",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "078/076",
+        "numberEn": "106/103",
+        "nameJa": "ガーディ",
+        "nameEn": "Growlithe",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Fire"
+        ],
+        "hp": 80,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "ほえる",
+                "nameEn": "Roar",
+                "cost": [
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "",
+                "textJa": "相手のバトルポケモンをベンチポケモンと入れ替える。[バトル場に出すポケモンは相手が選ぶ。]",
+                "textEn": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)"
+            },
+            {
+                "nameJa": "うしろげり",
+                "nameEn": "Rear Kick",
+                "cost": [
+                    "Fire",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "50",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Art Rare",
+        "rarityJa": "AR",
+        "artist": "Yoshimoto Yoshimon",
+        "nationalPokedexNumber": 58,
+        "imageJa": "images/sets/se/jp/78.jpg",
+        "imageEn": "images/sets/se/en/106.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-79",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "079/076",
+        "numberEn": "107/103",
+        "nameJa": "ブーバーン",
+        "nameEn": "Magmortar",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Fire"
+        ],
+        "hp": 140,
+        "evolvesFrom": "ブーバー",
+        "abilities": [
+            {
+                "nameJa": "バディブースト",
+                "nameEn": "Buddy Boost",
+                "textJa": "自分の番に1回使える。自分の手札から「基本〈炎〉エネルギー」と「基本〈雷〉エネルギー」をそれぞれ1枚まで選び、自分の「エレキブル」または「ブーバーン」に好きなようにつける。",
+                "textEn": "Once during your turn, you may use this Ability. Attach a Basic Fire Energy card, a Basic Lightning Energy card, or 1 of each from your hand to your Electivire and Magmortar in any way you like."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ヒートスタンプ",
+                "nameEn": "Heat Crash",
+                "cost": [
+                    "Fire",
+                    "Fire",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "80",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Art Rare",
+        "rarityJa": "AR",
+        "artist": "Yaiya Kasai",
+        "nationalPokedexNumber": 467,
+        "imageJa": "images/sets/se/jp/79.jpg",
+        "imageEn": "images/sets/se/en/107.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-80",
+        "setIdJa": "se",
+        "setIdEn": "",
+        "numberJa": "080/076",
+        "numberEn": "",
+        "nameJa": "カイオーガ",
+        "nameEn": "",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Water"
+        ],
+        "hp": 150,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "たきのぼり",
+                "nameEn": "",
+                "cost": [
+                    "Water",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "40",
+                "textJa": null,
+                "textEn": null
+            },
+            {
+                "nameJa": "あらぶるうず",
+                "nameEn": "",
+                "cost": [
+                    "Water",
+                    "Water",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "100",
+                "textJa": "名前に「伝説」とつくスタジアムが場に出ているなら、相手のベンチポケモン全員にも、それぞれ50ダメージ。[ベンチは弱点・抵抗力を計算しない。]",
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Art Rare",
+        "rarityJa": "AR",
+        "artist": "Nurikabe",
+        "nationalPokedexNumber": 382,
+        "imageJa": "images/sets/se/jp/80.jpg",
+        "imageEn": null,
+        "enAvailable": false
+    },
+    {
+        "id": "se-81",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "081/076",
+        "numberEn": "108/103",
+        "nameJa": "エレキブル",
+        "nameEn": "Electivire",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Lightning"
+        ],
+        "hp": 140,
+        "evolvesFrom": "エレブー",
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "のしかかり",
+                "nameEn": "Body Slam",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "30",
+                "textJa": "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。",
+                "textEn": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+            },
+            {
+                "nameJa": "ボルテージハンマー",
+                "nameEn": "Voltaic Hammer",
+                "cost": [
+                    "Lightning",
+                    "Lightning",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 4,
+                "damage": "60×",
+                "textJa": "このポケモンについている基本エネルギーを好きなだけトラッシュし、その枚数×60ダメージ。",
+                "textEn": "Discard any amount of Basic Energy from this Pokémon, and this attack does 60 damage for each card you discarded in this way."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Art Rare",
+        "rarityJa": "AR",
+        "artist": "Rianti Hidayat",
+        "nationalPokedexNumber": 466,
+        "imageJa": "images/sets/se/jp/81.jpg",
+        "imageEn": "images/sets/se/en/108.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-82",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "082/076",
+        "numberEn": "109/103",
+        "nameJa": "バチンウニ",
+        "nameEn": "Pincurchin",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Lightning"
+        ],
+        "hp": 80,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "エナジークラッシュ",
+                "nameEn": "Energy Crush",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "20×",
+                "textJa": "相手のポケモン全員についているエネルギーの数×20ダメージ。",
+                "textEn": "This attack does 20 damage for each Energy attached to all of your opponent's Pokémon."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Art Rare",
+        "rarityJa": "AR",
+        "artist": "Tetsu Kayama",
+        "nationalPokedexNumber": 927,
+        "imageJa": "images/sets/se/jp/82.jpg",
+        "imageEn": "images/sets/se/en/109.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-83",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "083/076",
+        "numberEn": "110/103",
+        "nameJa": "ラブトロス",
+        "nameEn": "Enamorus",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Psychic"
+        ],
+        "hp": 120,
+        "evolvesFrom": null,
+        "abilities": [
+            {
+                "nameJa": "けしんだんけつ",
+                "nameEn": "Incarnate Solidarity",
+                "textJa": "自分の場に「トルネロス」「ボルトロス」「ランドロス」「ラブトロス」がいるなら、このポケモンはワザを使うための★エネルギーが、すべてなくなる。",
+                "textEn": "If you have Tornadus, Thundurus, Landorus, and Enamorus in play, ignore all Colorless Energy in the costs of attacks used by this Pokémon."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ライジングハート",
+                "nameEn": "Rising Heart",
+                "cost": [
+                    "Psychic",
+                    "Psychic",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 4,
+                "damage": "100+",
+                "textJa": "相手のバトルポケモンが「ポケモンex」なら、100ダメージ追加。",
+                "textEn": "If your opponent's Active Pokémon is a Pokémon ex, this attack does 100 more damage."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Darkness",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Art Rare",
+        "rarityJa": "AR",
+        "artist": "Tairo Akitsu",
+        "nationalPokedexNumber": 905,
+        "imageJa": "images/sets/se/jp/83.jpg",
+        "imageEn": "images/sets/se/en/110.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-84",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "084/076",
+        "numberEn": "111/103",
+        "nameJa": "グラードン",
+        "nameEn": "Groudon",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Fighting"
+        ],
+        "hp": 150,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "かいりき",
+                "nameEn": "Strength",
+                "cost": [
+                    "Fighting",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "40",
+                "textJa": null,
+                "textEn": null
+            },
+            {
+                "nameJa": "あらぶるだいち",
+                "nameEn": "Brutal Lands",
+                "cost": [
+                    "Fighting",
+                    "Fighting",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "100+",
+                "textJa": "名前に「伝説」とつくスタジアムが場に出ているなら、170ダメージ追加。",
+                "textEn": "If a Stadium that has \"Legendary\" in its name is in play, this attack does 170 more damage."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Grass",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Art Rare",
+        "rarityJa": "AR",
+        "artist": "Kyoto Murayama",
+        "nationalPokedexNumber": 383,
+        "imageJa": "images/sets/se/jp/84.jpg",
+        "imageEn": "images/sets/se/en/111.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-85",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "085/076",
+        "numberEn": "113/103",
+        "nameJa": "マーイーカ",
+        "nameEn": "Inkay",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Darkness"
+        ],
+        "hp": 60,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "はたきおとす",
+                "nameEn": "Knock Off",
+                "cost": [
+                    "Darkness"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "10",
+                "textJa": "相手の手札からオモテを見ないで1枚選び、トラッシュする。",
+                "textEn": "Discard a random card from your opponent's hand."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Grass",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Art Rare",
+        "rarityJa": "AR",
+        "artist": "Rond",
+        "nationalPokedexNumber": 686,
+        "imageJa": "images/sets/se/jp/85.jpg",
+        "imageEn": "images/sets/se/en/113.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-86",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "086/076",
+        "numberEn": "115/103",
+        "nameJa": "ルリリ",
+        "nameEn": "Azurill",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Colorless"
+        ],
+        "hp": 30,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "ぴょんぴょんチャージ",
+                "nameEn": "Bouncy-Bounce Charge",
+                "cost": [
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "",
+                "textJa": "自分の山札からエネルギーを1枚選び、ベンチポケモンにつける。そして山札を切る。",
+                "textEn": "Search your deck for an Energy card and attach it to 1 of your Benched Pokémon. Then, shuffle your deck."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [],
+        "regulationMark": "J",
+        "rarity": "Art Rare",
+        "rarityJa": "AR",
+        "artist": "Narumi Sato",
+        "nationalPokedexNumber": 298,
+        "imageJa": "images/sets/se/jp/86.jpg",
+        "imageEn": "images/sets/se/en/115.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-87",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "087/076",
+        "numberEn": "116/103",
+        "nameJa": "チルタリス",
+        "nameEn": "Altaria",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1"
+        ],
+        "types": [
+            "Colorless"
+        ],
+        "hp": 110,
+        "evolvesFrom": "チルット",
+        "abilities": [
+            {
+                "nameJa": "コットンキャリー",
+                "nameEn": "Cottony Carrier",
+                "textJa": "このポケモンがいるかぎり、自分のたねポケモン全員は、にげるためのエネルギーが、すべてなくなる。",
+                "textEn": "Your Basic Pokémon in play have no Retreat Cost."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "はばたく",
+                "nameEn": "Flap",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "80",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Art Rare",
+        "rarityJa": "AR",
+        "artist": "kodama",
+        "nationalPokedexNumber": 334,
+        "imageJa": "images/sets/se/jp/87.jpg",
+        "imageEn": "images/sets/se/en/116.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-88",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "088/076",
+        "numberEn": "117/103",
+        "nameJa": "カクレオン",
+        "nameEn": "Kecleon",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic"
+        ],
+        "types": [
+            "Colorless"
+        ],
+        "hp": 90,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "カラフルウィップ",
+                "nameEn": "Colorful Whip",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "30×",
+                "textJa": "自分の手札からポケモンを好きなだけ相手に見せて、見せたポケモンのタイプの数×30ダメージ。",
+                "textEn": "Reveal any number of Pokémon from your hand, and this attack does 30 damage for each different type of Pokémon you revealed in this way."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless"
+        ],
+        "regulationMark": "J",
+        "rarity": "Art Rare",
+        "rarityJa": "AR",
+        "artist": "Tomokazu Komiya",
+        "nationalPokedexNumber": 352,
+        "imageJa": "images/sets/se/jp/88.jpg",
+        "imageEn": "images/sets/se/en/117.jpg",
+        "enAvailable": true,
+        "textEn": null
+    },
+    {
+        "id": "se-89",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "089/076",
+        "numberEn": "118/103",
+        "nameJa": "メガグソクムシャex",
+        "nameEn": "Mega Golisopod ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1",
+            "MEGA",
+            "ex"
+        ],
+        "types": [
+            "Grass"
+        ],
+        "hp": 340,
+        "evolvesFrom": "コソクムシ",
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "とどめをさす",
+                "nameEn": "Finishing Blow",
+                "cost": [
+                    "Grass"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "60+",
+                "textJa": "相手のバトルポケモンにダメカンがのっているなら、160ダメージ追加。",
+                "textEn": "If your opponent's Active Pokémon already has any damage counters on it, this attack does 160 more damage."
+            },
+            {
+                "nameJa": "クワトロホールド",
+                "nameEn": "Quadruple Hold",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "160",
+                "textJa": "次の相手の番、このワザを受けたポケモンは、にげられない。",
+                "textEn": "During your opponent's next turn, the Defending Pokémon can't retreat."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。メガシンカexルール: メガシンカexをきぜつしたとき、相手はサイドを3枚とる。",
+        "textEn": "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Ultra Rare",
+        "rarityJa": "SR",
+        "artist": "5ban Graphics",
+        "nationalPokedexNumber": 853,
+        "imageJa": "images/sets/se/jp/89.jpg",
+        "imageEn": "images/sets/se/en/118.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-90",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "090/076",
+        "numberEn": "119/103",
+        "nameJa": "ヒートロトムex",
+        "nameEn": "Heat Rotom ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic",
+            "ex"
+        ],
+        "types": [
+            "Fire"
+        ],
+        "hp": 190,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "さいかねつ",
+                "nameEn": "Rewarm",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "30×",
+                "textJa": "自分のトラッシュにある「基本〈炎〉エネルギー」をすべて相手に見せて、その枚数×30ダメージ。その後、見せたエネルギーを山札にもどして切る。",
+                "textEn": "This attack does 30 damage for each Basic Fire Energy card in your discard pile. Then, shuffle those cards into your deck."
+            },
+            {
+                "nameJa": "ストロングフレア",
+                "nameEn": "Strong Flare",
+                "cost": [
+                    "Fire",
+                    "Fire",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "170",
+                "textJa": "このポケモンについているエネルギーを2個選び、トラッシュする。",
+                "textEn": "Discard 2 Energy from this Pokémon."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Water",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless"
+        ],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。",
+        "textEn": "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Ultra Rare",
+        "rarityJa": "SR",
+        "artist": "5ban Graphics",
+        "nationalPokedexNumber": 479,
+        "imageJa": "images/sets/se/jp/90.jpg",
+        "imageEn": "images/sets/se/en/119.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-91",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "091/076",
+        "numberEn": "120/103",
+        "nameJa": "ヨワシex",
+        "nameEn": "Wishiwashi ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic",
+            "ex"
+        ],
+        "types": [
+            "Water"
+        ],
+        "hp": 260,
+        "evolvesFrom": null,
+        "abilities": [
+            {
+                "nameJa": "オーシャンゲイン",
+                "nameEn": "Oceanic Gain",
+                "textJa": "このポケモンがバトル場にいるなら、自分の番に1回使える。このポケモンのHPを「50」回復する。",
+                "textEn": "Once during your turn, if this Pokémon is in the Active Spot, you may use this Ability. Heal 50 damage from this Pokémon."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ハイドロスプラッシュ",
+                "nameEn": "Hydro Splash",
+                "cost": [
+                    "Water",
+                    "Water",
+                    "Water",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 4,
+                "damage": "220",
+                "textJa": null,
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。",
+        "textEn": "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Ultra Rare",
+        "rarityJa": "SR",
+        "artist": "5ban Graphics",
+        "nationalPokedexNumber": 746,
+        "imageJa": "images/sets/se/jp/91.jpg",
+        "imageEn": "images/sets/se/en/120.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-92",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "092/076",
+        "numberEn": "121/103",
+        "nameJa": "ライコウex",
+        "nameEn": "Raikou ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic",
+            "ex"
+        ],
+        "types": [
+            "Lightning"
+        ],
+        "hp": 200,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "いかずちをまとう",
+                "nameEn": "Thunder-Clad",
+                "cost": [
+                    "Lightning"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "",
+                "textJa": "このワザは、先攻プレイヤーの最初の番でも使える。自分の山札からエネルギーを1枚選び、このポケモンにつける。そして山札を切る。",
+                "textEn": "If you go first, you can use this attack during your first turn. Search your deck for an Energy card and attach it to this Pokémon. Then, shuffle your deck."
+            },
+            {
+                "nameJa": "パワーラッシュ",
+                "nameEn": "Power Rush",
+                "cost": [
+                    "Lightning",
+                    "Lightning",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "200",
+                "textJa": "コインを1回投げウラなら、次の自分の番、このポケモンはワザが使えない。",
+                "textEn": "Flip a coin. If tails, during your next turn, this Pokémon can't use attacks."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。",
+        "textEn": "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Ultra Rare",
+        "rarityJa": "SR",
+        "artist": "sky CC Works",
+        "nationalPokedexNumber": 243,
+        "imageJa": "images/sets/se/jp/92.jpg",
+        "imageEn": "images/sets/se/en/121.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-93",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "093/076",
+        "numberEn": "122/103",
+        "nameJa": "メガゴルーグex",
+        "nameEn": "Mega Golurk ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1",
+            "MEGA",
+            "ex"
+        ],
+        "types": [
+            "Psychic"
+        ],
+        "hp": 350,
+        "evolvesFrom": "ゴビット",
+        "abilities": [
+            {
+                "nameJa": "きどうせいげん",
+                "nameEn": "Restricted Activation",
+                "textJa": "自分の手札が10枚以上のときにしか、このポケモンはワザが使えない。",
+                "textEn": "This Pokémon can't use attacks unless you have 10 or more cards in your hand."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ゴライアスパンチ",
+                "nameEn": "Goliath's Punch",
+                "cost": [
+                    "Psychic",
+                    "Psychic"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "300",
+                "textJa": "このポケモンにも30ダメージ。",
+                "textEn": "This Pokémon also does 30 damage to itself."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Darkness",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。メガシンカexルール: メガシンカexをきぜつしたとき、相手はサイドを3枚とる。",
+        "textEn": "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Ultra Rare",
+        "rarityJa": "SR",
+        "artist": "5ban Graphics",
+        "nationalPokedexNumber": 623,
+        "imageJa": "images/sets/se/jp/93.jpg",
+        "imageEn": "images/sets/se/en/122.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-94",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "094/076",
+        "numberEn": "123/103",
+        "nameJa": "メガカラマネロex",
+        "nameEn": "Mega Malamar ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1",
+            "MEGA",
+            "ex"
+        ],
+        "types": [
+            "Darkness"
+        ],
+        "hp": 320,
+        "evolvesFrom": "マーイーカ",
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "サイコマリオネット",
+                "nameEn": "Psychic Marionette",
+                "cost": [
+                    "Darkness",
+                    "Darkness"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "70×",
+                "textJa": "相手のベンチポケモンの数×70ダメージ。",
+                "textEn": "This attack does 70 damage for each of your opponent's Benched Pokémon."
+            },
+            {
+                "nameJa": "ぶきみなねんぱ",
+                "nameEn": "Eerie Wave",
+                "cost": [
+                    "Darkness",
+                    "Darkness",
+                    "Darkness"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "200",
+                "textJa": "相手のバトルポケモンをこんらんにする。",
+                "textEn": "Your opponent's Active Pokémon is now Confused."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Grass",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。メガシンカexルール: メガシンカexをきぜつしたとき、相手はサイドを3枚とる。",
+        "textEn": "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Ultra Rare",
+        "rarityJa": "SR",
+        "artist": "5ban Graphics",
+        "nationalPokedexNumber": 691,
+        "imageJa": "images/sets/se/jp/94.jpg",
+        "imageEn": "images/sets/se/en/123.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-95",
+        "setIdJa": "se",
+        "setIdEn": "",
+        "numberJa": "095/076",
+        "numberEn": "",
+        "nameJa": "メガレックウザex",
+        "nameEn": "",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1",
+            "MEGA",
+            "ex"
+        ],
+        "types": [
+            "Colorless"
+        ],
+        "hp": 280,
+        "evolvesFrom": "レックウザ",
+        "abilities": [
+            {
+                "nameJa": "はしゃのほうこう",
+                "nameEn": "",
+                "textJa": "自分の番に、このカードを手札からベンチに出したとき、1回使える。自分の山札を上から4枚見て、その中から基本エネルギーを1枚選び、このポケモンにつける。残りのカードはウラにして切り、山札の下にもどす。",
+                "textEn": null
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ストームエメラルダ",
+                "nameEn": "",
+                "cost": [
+                    "Fire",
+                    "Lightning",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "50×",
+                "textJa": "自分のポケモン全員についている〈草〉エネルギーと〈雷〉エネルギーの数×50ダメージ。",
+                "textEn": null
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。メガシンカexルール: メガシンカexをきぜつしたとき、相手はサイドを3枚とる。",
+        "textEn": null,
+        "regulationMark": "J",
+        "rarity": "Ultra Rare",
+        "rarityJa": "SR",
+        "artist": "5ban Graphics",
+        "nationalPokedexNumber": 384,
+        "imageJa": "images/sets/se/jp/95.jpg",
+        "imageEn": null,
+        "enAvailable": false
+    },
+    {
+        "id": "se-96",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "096/076",
+        "numberEn": "124/103",
+        "nameJa": "ファイアローex",
+        "nameEn": "Talonflame ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 2",
+            "ex"
+        ],
+        "types": [
+            "Colorless"
+        ],
+        "hp": 280,
+        "evolvesFrom": "ヒノヤコマ",
+        "abilities": [
+            {
+                "nameJa": "エキサイトダイブ",
+                "nameEn": "Excited Dive",
+                "textJa": "自分の番に、このカードを手札にあり、自分の場に同じタイプの「メガシンカex」がいるなら、1回使える。そのカードをベンチに出す。",
+                "textEn": "Once during your turn, if this Pokémon is in your hand, and if you have any Colorless Mega Evolution Pokémon ex in play, you may use this Ability. Put this Pokémon onto your Bench."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "かぎづめハント",
+                "nameEn": "Talon Hunt",
+                "cost": [
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "150",
+                "textJa": "コインを1回投げオモテなら、自分の山札から好きなカードを2枚まで選び、手札に加える。そして山札を切る。",
+                "textEn": "You may search your deck for up to 2 cards and put them into your hand. Then, shuffle your deck."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。",
+        "textEn": "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Ultra Rare",
+        "rarityJa": "SR",
+        "artist": "5ban Graphics",
+        "nationalPokedexNumber": 663,
+        "imageJa": "images/sets/se/jp/96.jpg",
+        "imageEn": "images/sets/se/en/124.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-97",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "097/076",
+        "numberEn": "126/103",
+        "nameJa": "ぼうけんのランタン",
+        "nameEn": "Adventure Lantern",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Item"
+        ],
+        "textJa": "自分の山札から「基本〈炎〉エネルギー」と「基本〈雷〉エネルギー」を1枚ずつ選び、相手に見せて、手札に加える。そして山札を切る。",
+        "textEn": "Search your deck for a Basic Fire Energy card and a Basic Lightning Energy card, reveal them, and put them into your hand. Then, shuffle your deck.",
+        "regulationMark": "J",
+        "rarity": "Ultra Rare",
+        "rarityJa": "SR",
+        "artist": "inose yukie",
+        "imageJa": "images/sets/se/jp/97.jpg",
+        "imageEn": "images/sets/se/en/126.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-98",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "098/076",
+        "numberEn": "129/103",
+        "nameJa": "ポケモンキャッチャー",
+        "nameEn": "Pokémon Catcher",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Item"
+        ],
+        "textJa": "コインを1回投げオモテなら、相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。",
+        "textEn": "Flip a coin. If heads, switch in 1 of your opponent's Benched Pokémon to the Active Spot.",
+        "regulationMark": "J",
+        "rarity": "Ultra Rare",
+        "rarityJa": "SR",
+        "artist": "Studio Bora Inc.",
+        "imageJa": "images/sets/se/jp/98.jpg",
+        "imageEn": "images/sets/se/en/129.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-99",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "099/076",
+        "numberEn": "127/103",
+        "nameJa": "とくちゅうチョッキ",
+        "nameEn": "Custom Vest",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Pokémon Tool"
+        ],
+        "textJa": "このカードをつけているポケモン（「メガシンカex」をのぞく）が、相手の「メガシンカex」から受けるワザのダメージは「-60」される。",
+        "textEn": "If the Pokémon this card is attached to isn't a Mega Evolution Pokémon ex, it takes 60 less damage from attacks from your opponent's Mega Evolution Pokémon ex (after applying Weakness and Resistance).",
+        "regulationMark": "J",
+        "rarity": "Ultra Rare",
+        "rarityJa": "SR",
+        "artist": "Toyste Beach",
+        "imageJa": "images/sets/se/jp/99.jpg",
+        "imageEn": "images/sets/se/en/127.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-100",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "100/076",
+        "numberEn": "128/103",
+        "nameJa": "MCの盛り上げ",
+        "nameEn": "Emcee's Hype",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Supporter"
+        ],
+        "textJa": "自分の山札を2枚引く。相手のサイドの残り枚数が3枚以下なら、さらに2枚引く。",
+        "textEn": "Draw 2 cards. If your opponent has 3 or fewer Prize cards remaining, draw 2 more cards.",
+        "regulationMark": "J",
+        "rarity": "Ultra Rare",
+        "rarityJa": "SR",
+        "artist": "DOM",
+        "imageJa": "images/sets/se/jp/100.jpg",
+        "imageEn": "images/sets/se/en/128.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-101",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "101/076",
+        "numberEn": "125/103",
+        "nameJa": "ギリー",
+        "nameEn": "Aarune",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Supporter"
+        ],
+        "textJa": "自分の山札からサポートとスタジアムを合計3枚まで選び、相手に見せて、手札に加える。そして山札を切る。",
+        "textEn": "Search your deck for up to 3 in any combination of Supporter and Stadium cards, reveal them, and put them into your hand. Then, shuffle your deck.",
+        "regulationMark": "J",
+        "rarity": "Ultra Rare",
+        "rarityJa": "SR",
+        "artist": "Sanosuke Sakuma",
+        "imageJa": "images/sets/se/jp/101.jpg",
+        "imageEn": "images/sets/se/en/125.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-102",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "102/076",
+        "numberEn": "131/103",
+        "nameJa": "ヒガナの信頼",
+        "nameEn": "Zinnia's Trust",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Supporter"
+        ],
+        "textJa": "自分のバトルポケモンをベンチポケモンと入れ替える。その後、ベンチに入れ替えたポケモンについているエネルギーを1個選び、新しいバトルポケモンにつけ替える。",
+        "textEn": "Switch your Active Pokémon with 1 of your Benched Pokémon. If you do, move an Energy from the Pokémon you moved to your Bench to the new Active Pokémon.",
+        "regulationMark": "J",
+        "rarity": "Ultra Rare",
+        "rarityJa": "SR",
+        "artist": "GIDORA",
+        "imageJa": "images/sets/se/jp/102.jpg",
+        "imageEn": "images/sets/se/en/131.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-103",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "103/076",
+        "numberEn": "130/103",
+        "nameJa": "フウとランの修行",
+        "nameEn": "Tate & Liza's Training",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Supporter"
+        ],
+        "textJa": "自分の山札を2枚引く。その後、名前に「伝説」とつくスタジアムが場に出ているなら、この「フウとランの修行」はトラッシュせず、手札にもどす。",
+        "textEn": "Draw 2 cards. If you drew any cards in this way, and if a Stadium that has \"Legendary\" in its name is in play, put this Tate & Liza's Training into your hand instead of the discard pile.",
+        "regulationMark": "J",
+        "rarity": "Ultra Rare",
+        "rarityJa": "SR",
+        "artist": "Yuu Nishida",
+        "imageJa": "images/sets/se/jp/103.jpg",
+        "imageEn": "images/sets/se/en/130.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-104",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "104/076",
+        "numberEn": "133/103",
+        "nameJa": "グロウ〈草〉エネルギー",
+        "nameEn": "Growing Grass Energy",
+        "supertype": "Energy",
+        "subtypes": [
+            "Special"
+        ],
+        "textJa": "このカードは、ポケモンについているかぎり、〈草〉エネルギー1個ぶんとしてはたらく。このカードをつけている〈草〉ポケモンは、最大HPが「+20」される。",
+        "textEn": "As long as this card is attached to a Pokémon, it provides Grass Energy.\n \nThe Grass Pokémon this card is attached to gets +20 HP.",
+        "regulationMark": "J",
+        "rarity": "Ultra Rare",
+        "rarityJa": "SR",
+        "artist": "",
+        "imageJa": "images/sets/se/jp/104.jpg",
+        "imageEn": "images/sets/se/en/133.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-105",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "105/076",
+        "numberEn": "134/103",
+        "nameJa": "ニトロ〈炎〉エネルギー",
+        "nameEn": "Nitro Fire Energy",
+        "supertype": "Energy",
+        "subtypes": [
+            "Special"
+        ],
+        "textJa": "このカードは、ポケモンについているかぎり、〈炎〉エネルギー1個ぶんとしてはたらく。このカードをつけている〈炎〉ポケモンが使うワザの効果で、このカードがトラッシュされたなら、ワザのダメージや効果のあとに、手札にもどす。",
+        "textEn": "As long as this card is attached to a Pokémon, it provides Fire Energy.\n \nIf this card is discarded by an effect of an attack used by the Fire Pokémon this card is attached to, put this card into your hand after attack damage and effects.",
+        "regulationMark": "J",
+        "rarity": "Ultra Rare",
+        "rarityJa": "SR",
+        "artist": "",
+        "imageJa": "images/sets/se/jp/105.jpg",
+        "imageEn": "images/sets/se/en/134.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-106",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "106/076",
+        "numberEn": "132/103",
+        "nameJa": "バブル〈水〉エネルギー",
+        "nameEn": "Bubbly Water Energy",
+        "supertype": "Energy",
+        "subtypes": [
+            "Special"
+        ],
+        "textJa": "このカードは、ポケモンについているかぎり、〈水〉エネルギー1個ぶんとしてはたらく。このカードをつけている〈水〉ポケモンは、特殊状態にならず、受けている特殊状態は、すべて回復する。",
+        "textEn": "As long as this card is attached to a Pokémon, it provides Water Energy.\n \nThe Water Pokémon this card is attached to recovers from all Special Conditions and can't be affected by any Special Conditions.",
+        "regulationMark": "J",
+        "rarity": "Ultra Rare",
+        "rarityJa": "SR",
+        "artist": "",
+        "imageJa": "images/sets/se/jp/106.jpg",
+        "imageEn": "images/sets/se/en/132.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-107",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "107/076",
+        "numberEn": "135/103",
+        "nameJa": "メガグソクムシャex",
+        "nameEn": "Mega Golisopod ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1",
+            "MEGA",
+            "ex"
+        ],
+        "types": [
+            "Grass"
+        ],
+        "hp": 340,
+        "evolvesFrom": "コソクムシ",
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "とどめをさす",
+                "nameEn": "Finishing Blow",
+                "cost": [
+                    "Grass"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "60+",
+                "textJa": "相手のバトルポケモンにダメカンがのっているなら、160ダメージ追加。",
+                "textEn": "If your opponent's Active Pokémon already has any damage counters on it, this attack does 160 more damage."
+            },
+            {
+                "nameJa": "クワトロホールド",
+                "nameEn": "Quadruple Hold",
+                "cost": [
+                    "Colorless",
+                    "Colorless",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "160",
+                "textJa": "次の相手の番、このワザを受けたポケモンは、にげられない。",
+                "textEn": "During your opponent's next turn, the Defending Pokémon can't retreat."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fire",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。メガシンカexルール: メガシンカexをきぜつしたとき、相手はサイドを3枚とる。",
+        "textEn": "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Special Illustration Rare",
+        "rarityJa": "SAR",
+        "artist": "nagimiso",
+        "nationalPokedexNumber": 853,
+        "imageJa": "images/sets/se/jp/107.jpg",
+        "imageEn": "images/sets/se/en/135.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-108",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "108/076",
+        "numberEn": "136/103",
+        "nameJa": "ライコウex",
+        "nameEn": "Raikou ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Basic",
+            "ex"
+        ],
+        "types": [
+            "Lightning"
+        ],
+        "hp": 200,
+        "evolvesFrom": null,
+        "abilities": [],
+        "attacks": [
+            {
+                "nameJa": "いかずちをまとう",
+                "nameEn": "Thunder-Clad",
+                "cost": [
+                    "Lightning"
+                ],
+                "convertedEnergyCost": 1,
+                "damage": "",
+                "textJa": "このワザは、先攻プレイヤーの最初の番でも使える。自分の山札からエネルギーを1枚選び、このポケモンにつける。そして山札を切る。",
+                "textEn": "If you go first, you can use this attack during your first turn. Search your deck for an Energy card and attach it to this Pokémon. Then, shuffle your deck."
+            },
+            {
+                "nameJa": "パワーラッシュ",
+                "nameEn": "Power Rush",
+                "cost": [
+                    "Lightning",
+                    "Lightning",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "200",
+                "textJa": "コインを1回投げウラなら、次の自分の番、このポケモンはワザが使えない。",
+                "textEn": "Flip a coin. If tails, during your next turn, this Pokémon can't use attacks."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Fighting",
+                "value": "×2"
+            }
+        ],
+        "resistances": [],
+        "retreatCost": [],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。",
+        "textEn": "Pokémon ex rule: When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Special Illustration Rare",
+        "rarityJa": "SAR",
+        "artist": "Oku",
+        "nationalPokedexNumber": 243,
+        "imageJa": "images/sets/se/jp/108.jpg",
+        "imageEn": "images/sets/se/en/136.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-109",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "109/076",
+        "numberEn": "137/103",
+        "nameJa": "メガゴルーグex",
+        "nameEn": "Mega Golurk ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1",
+            "MEGA",
+            "ex"
+        ],
+        "types": [
+            "Psychic"
+        ],
+        "hp": 350,
+        "evolvesFrom": "ゴビット",
+        "abilities": [
+            {
+                "nameJa": "きどうせいげん",
+                "nameEn": "Restricted Activation",
+                "textJa": "自分の手札が10枚以上のときにしか、このポケモンはワザが使えない。",
+                "textEn": "This Pokémon can't use attacks unless you have 10 or more cards in your hand."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ゴライアスパンチ",
+                "nameEn": "Goliath's Punch",
+                "cost": [
+                    "Psychic",
+                    "Psychic"
+                ],
+                "convertedEnergyCost": 2,
+                "damage": "300",
+                "textJa": "このポケモンにも30ダメージ。",
+                "textEn": "This Pokémon also does 30 damage to itself."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Darkness",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。メガシンカexルール: メガシンカexをきぜつしたとき、相手はサイドを3枚とる。",
+        "textEn": "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Special Illustration Rare",
+        "rarityJa": "SAR",
+        "artist": "Takashi Nakamura",
+        "nationalPokedexNumber": 623,
+        "imageJa": "images/sets/se/jp/109.jpg",
+        "imageEn": "images/sets/se/en/137.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-110",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "110/076",
+        "numberEn": "138/103",
+        "nameJa": "メガレックウザex",
+        "nameEn": "Mega Rayquaza ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1",
+            "MEGA",
+            "ex"
+        ],
+        "types": [
+            "Colorless"
+        ],
+        "hp": 280,
+        "evolvesFrom": "レックウザ",
+        "abilities": [
+            {
+                "nameJa": "はしゃのほうこう",
+                "nameEn": "Ruler's Roar",
+                "textJa": "自分の番に、このカードを手札からベンチに出したとき、1回使える。自分の山札を上から4枚見て、その中から基本エネルギーを1枚選び、このポケモンにつける。残りのカードはウラにして切り、山札の下にもどす。",
+                "textEn": "Once during your turn, when you play this Pokémon from your hand onto your Bench, you may use this Ability. Look at the top 4 cards of your deck and attach a Basic Energy card you find there to this Pokémon. Shuffle the other cards and put them on the bottom of your deck."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ストームエメラルダ",
+                "nameEn": "Storm Emerald",
+                "cost": [
+                    "Fire",
+                    "Lightning",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "50×",
+                "textJa": "自分のポケモン全員についている〈草〉エネルギーと〈雷〉エネルギーの数×50ダメージ。",
+                "textEn": "This attack does 50 damage for each Fire Energy and each Lightning Energy attached to all of your Pokémon."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。メガシンカexルール: メガシンカexをきぜつしたとき、相手はサイドを3枚とる。",
+        "textEn": "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Special Illustration Rare",
+        "rarityJa": "SAR",
+        "artist": "Kazuki Minami",
+        "nationalPokedexNumber": 384,
+        "imageJa": "images/sets/se/jp/110.jpg",
+        "imageEn": "images/sets/se/en/138.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-111",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "111/076",
+        "numberEn": "139/103",
+        "nameJa": "ギリー",
+        "nameEn": "Aarune",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Supporter"
+        ],
+        "textJa": "自分の山札からサポートとスタジアムを合計3枚まで選び、相手に見せて、手札に加える。そして山札を切る。",
+        "textEn": "Search your deck for up to 3 in any combination of Supporter and Stadium cards, reveal them, and put them into your hand. Then, shuffle your deck.",
+        "regulationMark": "J",
+        "rarity": "Special Illustration Rare",
+        "rarityJa": "SAR",
+        "artist": "Shimarisu Yukichi",
+        "imageJa": "images/sets/se/jp/111.jpg",
+        "imageEn": "images/sets/se/en/139.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-112",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "112/076",
+        "numberEn": "140/103",
+        "nameJa": "ヒガナの信頼",
+        "nameEn": "Zinnia's Trust",
+        "supertype": "Trainer",
+        "subtypes": [
+            "Supporter"
+        ],
+        "textJa": "自分のバトルポケモンをベンチポケモンと入れ替える。その後、ベンチに入れ替えたポケモンについているエネルギーを1個選び、新しいバトルポケモンにつけ替える。",
+        "textEn": "Switch your Active Pokémon with 1 of your Benched Pokémon. If you do, move an Energy from the Pokémon you moved to your Bench to the new Active Pokémon.",
+        "regulationMark": "J",
+        "rarity": "Special Illustration Rare",
+        "rarityJa": "SAR",
+        "artist": "Teeziro",
+        "imageJa": "images/sets/se/jp/112.jpg",
+        "imageEn": "images/sets/se/en/140.jpg",
+        "enAvailable": true
+    },
+    {
+        "id": "se-113",
+        "setIdJa": "se",
+        "setIdEn": "dlr",
+        "numberJa": "113/076",
+        "numberEn": "141/103",
+        "nameJa": "メガレックウザex",
+        "nameEn": "Mega Rayquaza ex",
+        "supertype": "Pokémon",
+        "subtypes": [
+            "Stage 1",
+            "MEGA",
+            "ex"
+        ],
+        "types": [
+            "Colorless"
+        ],
+        "hp": 280,
+        "evolvesFrom": "レックウザ",
+        "abilities": [
+            {
+                "nameJa": "はしゃのほうこう",
+                "nameEn": "Ruler's Roar",
+                "textJa": "自分の番に、このカードを手札からベンチに出したとき、1回使える。自分の山札を上から4枚見て、その中から基本エネルギーを1枚選び、このポケモンにつける。残りのカードはウラにして切り、山札の下にもどす。",
+                "textEn": "Once during your turn, when you play this Pokémon from your hand onto your Bench, you may use this Ability. Look at the top 4 cards of your deck and attach a Basic Energy card you find there to this Pokémon. Shuffle the other cards and put them on the bottom of your deck."
+            }
+        ],
+        "attacks": [
+            {
+                "nameJa": "ストームエメラルダ",
+                "nameEn": "Storm Emerald",
+                "cost": [
+                    "Fire",
+                    "Lightning",
+                    "Colorless"
+                ],
+                "convertedEnergyCost": 3,
+                "damage": "50×",
+                "textJa": "自分のポケモン全員についている〈草〉エネルギーと〈雷〉エネルギーの数×50ダメージ。",
+                "textEn": "This attack does 50 damage for each Fire Energy and each Lightning Energy attached to all of your Pokémon."
+            }
+        ],
+        "weaknesses": [
+            {
+                "type": "Lightning",
+                "value": "×2"
+            }
+        ],
+        "resistances": [
+            {
+                "type": "Fighting",
+                "value": "-30"
+            }
+        ],
+        "retreatCost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+        ],
+        "textJa": "ポケモンexルール: ポケモンexがきぜつしたとき、相手はサイドを2枚とる。メガシンカexルール: メガシンカexをきぜつしたとき、相手はサイドを3枚とる。",
+        "textEn": "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards.",
+        "regulationMark": "J",
+        "rarity": "Mega Hyper Rare",
+        "rarityJa": "MUR",
+        "artist": "takuyoa",
+        "nationalPokedexNumber": 384,
+        "imageJa": "images/sets/se/jp/113.jpg",
+        "imageEn": "images/sets/se/en/141.jpg",
+        "enAvailable": true
+    }
+]

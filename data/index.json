@@ -1,5 +1,1907 @@
 [
   {
+    "id": "se-1",
+    "setIdJa": "se",
+    "nameJa": "ヘラクロス",
+    "nameEn": "Heracross",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Grass"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/1.jpg",
+    "imageEn": "images/sets/se/en/1.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-2",
+    "setIdJa": "se",
+    "nameJa": "アメタマ",
+    "nameEn": "Surskit",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Grass"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/2.jpg",
+    "imageEn": "images/sets/se/en/2.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-3",
+    "setIdJa": "se",
+    "nameJa": "アメモース",
+    "nameEn": "Masquerain",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Grass"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/3.jpg",
+    "imageEn": "images/sets/se/en/3.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-4",
+    "setIdJa": "se",
+    "nameJa": "サボネア",
+    "nameEn": "Cacnea",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Grass"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/4.jpg",
+    "imageEn": "images/sets/se/en/4.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-5",
+    "setIdJa": "se",
+    "nameJa": "ノクタス",
+    "nameEn": "Cacturne",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Grass"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/5.jpg",
+    "imageEn": "images/sets/se/en/5.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-6",
+    "setIdJa": "se",
+    "nameJa": "ミツハニー",
+    "nameEn": "Combee",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Grass"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/6.jpg",
+    "imageEn": "images/sets/se/en/6.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-7",
+    "setIdJa": "se",
+    "nameJa": "ビークイン",
+    "nameEn": "Vespiquen",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Grass"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/7.jpg",
+    "imageEn": "images/sets/se/en/7.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-8",
+    "setIdJa": "se",
+    "nameJa": "コソクムシ",
+    "nameEn": "Wimpod",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Grass"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/8.jpg",
+    "imageEn": "images/sets/se/en/10.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-9",
+    "setIdJa": "se",
+    "nameJa": "メガグソクムシャex",
+    "nameEn": "Mega Golisopod ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1",
+      "MEGA",
+      "ex"
+    ],
+    "types": [
+      "Grass"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/9.jpg",
+    "imageEn": "images/sets/se/en/11.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-10",
+    "setIdJa": "se",
+    "nameJa": "ガーディ",
+    "nameEn": "Growlithe",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Fire"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/10.jpg",
+    "imageEn": "images/sets/se/en/18.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-11",
+    "setIdJa": "se",
+    "nameJa": "ウインディ",
+    "nameEn": "Arcanine",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Fire"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/11.jpg",
+    "imageEn": "images/sets/se/en/19.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-12",
+    "setIdJa": "se",
+    "nameJa": "ブーバー",
+    "nameEn": "Magmar",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Fire"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/12.jpg",
+    "imageEn": "images/sets/se/en/20.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-13",
+    "setIdJa": "se",
+    "nameJa": "ブーバーン",
+    "nameEn": "Magmortar",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Fire"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/13.jpg",
+    "imageEn": "images/sets/se/en/21.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-14",
+    "setIdJa": "se",
+    "nameJa": "コータス",
+    "nameEn": "Torkoal",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Fire"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/14.jpg",
+    "imageEn": "images/sets/se/en/22.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-15",
+    "setIdJa": "se",
+    "nameJa": "ヒートロトムex",
+    "nameEn": "Heat Rotom ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic",
+      "ex"
+    ],
+    "types": [
+      "Fire"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/15.jpg",
+    "imageEn": "images/sets/se/en/23.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-16",
+    "setIdJa": "se",
+    "nameJa": "クイタラン",
+    "nameEn": "Heatmor",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Fire"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/16.jpg",
+    "imageEn": "images/sets/se/en/24.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-17",
+    "setIdJa": "se",
+    "nameJa": "マンタイン",
+    "nameEn": "Mantine",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Water"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/17.jpg",
+    "imageEn": "images/sets/se/en/25.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-18",
+    "setIdJa": "se",
+    "nameJa": "カイオーガ",
+    "nameEn": "Kyogre",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Water"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/18.jpg",
+    "imageEn": "images/sets/se/en/26.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-19",
+    "setIdJa": "se",
+    "nameJa": "プルリル",
+    "nameEn": "Frillish",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Water"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/19.jpg",
+    "imageEn": "images/sets/se/en/27.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-20",
+    "setIdJa": "se",
+    "nameJa": "ブルンゲル",
+    "nameEn": "Jellicent",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Water"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/20.jpg",
+    "imageEn": "images/sets/se/en/28.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-21",
+    "setIdJa": "se",
+    "nameJa": "ヨワシex",
+    "nameEn": "Wishiwashi ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic",
+      "ex"
+    ],
+    "types": [
+      "Water"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/21.jpg",
+    "imageEn": "images/sets/se/en/29.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-22",
+    "setIdJa": "se",
+    "nameJa": "エレブー",
+    "nameEn": "Electabuzz",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Lightning"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/22.jpg",
+    "imageEn": "images/sets/se/en/30.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-23",
+    "setIdJa": "se",
+    "nameJa": "エレキブル",
+    "nameEn": "Electivire",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Lightning"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/23.jpg",
+    "imageEn": "images/sets/se/en/31.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-24",
+    "setIdJa": "se",
+    "nameJa": "ライコウex",
+    "nameEn": "Raikou ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic",
+      "ex"
+    ],
+    "types": [
+      "Lightning"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/24.jpg",
+    "imageEn": "images/sets/se/en/33.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-25",
+    "setIdJa": "se",
+    "nameJa": "ボルトロス",
+    "nameEn": "Thundurus",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Lightning"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/25.jpg",
+    "imageEn": "images/sets/se/en/35.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-26",
+    "setIdJa": "se",
+    "nameJa": "バチンウニ",
+    "nameEn": "Pincurchin",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Lightning"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/26.jpg",
+    "imageEn": "images/sets/se/en/36.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-27",
+    "setIdJa": "se",
+    "nameJa": "カイデン",
+    "nameEn": "Wattrel",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Lightning"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/27.jpg",
+    "imageEn": "images/sets/se/en/40.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-28",
+    "setIdJa": "se",
+    "nameJa": "タイカイデン",
+    "nameEn": "Kilowattrel",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Lightning"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/28.jpg",
+    "imageEn": "images/sets/se/en/41.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-29",
+    "setIdJa": "se",
+    "nameJa": "スリープ",
+    "nameEn": "Drowzee",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Psychic"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/29.jpg",
+    "imageEn": "images/sets/se/en/43.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-30",
+    "setIdJa": "se",
+    "nameJa": "スリーパー",
+    "nameEn": "Hypno",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Psychic"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/30.jpg",
+    "imageEn": "images/sets/se/en/44.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-31",
+    "setIdJa": "se",
+    "nameJa": "ギラティナ",
+    "nameEn": "Giratina",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Psychic"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/31.jpg",
+    "imageEn": "images/sets/se/en/45.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-32",
+    "setIdJa": "se",
+    "nameJa": "ゴビット",
+    "nameEn": "Golett",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Psychic"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/32.jpg",
+    "imageEn": "images/sets/se/en/46.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-33",
+    "setIdJa": "se",
+    "nameJa": "メガゴルーグex",
+    "nameEn": "Mega Golurk ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1",
+      "MEGA",
+      "ex"
+    ],
+    "types": [
+      "Psychic"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/33.jpg",
+    "imageEn": "images/sets/se/en/47.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-34",
+    "setIdJa": "se",
+    "nameJa": "ラブトロス",
+    "nameEn": "Enamorus",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Psychic"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/34.jpg",
+    "imageEn": "images/sets/se/en/48.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-35",
+    "setIdJa": "se",
+    "nameJa": "サンド",
+    "nameEn": "Sandshrew",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Fighting"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/35.jpg",
+    "imageEn": "images/sets/se/en/49.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-36",
+    "setIdJa": "se",
+    "nameJa": "サンドパン",
+    "nameEn": "Sandslash",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Fighting"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/36.jpg",
+    "imageEn": "images/sets/se/en/50.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-37",
+    "setIdJa": "se",
+    "nameJa": "イワーク",
+    "nameEn": "Onix",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Fighting"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/37.jpg",
+    "imageEn": "images/sets/se/en/51.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-38",
+    "setIdJa": "se",
+    "nameJa": "ハガネール",
+    "nameEn": "Steelix",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Fighting"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/38.jpg",
+    "imageEn": "images/sets/se/en/52.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-39",
+    "setIdJa": "se",
+    "nameJa": "グラードン",
+    "nameEn": "Groudon",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Fighting"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/39.jpg",
+    "imageEn": "images/sets/se/en/53.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-40",
+    "setIdJa": "se",
+    "nameJa": "ランドロス",
+    "nameEn": "Landorus",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Fighting"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/40.jpg",
+    "imageEn": "images/sets/se/en/54.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-41",
+    "setIdJa": "se",
+    "nameJa": "ニドラン♀",
+    "nameEn": "Nidoran♀",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Darkness"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/41.jpg",
+    "imageEn": "images/sets/se/en/55.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-42",
+    "setIdJa": "se",
+    "nameJa": "ニドリーナ",
+    "nameEn": "Nidorina",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Darkness"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/42.jpg",
+    "imageEn": "images/sets/se/en/56.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-43",
+    "setIdJa": "se",
+    "nameJa": "ニドクイン",
+    "nameEn": "Nidoqueen",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 2"
+    ],
+    "types": [
+      "Darkness"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/43.jpg",
+    "imageEn": "images/sets/se/en/57.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-44",
+    "setIdJa": "se",
+    "nameJa": "イトマル",
+    "nameEn": "Spinarak",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Darkness"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/44.jpg",
+    "imageEn": "images/sets/se/en/58.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-45",
+    "setIdJa": "se",
+    "nameJa": "アリアドス",
+    "nameEn": "Ariados",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Darkness"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/45.jpg",
+    "imageEn": "images/sets/se/en/59.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-46",
+    "setIdJa": "se",
+    "nameJa": "ヤミラミ",
+    "nameEn": "Sableye",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Darkness"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/46.jpg",
+    "imageEn": "images/sets/se/en/60.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-47",
+    "setIdJa": "se",
+    "nameJa": "マーイーカ",
+    "nameEn": "Inkay",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Darkness"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/47.jpg",
+    "imageEn": "images/sets/se/en/68.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-48",
+    "setIdJa": "se",
+    "nameJa": "メガカラマネロex",
+    "nameEn": "Mega Malamar ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1",
+      "MEGA",
+      "ex"
+    ],
+    "types": [
+      "Darkness"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/48.jpg",
+    "imageEn": "images/sets/se/en/69.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-49",
+    "setIdJa": "se",
+    "nameJa": "クリムガン",
+    "nameEn": "Druddigon",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Dragon"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/49.jpg",
+    "imageEn": "images/sets/se/en/72.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-50",
+    "setIdJa": "se",
+    "nameJa": "ジャラコ",
+    "nameEn": "Jangmo-o",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Dragon"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/50.jpg",
+    "imageEn": "images/sets/se/en/73.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-51",
+    "setIdJa": "se",
+    "nameJa": "ジャランゴ",
+    "nameEn": "Hakamo-o",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Dragon"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/51.jpg",
+    "imageEn": "images/sets/se/en/74.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-52",
+    "setIdJa": "se",
+    "nameJa": "ジャラランガ",
+    "nameEn": "Kommo-o",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 2"
+    ],
+    "types": [
+      "Dragon"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/52.jpg",
+    "imageEn": "images/sets/se/en/75.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-53",
+    "setIdJa": "se",
+    "nameJa": "モトトカゲ",
+    "nameEn": "Cyclizar",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Dragon"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/53.jpg",
+    "imageEn": "images/sets/se/en/76.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-54",
+    "setIdJa": "se",
+    "nameJa": "ルリリ",
+    "nameEn": "Azurill",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Colorless"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/54.jpg",
+    "imageEn": "images/sets/se/en/80.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-55",
+    "setIdJa": "se",
+    "nameJa": "チルット",
+    "nameEn": "Swablu",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Colorless"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/55.jpg",
+    "imageEn": "images/sets/se/en/81.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-56",
+    "setIdJa": "se",
+    "nameJa": "チルタリス",
+    "nameEn": "Altaria",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Colorless"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/56.jpg",
+    "imageEn": "images/sets/se/en/82.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-57",
+    "setIdJa": "se",
+    "nameJa": "カクレオン",
+    "nameEn": "Kecleon",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Colorless"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/57.jpg",
+    "imageEn": "images/sets/se/en/83.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-58",
+    "setIdJa": "se",
+    "nameJa": "メガレックウザex",
+    "nameEn": "Mega Rayquaza ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1",
+      "MEGA",
+      "ex"
+    ],
+    "types": [
+      "Colorless"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/58.jpg",
+    "imageEn": "images/sets/se/en/84.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-59",
+    "setIdJa": "se",
+    "nameJa": "トルネロス",
+    "nameEn": "Tornadus",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Colorless"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/59.jpg",
+    "imageEn": "images/sets/se/en/85.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-60",
+    "setIdJa": "se",
+    "nameJa": "ヤヤコマ",
+    "nameEn": "Fletchling",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Colorless"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/60.jpg",
+    "imageEn": "images/sets/se/en/86.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-61",
+    "setIdJa": "se",
+    "nameJa": "ヒノヤコマ",
+    "nameEn": "Fletchinder",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Colorless"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/61.jpg",
+    "imageEn": "images/sets/se/en/87.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-62",
+    "setIdJa": "se",
+    "nameJa": "ファイアローex",
+    "nameEn": "Talonflame ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 2",
+      "ex"
+    ],
+    "types": [
+      "Colorless"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/62.jpg",
+    "imageEn": "images/sets/se/en/88.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-63",
+    "setIdJa": "se",
+    "nameJa": "おいしいおむすび",
+    "nameEn": "Tasty Rice Ball",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Item"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/63.jpg",
+    "imageEn": "images/sets/se/en/101.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-64",
+    "setIdJa": "se",
+    "nameJa": "ぼうけんのランタン",
+    "nameEn": "Adventure Lantern",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Item"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/64.jpg",
+    "imageEn": "images/sets/se/en/90.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-65",
+    "setIdJa": "se",
+    "nameJa": "とくちゅうチョッキ",
+    "nameEn": "Custom Vest",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Pokémon Tool"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/65.jpg",
+    "imageEn": "images/sets/se/en/91.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-66",
+    "setIdJa": "se",
+    "nameJa": "メガレックウザキャップ",
+    "nameEn": "Mega Rayquaza Cap",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Pokémon Tool"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/66.jpg",
+    "imageEn": "images/sets/se/en/100.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-67",
+    "setIdJa": "se",
+    "nameJa": "MCの盛り上げ",
+    "nameEn": "Emcee's Hype",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Supporter"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/67.jpg",
+    "imageEn": "images/sets/se/en/92.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-68",
+    "setIdJa": "se",
+    "nameJa": "ギリー",
+    "nameEn": "Aarune",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Supporter"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/68.jpg",
+    "imageEn": "images/sets/se/en/89.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-69",
+    "setIdJa": "se",
+    "nameJa": "ヒガナの信頼",
+    "nameEn": "Zinnia's Trust",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Supporter"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/69.jpg",
+    "imageEn": "images/sets/se/en/103.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-70",
+    "setIdJa": "se",
+    "nameJa": "フウとランの修行",
+    "nameEn": "Tate & Liza's Training",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Supporter"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/70.jpg",
+    "imageEn": "images/sets/se/en/102.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-71",
+    "setIdJa": "se",
+    "nameJa": "伝説の海溝",
+    "nameEn": "Legendary Trench",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Stadium"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/71.jpg",
+    "imageEn": "images/sets/se/en/98.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-72",
+    "setIdJa": "se",
+    "nameJa": "伝説の海溝",
+    "nameEn": "Legendary Trench",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Stadium"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/72.jpg",
+    "imageEn": "images/sets/se/en/99.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-73",
+    "setIdJa": "se",
+    "nameJa": "伝説の山頂",
+    "nameEn": "Legendary Summit",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Stadium"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/73.jpg",
+    "imageEn": "images/sets/se/en/96.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-74",
+    "setIdJa": "se",
+    "nameJa": "伝説の山頂",
+    "nameEn": "Legendary Summit",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Stadium"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/74.jpg",
+    "imageEn": "images/sets/se/en/97.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-75",
+    "setIdJa": "se",
+    "nameJa": "伝説の溶岩洞",
+    "nameEn": "Legendary Pyroduct",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Stadium"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/75.jpg",
+    "imageEn": "images/sets/se/en/94.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-76",
+    "setIdJa": "se",
+    "nameJa": "伝説の溶岩洞",
+    "nameEn": "Legendary Pyroduct",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Stadium"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/76.jpg",
+    "imageEn": "images/sets/se/en/95.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-77",
+    "setIdJa": "se",
+    "nameJa": "アメモース",
+    "nameEn": "Masquerain",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Grass"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/77.jpg",
+    "imageEn": "images/sets/se/en/104.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-78",
+    "setIdJa": "se",
+    "nameJa": "ガーディ",
+    "nameEn": "Growlithe",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Fire"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/78.jpg",
+    "imageEn": "images/sets/se/en/106.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-79",
+    "setIdJa": "se",
+    "nameJa": "ブーバーン",
+    "nameEn": "Magmortar",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Fire"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/79.jpg",
+    "imageEn": "images/sets/se/en/107.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-80",
+    "setIdJa": "se",
+    "nameJa": "カイオーガ",
+    "nameEn": "",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Water"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/80.jpg",
+    "imageEn": null,
+    "enAvailable": false
+  },
+  {
+    "id": "se-81",
+    "setIdJa": "se",
+    "nameJa": "エレキブル",
+    "nameEn": "Electivire",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Lightning"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/81.jpg",
+    "imageEn": "images/sets/se/en/108.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-82",
+    "setIdJa": "se",
+    "nameJa": "バチンウニ",
+    "nameEn": "Pincurchin",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Lightning"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/82.jpg",
+    "imageEn": "images/sets/se/en/109.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-83",
+    "setIdJa": "se",
+    "nameJa": "ラブトロス",
+    "nameEn": "Enamorus",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Psychic"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/83.jpg",
+    "imageEn": "images/sets/se/en/110.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-84",
+    "setIdJa": "se",
+    "nameJa": "グラードン",
+    "nameEn": "Groudon",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Fighting"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/84.jpg",
+    "imageEn": "images/sets/se/en/111.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-85",
+    "setIdJa": "se",
+    "nameJa": "マーイーカ",
+    "nameEn": "Inkay",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Darkness"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/85.jpg",
+    "imageEn": "images/sets/se/en/113.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-86",
+    "setIdJa": "se",
+    "nameJa": "ルリリ",
+    "nameEn": "Azurill",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Colorless"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/86.jpg",
+    "imageEn": "images/sets/se/en/115.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-87",
+    "setIdJa": "se",
+    "nameJa": "チルタリス",
+    "nameEn": "Altaria",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1"
+    ],
+    "types": [
+      "Colorless"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/87.jpg",
+    "imageEn": "images/sets/se/en/116.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-88",
+    "setIdJa": "se",
+    "nameJa": "カクレオン",
+    "nameEn": "Kecleon",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Colorless"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/88.jpg",
+    "imageEn": "images/sets/se/en/117.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-89",
+    "setIdJa": "se",
+    "nameJa": "メガグソクムシャex",
+    "nameEn": "Mega Golisopod ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1",
+      "MEGA",
+      "ex"
+    ],
+    "types": [
+      "Grass"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/89.jpg",
+    "imageEn": "images/sets/se/en/118.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-90",
+    "setIdJa": "se",
+    "nameJa": "ヒートロトムex",
+    "nameEn": "Heat Rotom ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic",
+      "ex"
+    ],
+    "types": [
+      "Fire"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/90.jpg",
+    "imageEn": "images/sets/se/en/119.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-91",
+    "setIdJa": "se",
+    "nameJa": "ヨワシex",
+    "nameEn": "Wishiwashi ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic",
+      "ex"
+    ],
+    "types": [
+      "Water"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/91.jpg",
+    "imageEn": "images/sets/se/en/120.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-92",
+    "setIdJa": "se",
+    "nameJa": "ライコウex",
+    "nameEn": "Raikou ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic",
+      "ex"
+    ],
+    "types": [
+      "Lightning"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/92.jpg",
+    "imageEn": "images/sets/se/en/121.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-93",
+    "setIdJa": "se",
+    "nameJa": "メガゴルーグex",
+    "nameEn": "Mega Golurk ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1",
+      "MEGA",
+      "ex"
+    ],
+    "types": [
+      "Psychic"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/93.jpg",
+    "imageEn": "images/sets/se/en/122.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-94",
+    "setIdJa": "se",
+    "nameJa": "メガカラマネロex",
+    "nameEn": "Mega Malamar ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1",
+      "MEGA",
+      "ex"
+    ],
+    "types": [
+      "Darkness"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/94.jpg",
+    "imageEn": "images/sets/se/en/123.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-95",
+    "setIdJa": "se",
+    "nameJa": "メガレックウザex",
+    "nameEn": "",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1",
+      "MEGA",
+      "ex"
+    ],
+    "types": [
+      "Colorless"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/95.jpg",
+    "imageEn": null,
+    "enAvailable": false
+  },
+  {
+    "id": "se-96",
+    "setIdJa": "se",
+    "nameJa": "ファイアローex",
+    "nameEn": "Talonflame ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 2",
+      "ex"
+    ],
+    "types": [
+      "Colorless"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/96.jpg",
+    "imageEn": "images/sets/se/en/124.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-97",
+    "setIdJa": "se",
+    "nameJa": "ぼうけんのランタン",
+    "nameEn": "Adventure Lantern",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Item"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/97.jpg",
+    "imageEn": "images/sets/se/en/126.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-98",
+    "setIdJa": "se",
+    "nameJa": "ポケモンキャッチャー",
+    "nameEn": "Pokémon Catcher",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Item"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/98.jpg",
+    "imageEn": "images/sets/se/en/129.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-99",
+    "setIdJa": "se",
+    "nameJa": "とくちゅうチョッキ",
+    "nameEn": "Custom Vest",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Pokémon Tool"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/99.jpg",
+    "imageEn": "images/sets/se/en/127.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-100",
+    "setIdJa": "se",
+    "nameJa": "MCの盛り上げ",
+    "nameEn": "Emcee's Hype",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Supporter"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/100.jpg",
+    "imageEn": "images/sets/se/en/128.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-101",
+    "setIdJa": "se",
+    "nameJa": "ギリー",
+    "nameEn": "Aarune",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Supporter"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/101.jpg",
+    "imageEn": "images/sets/se/en/125.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-102",
+    "setIdJa": "se",
+    "nameJa": "ヒガナの信頼",
+    "nameEn": "Zinnia's Trust",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Supporter"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/102.jpg",
+    "imageEn": "images/sets/se/en/131.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-103",
+    "setIdJa": "se",
+    "nameJa": "フウとランの修行",
+    "nameEn": "Tate & Liza's Training",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Supporter"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/103.jpg",
+    "imageEn": "images/sets/se/en/130.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-104",
+    "setIdJa": "se",
+    "nameJa": "グロウ〈草〉エネルギー",
+    "nameEn": "Growing Grass Energy",
+    "supertype": "Energy",
+    "subtypes": [
+      "Special"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/104.jpg",
+    "imageEn": "images/sets/se/en/133.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-105",
+    "setIdJa": "se",
+    "nameJa": "ニトロ〈炎〉エネルギー",
+    "nameEn": "Nitro Fire Energy",
+    "supertype": "Energy",
+    "subtypes": [
+      "Special"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/105.jpg",
+    "imageEn": "images/sets/se/en/134.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-106",
+    "setIdJa": "se",
+    "nameJa": "バブル〈水〉エネルギー",
+    "nameEn": "Bubbly Water Energy",
+    "supertype": "Energy",
+    "subtypes": [
+      "Special"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/106.jpg",
+    "imageEn": "images/sets/se/en/132.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-107",
+    "setIdJa": "se",
+    "nameJa": "メガグソクムシャex",
+    "nameEn": "Mega Golisopod ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1",
+      "MEGA",
+      "ex"
+    ],
+    "types": [
+      "Grass"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/107.jpg",
+    "imageEn": "images/sets/se/en/135.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-108",
+    "setIdJa": "se",
+    "nameJa": "ライコウex",
+    "nameEn": "Raikou ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic",
+      "ex"
+    ],
+    "types": [
+      "Lightning"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/108.jpg",
+    "imageEn": "images/sets/se/en/136.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-109",
+    "setIdJa": "se",
+    "nameJa": "メガゴルーグex",
+    "nameEn": "Mega Golurk ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1",
+      "MEGA",
+      "ex"
+    ],
+    "types": [
+      "Psychic"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/109.jpg",
+    "imageEn": "images/sets/se/en/137.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-110",
+    "setIdJa": "se",
+    "nameJa": "メガレックウザex",
+    "nameEn": "Mega Rayquaza ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1",
+      "MEGA",
+      "ex"
+    ],
+    "types": [
+      "Colorless"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/110.jpg",
+    "imageEn": "images/sets/se/en/138.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-111",
+    "setIdJa": "se",
+    "nameJa": "ギリー",
+    "nameEn": "Aarune",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Supporter"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/111.jpg",
+    "imageEn": "images/sets/se/en/139.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-112",
+    "setIdJa": "se",
+    "nameJa": "ヒガナの信頼",
+    "nameEn": "Zinnia's Trust",
+    "supertype": "Trainer",
+    "subtypes": [
+      "Supporter"
+    ],
+    "types": [],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/112.jpg",
+    "imageEn": "images/sets/se/en/140.jpg",
+    "enAvailable": true
+  },
+  {
+    "id": "se-113",
+    "setIdJa": "se",
+    "nameJa": "メガレックウザex",
+    "nameEn": "Mega Rayquaza ex",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Stage 1",
+      "MEGA",
+      "ex"
+    ],
+    "types": [
+      "Colorless"
+    ],
+    "regulationMark": "J",
+    "imageJa": "images/sets/se/jp/113.jpg",
+    "imageEn": "images/sets/se/en/141.jpg",
+    "enAvailable": true
+  },
+  {
     "id": "tc30-1",
     "setIdJa": "tc30",
     "nameJa": "タマタマ",
