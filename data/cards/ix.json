@@ -4383,9 +4383,9 @@
   {
     "id": "ix-83",
     "setIdJa": "ix",
-    "setIdEn": "pfl",
+    "setIdEn": "mep",
     "numberJa": "083/080",
-    "numberEn": "097/094",
+    "numberEn": "022/200",
     "nameJa": "カルボウ",
     "nameEn": "Charcadet",
     "supertype": "Pokémon",
@@ -4438,14 +4438,14 @@
     "artist": "Teeziro",
     "nationalPokedexNumber": 935,
     "imageJa": "images/sets/ix/jp/83.jpg",
-    "imageEn": "images/sets/ix/en/83.jpg"
+    "imageEn": "images/sets/megapromos/22.jpg"
   },
   {
     "id": "ix-84",
     "setIdJa": "ix",
     "setIdEn": "pfl",
     "numberJa": "084/080",
-    "numberEn": "098/094",
+    "numberEn": "097/094",
     "nameJa": "ジュゴン",
     "nameEn": "Dewgong",
     "supertype": "Pokémon",
@@ -4495,14 +4495,14 @@
     "artist": "satoma",
     "nationalPokedexNumber": 87,
     "imageJa": "images/sets/ix/jp/84.jpg",
-    "imageEn": "images/sets/ix/en/84.jpg"
+    "imageEn": "images/sets/ix/en/83.jpg"
   },
   {
     "id": "ix-85",
     "setIdJa": "ix",
     "setIdEn": "pfl",
     "numberJa": "085/080",
-    "numberEn": "099/094",
+    "numberEn": "098/094",
     "nameJa": "ポッチャマ",
     "nameEn": "Piplup",
     "supertype": "Pokémon",
@@ -4555,14 +4555,14 @@
     "artist": "Jiro Sasumo",
     "nationalPokedexNumber": 393,
     "imageJa": "images/sets/ix/jp/85.jpg",
-    "imageEn": "images/sets/ix/en/85.jpg"
+    "imageEn": "images/sets/ix/en/84.jpg"
   },
   {
     "id": "ix-86",
     "setIdJa": "ix",
     "setIdEn": "pfl",
     "numberJa": "086/080",
-    "numberEn": "100/094",
+    "numberEn": "099/094",
     "nameJa": "ワンパチ",
     "nameEn": "Yamper",
     "supertype": "Pokémon",
@@ -4604,14 +4604,14 @@
     "artist": "tono",
     "nationalPokedexNumber": 835,
     "imageJa": "images/sets/ix/jp/86.jpg",
-    "imageEn": "images/sets/ix/en/86.jpg"
+    "imageEn": "images/sets/ix/en/85.jpg"
   },
   {
     "id": "ix-87",
     "setIdJa": "ix",
     "setIdEn": "pfl",
     "numberJa": "087/080",
-    "numberEn": "101/094",
+    "numberEn": "100/094",
     "nameJa": "ザシアン",
     "nameEn": "Zacian",
     "supertype": "Pokémon",
@@ -4654,14 +4654,14 @@
     "artist": "Yoriyuki Ikegami",
     "nationalPokedexNumber": 888,
     "imageJa": "images/sets/ix/jp/87.jpg",
-    "imageEn": "images/sets/ix/en/87.jpg"
+    "imageEn": "images/sets/ix/en/86.jpg"
   },
   {
     "id": "ix-88",
     "setIdJa": "ix",
     "setIdEn": "pfl",
     "numberJa": "088/080",
-    "numberEn": "102/094",
+    "numberEn": "101/094",
     "nameJa": "フライゴン",
     "nameEn": "Flygon",
     "supertype": "Pokémon",
@@ -4710,7 +4710,7 @@
     "artist": "Ryota Murayama",
     "nationalPokedexNumber": 330,
     "imageJa": "images/sets/ix/jp/88.jpg",
-    "imageEn": "images/sets/ix/en/88.jpg"
+    "imageEn": "images/sets/ix/en/87.jpg"
   },
   {
     "id": "ix-89",
@@ -5756,9 +5756,9 @@
   {
     "id": "ix-111",
     "setIdJa": "ix",
-    "setIdEn": null,
+    "setIdEn": "mep",
     "numberJa": "111/080",
-    "numberEn": null,
+    "numberEn": "024/200",
     "nameJa": "オドリドリex",
     "nameEn": "Oricorio ex",
     "supertype": "Pokémon",
@@ -5806,10 +5806,10 @@
     "regulationMark": "I",
     "rarity": "Special Art Rare",
     "rarityJa": "SAR",
-    "artist": "unknown",
+    "artist": "Shinji Kanda",
     "nationalPokedexNumber": 741,
     "imageJa": "images/sets/ix/jp/111.jpg",
-    "imageEn": null
+    "imageEn": "images/sets/megapromos/24.jpg"
   },
   {
     "id": "ix-112",

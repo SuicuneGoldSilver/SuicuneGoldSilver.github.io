@@ -8040,8 +8040,8 @@
     ],
     "regulationMark": "J",
     "imageJa": "images/sets/ns/jp/85.jpg",
-    "imageEn": null,
-    "enAvailable": false
+    "imageEn": "images/sets/megapromos/80.jpg",
+    "enAvailable": true
   },
   {
     "id": "ns-86",
@@ -10112,7 +10112,7 @@
     ],
     "regulationMark": "J",
     "imageJa": "images/sets/nz/jp/88.jpg",
-    "imageEn": "images/sets/nz/en/88.jpg",
+    "imageEn": "images/sets/me3/96.jpg",
     "enAvailable": true
   },
   {
@@ -10129,8 +10129,8 @@
     ],
     "regulationMark": "J",
     "imageJa": "images/sets/nz/jp/89.jpg",
-    "imageEn": null,
-    "enAvailable": false
+    "imageEn": "images/sets/megapromos/70.jpg",
+    "enAvailable": true
   },
   {
     "id": "nz-90",
@@ -15230,7 +15230,7 @@
     ],
     "regulationMark": "I",
     "imageJa": "images/sets/ix/jp/83.jpg",
-    "imageEn": "images/sets/ix/en/83.jpg",
+    "imageEn": "images/sets/megapromos/22.jpg",
     "enAvailable": true
   },
   {
@@ -15247,7 +15247,7 @@
     ],
     "regulationMark": "I",
     "imageJa": "images/sets/ix/jp/84.jpg",
-    "imageEn": "images/sets/ix/en/84.jpg",
+    "imageEn": "images/sets/ix/en/83.jpg",
     "enAvailable": true
   },
   {
@@ -15264,7 +15264,7 @@
     ],
     "regulationMark": "I",
     "imageJa": "images/sets/ix/jp/85.jpg",
-    "imageEn": "images/sets/ix/en/85.jpg",
+    "imageEn": "images/sets/ix/en/84.jpg",
     "enAvailable": true
   },
   {
@@ -15281,7 +15281,7 @@
     ],
     "regulationMark": "I",
     "imageJa": "images/sets/ix/jp/86.jpg",
-    "imageEn": "images/sets/ix/en/86.jpg",
+    "imageEn": "images/sets/ix/en/85.jpg",
     "enAvailable": true
   },
   {
@@ -15298,7 +15298,7 @@
     ],
     "regulationMark": "I",
     "imageJa": "images/sets/ix/jp/87.jpg",
-    "imageEn": "images/sets/ix/en/87.jpg",
+    "imageEn": "images/sets/ix/en/86.jpg",
     "enAvailable": true
   },
   {
@@ -15315,7 +15315,7 @@
     ],
     "regulationMark": "I",
     "imageJa": "images/sets/ix/jp/88.jpg",
-    "imageEn": "images/sets/ix/en/88.jpg",
+    "imageEn": "images/sets/ix/en/87.jpg",
     "enAvailable": true
   },
   {
@@ -15699,8 +15699,8 @@
     ],
     "regulationMark": "I",
     "imageJa": "images/sets/ix/jp/111.jpg",
-    "imageEn": null,
-    "enAvailable": false
+    "imageEn": "images/sets/megapromos/24.jpg",
+    "enAvailable": true
   },
   {
     "id": "ix-112",
@@ -18481,8 +18481,8 @@
     ],
     "regulationMark": null,
     "imageJa": "images/sets/mb/jp/68.jpg",
-    "imageEn": null,
-    "enAvailable": false
+    "imageEn": "images/sets/megapromos/10.jpg",
+    "enAvailable": true
   },
   {
     "id": "mb-69",

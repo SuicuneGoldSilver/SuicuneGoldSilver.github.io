@@ -3763,9 +3763,9 @@
   {
     "id": "mb-68",
     "setIdJa": "mb",
-    "setIdEn": null,
+    "setIdEn": "mep",
     "numberJa": "068/063",
-    "numberEn": null,
+    "numberEn": "010/200",
     "nameJa": "リオル",
     "nameEn": "Riolu",
     "supertype": "Pokémon",
@@ -3808,8 +3808,8 @@
     "artist": "GOSSAN",
     "nationalPokedexNumber": null,
     "imageJa": "images/sets/mb/jp/68.jpg",
-    "imageEn": null,
-    "enAvailable": false
+    "imageEn": "images/sets/megapromos/10.jpg",
+    "enAvailable": true
   },
   {
     "id": "mb-69",

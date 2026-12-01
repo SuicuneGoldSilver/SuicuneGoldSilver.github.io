@@ -4441,9 +4441,9 @@
   {
     "id": "ns-85",
     "setIdJa": "ns",
-    "setIdEn": null,
+    "setIdEn": "mep",
     "numberJa": "085/083",
-    "numberEn": null,
+    "numberEn": "080/200",
     "nameJa": "フォッコ",
     "nameEn": "Fennekin",
     "supertype": "Pokémon",
@@ -4496,7 +4496,7 @@
     "artist": "satoma",
     "nationalPokedexNumber": 653,
     "imageJa": "images/sets/ns/jp/85.jpg",
-    "imageEn": null
+    "imageEn": "images/sets/megapromos/80.jpg"
   },
   {
     "id": "ns-86",
