@@ -4162,19 +4162,25 @@
     "abilities": [],
     "attacks": [
       {
-        "name": "Blazing Destruction",
+        "nameJa": "まるやけ",
+        "nameEn": "Blazing Destruction",
         "cost": [],
+        "convertedEnergyCost": 0,
         "damage": "",
-        "text": "Discard a Stadium in play."
+        "textJa": "場に出ているスタジアムをトラッシュする。",
+        "textEn": "Discard a Stadium in play."
       },
       {
-        "name": "Take Down",
+        "nameJa": "とっしん",
+        "nameEn": "Take Down",
         "cost": [
           "Fighting",
           "Colorless"
         ],
+        "convertedEnergyCost": 2,
         "damage": "40",
-        "text": "This Pokémon also does 10 damage to itself."
+        "textJa": "このポケモンにも10ダメージ。",
+        "textEn": "This Pokémon also does 10 damage to itself."
       }
     ],
     "weaknesses": [

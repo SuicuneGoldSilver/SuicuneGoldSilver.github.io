@@ -1126,7 +1126,7 @@
     "evolvesFrom": null,
     "abilities": [
       {
-        "nameJa": null,
+        "nameJa": "テラシールド",
         "nameEn": "Tera Shield",
         "textJa": "このポケモンは、ベンチにいるかぎり、ワザのダメージを受けない。",
         "textEn": "As long as this Pokémon is on your Bench, it takes no damage from attacks."
