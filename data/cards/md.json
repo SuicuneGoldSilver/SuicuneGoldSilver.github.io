@@ -1773,7 +1773,7 @@
         "cost": [
           "Fire",
           "Psychic",
-          "Water"
+          "Metal"
         ],
         "convertedEnergyCost": 3,
         "damage": "280",
@@ -2544,7 +2544,7 @@
         "cost": [
           "Grass",
           "Lightning",
-          "Fighting"
+          "Metal"
         ],
         "convertedEnergyCost": 3,
         "damage": "300",

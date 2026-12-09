@@ -1846,7 +1846,7 @@
         "cost": [
           "Grass",
           "Lightning",
-          "Fighting"
+          "Metal"
         ],
         "convertedEnergyCost": 3,
         "damage": "180",
@@ -6357,7 +6357,7 @@
         "cost": [
           "Grass",
           "Lightning",
-          "Fighting"
+          "Metal"
         ],
         "convertedEnergyCost": 3,
         "damage": "180",
@@ -6823,7 +6823,7 @@
         "cost": [
           "Grass",
           "Lightning",
-          "Fighting"
+          "Metal"
         ],
         "convertedEnergyCost": 3,
         "damage": "180",
