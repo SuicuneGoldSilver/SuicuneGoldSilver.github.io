@@ -29192,11 +29192,11 @@
   {
     "id": "sd100-474",
     "setIdJa": "sd100",
-    "setIdEn": "surgingsparks",
+    "setIdEn": "ascendedheroes",
     "numberJa": "474/742",
-    "numberEn": "153/191",
+    "numberEn": "138/217",
     "nameJa": "バルチャイ",
-    "nameEn": "Braviary",
+    "nameEn": "Vullaby",
     "supertype": "Pokémon",
     "subtypes": [
       "Basic"
@@ -29210,7 +29210,7 @@
     "attacks": [
       {
         "nameJa": "はばたく",
-        "nameEn": "Drag Off",
+        "nameEn": "Flap",
         "cost": [
           "Colorless",
           "Colorless"
@@ -29218,7 +29218,7 @@
         "convertedEnergyCost": 2,
         "damage": "20",
         "textJa": "",
-        "textEn": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. This attack does 40 damage to the new Active Pokémon."
+        "textEn": ""
       }
     ],
     "weaknesses": [

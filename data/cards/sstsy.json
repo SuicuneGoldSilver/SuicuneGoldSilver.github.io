@@ -61,9 +61,9 @@
   {
     "id": "sstsy-2",
     "setIdJa": "sstsy",
-    "setIdEn": "twm",
+    "setIdEn": "svp",
     "numberJa": "002/022",
-    "numberEn": "065/167",
+    "numberEn": "157",
     "nameJa": "サンダー",
     "nameEn": "Zapdos",
     "supertype": "Pokémon",
@@ -79,18 +79,18 @@
     "attacks": [
       {
         "nameJa": "ついげきボルト",
-        "nameEn": "Thunder Wave",
+        "nameEn": "Follow-Up Bolt",
         "cost": [
           "Lightning",
           "Colorless"
         ],
         "damage": "20+",
         "textJa": "相手のバトルポケモンにのっているダメカンの数×10ダメージ追加。",
-        "textEn": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+        "textEn": "This attack does 10 more damage for each damage counter on your opponent's Active Pokémon."
       },
       {
         "nameJa": "ドリルくちばし",
-        "nameEn": "Thunderbolt",
+        "nameEn": "Drill Peck",
         "cost": [
           "Lightning",
           "Colorless",
@@ -98,7 +98,7 @@
         ],
         "damage": "80",
         "textJa": "",
-        "textEn": "Discard all Energy from this Pokémon."
+        "textEn": ""
       }
     ],
     "weaknesses": [
@@ -122,7 +122,7 @@
     "artist": "Nisota Niso",
     "nationalPokedexNumber": 145,
     "imageJa": "images/sets/sstsy/jp/2.jpg",
-    "imageEn": "https://images.pokemontcg.io/sv6/65_hires.png"
+    "imageEn": "https://images.pokemontcg.io/svp/157_hires.png"
   },
   {
     "id": "sstsy-3",

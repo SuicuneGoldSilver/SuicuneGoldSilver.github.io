@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "id": "ch-1",
     "setIdJa": "ch",
@@ -506,15 +506,19 @@
     ],
     "hp": 240,
     "evolvesFrom": "チャデス",
-    "abilities": [
+    "abilities": [],
+    "attacks": [
       {
         "nameJa": "せんじがえし",
         "nameEn": "Re-Brew",
-        "textJa": "自分のトラッシュにある基本エネルギーを、すべて相手に見せる。その後、相手のポケモン1匹にダメカンを、見せたエネルギーの数×2個のせる。その後、見せたエネルギーをすべて山札にもどして切る。",
-        "textEn": "Put 2 damage counters on 1 of your opponent's Pokémon for each Basic Energy card in your discard pile. Then, shuffle those Energy cards into your deck."
-      }
-    ],
-    "attacks": [
+        "cost": [
+          "Colorless"
+        ],
+        "convertedEnergyCost": 1,
+        "damage": "",
+        "textJa": "自分のトラッシュにある「基本草エネルギー」をすべて相手に見せ、その枚数×2個ぶんのダメカンを、相手のポケモン1匹にのせる。その後、見せたエネルギーを山札にもどして切る。",
+        "textEn": "Put 2 damage counters on 1 of your opponent's Pokémon for each Basic Grass Energy card in your discard pile. Then, shuffle those Energy cards into your deck."
+      },
       {
         "nameJa": "まっちゃブラッシュ",
         "nameEn": "Matcha Splash",
@@ -1970,8 +1974,8 @@
       {
         "nameJa": "イニシャライズ",
         "nameEn": "Initialization",
-        "textJa": "このポケモンが場に出たとき、ベンチのポケモンにエネルギーがついていないなら、相手のベンチポケモンを自分のバトルポケモンのそばに最大3つつけ替える。",
-        "textEn": "As long as this Pokémon is in the Active Spot, Pokémon with a Rule Box in play (both yours and your opponent's) have no Abilities, except for Future Pokémon, Pokémon ex, and Pokémon-EX."
+        "textJa": "このポケモンがバトル場にいるかぎり、おたがいの場の「ルールを持つポケモン」（「未来」のポケモンをのぞく）の特性は、すべてなくなる。",
+        "textEn": "As long as this Pokémon is in the Active Spot, Pokémon with a Rule Box in play (both yours and your opponent's) have no Abilities, except for Future Pokémon. (Pokémon ex, Pokémon V, etc. have Rule Boxes.)"
       }
     ],
     "attacks": [
@@ -2714,7 +2718,7 @@
     "setIdJa": "ch",
     "setIdEn": "tm",
     "numberJa": "045/066",
-    "numberEn": "105/167",
+    "numberEn": "106/167",
     "nameJa": "ゲッコウガex",
     "nameEn": "Greninja ex",
     "supertype": "Pokémon",
@@ -2730,10 +2734,10 @@
     "evolvesFrom": "ゲコガシラ",
     "abilities": [
       {
-        "nameJa": "しのびのわざ",
-        "nameEn": "Shadowy Tricks",
-        "textJa": "このポケモンはベンチにいるかぎり、相手のポケモンexからのワザのダメージを受けない。",
-        "textEn": "As long as this Pokémon is on your Bench, prevent all damage done to this Pokémon by attacks from your opponent's Pokémon EX."
+        "nameJa": "テラスタル",
+        "nameEn": "Tera",
+        "textJa": "このポケモンは、ベンチにいるかぎり、ワザのダメージを受けない。",
+        "textEn": "As long as this Pokémon is on your Bench, prevent all damage done to this Pokémon by attacks (both yours and your opponent's)."
       }
     ],
     "attacks": [
@@ -2744,7 +2748,7 @@
           "Water"
         ],
         "convertedEnergyCost": 1,
-        "damage": "",
+        "damage": "170",
         "textJa": "のぞむなら、自分の山札から好きなカードを1枚選び、手札に加える。そして山札を切る。",
         "textEn": "You may search your deck for a card and put it into your hand. Then, shuffle your deck."
       },
@@ -3153,7 +3157,7 @@
     "setIdEn": "tm",
     "numberJa": "052/066",
     "numberEn": "141/167",
-    "nameJa": "ガチグマアルキキex",
+    "nameJa": "ガチグマアカツキex",
     "nameEn": "Bloodmoon Ursaluna ex",
     "supertype": "Pokémon",
     "subtypes": [
@@ -3169,8 +3173,8 @@
       {
         "nameJa": "ろうれんのわざ",
         "nameEn": "Seasoned Skill",
-        "textJa": "このポケモンが使うワザのダメージは、相手のバトルポケモンについているダメージカウンターの数×10ダメージ追加される。",
-        "textEn": "The Blood Moon attack used by this Pokémon costs 1 less Colorless Energy for each Prize card your opponent has taken."
+        "textJa": "相手がすでにとったサイドの枚数ぶん、このポケモンが「ブラッドムーン」を使うための星エネルギーは少なくなる。",
+        "textEn": "Blood Moon used by this Pokémon costs Colorless less for each Prize card your opponent has taken."
       }
     ],
     "attacks": [
@@ -3309,7 +3313,7 @@
   {
     "id": "ch-56",
     "setIdJa": "ch",
-    "setIdEn": "tm",
+    "setIdEn": "sv1",
     "numberJa": "056/066",
     "numberEn": "194/198",
     "nameJa": "ポケモンいれかえ",
@@ -3340,7 +3344,7 @@
   {
     "id": "ch-57",
     "setIdJa": "ch",
-    "setIdEn": "tm",
+    "setIdEn": "sv1",
     "numberJa": "057/066",
     "numberEn": "187/198",
     "nameJa": "ポケモンキャッチャー",
@@ -3579,7 +3583,7 @@
     "regulationMark": "H",
     "artist": "Atsushi Furusawa",
     "nationalPokedexNumber": null,
-    "textJa": "自分のトラッシュからポケモン（ルール文を持つポケモン以外）を1匹選び、手札に加える。",
+    "textJa": "自分のトラッシュからポケモン（「ルールを持つポケモン」をのぞく）と基本エネルギーを合計3枚まで選び、相手に見せて、手札に加える。",
     "textEn": "Put up to 3 in any combination of Pokémon that don't have a Rule Box and Basic Energy cards from your discard pile into your hand.",
     "imageJa": "images/sets/ch/jp/64.jpg",
     "imageEn": "images/sets/ch/en/64.jpg",
@@ -3642,7 +3646,7 @@
     "artist": null,
     "nationalPokedexNumber": null,
     "textJa": "このカードは、ポケモンについているかぎり、★エネルギー1個ぶんとしてはたらく。このカードをつけているポケモンが使うワザの効果で、このカードがトラッシュされたなら、ワザのダメージや効果のあとに、もとのポケモンにつけなおす。",
-    "textEn": "As long as this card is attached to a Pokémon, it provides 1 Energy.\n\nIf this card is discarded by an effect of an attack used by the Pokémon this card is attached to, attach this card from your discard pile to that Pokémon after attacking.",
+    "textEn": "As long as this card is attached to a Pokémon, it provides Colorless Energy.\n\nIf this card is discarded by an effect of an attack used by the Pokémon this card is attached to, attach this card from your discard pile to that Pokémon after attacking.",
     "imageJa": "images/sets/ch/jp/66.jpg",
     "imageEn": "images/sets/ch/en/66.jpg",
     "enAvailable": true
@@ -4417,15 +4421,19 @@
     ],
     "hp": 240,
     "evolvesFrom": "チャデス",
-    "abilities": [
+    "abilities": [],
+    "attacks": [
       {
         "nameJa": "せんじがえし",
         "nameEn": "Re-Brew",
-        "textJa": "自分のトラッシュにある基本エネルギーを、すべて相手に見せる。その後、相手のポケモン1匹にダメカンを、見せたエネルギーの数×2個のせる。その後、見せたエネルギーをすべて山札にもどして切る。",
-        "textEn": "Put 2 damage counters on 1 of your opponent's Pokémon for each Basic Energy card in your discard pile. Then, shuffle those Energy cards into your deck."
-      }
-    ],
-    "attacks": [
+        "cost": [
+          "Colorless"
+        ],
+        "convertedEnergyCost": 1,
+        "damage": "",
+        "textJa": "自分のトラッシュにある「基本草エネルギー」をすべて相手に見せ、その枚数×2個ぶんのダメカンを、相手のポケモン1匹にのせる。その後、見せたエネルギーを山札にもどして切る。",
+        "textEn": "Put 2 damage counters on 1 of your opponent's Pokémon for each Basic Grass Energy card in your discard pile. Then, shuffle those Energy cards into your deck."
+      },
       {
         "nameJa": "まっちゃブラッシュ",
         "nameEn": "Matcha Splash",
@@ -4449,7 +4457,7 @@
     "retreatCost": [
       "Colorless"
     ],
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "aky CG Works",
@@ -4518,7 +4526,7 @@
       "Colorless",
       "Colorless"
     ],
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "PLANETA Mochizuki",
@@ -4551,8 +4559,8 @@
       {
         "nameJa": "イニシャライズ",
         "nameEn": "Initialization",
-        "textJa": "このポケモンが場に出たとき、ベンチのポケモンにエネルギーがついていないなら、相手のベンチポケモンを自分のバトルポケモンのそばに最大3つつけ替える。",
-        "textEn": "As long as this Pokémon is in the Active Spot, Pokémon with a Rule Box in play (both yours and your opponent's) have no Abilities, except for Future Pokémon, Pokémon ex, and Pokémon-EX."
+        "textJa": "このポケモンがバトル場にいるかぎり、おたがいの場の「ルールを持つポケモン」（「未来」のポケモンをのぞく）の特性は、すべてなくなる。",
+        "textEn": "As long as this Pokémon is in the Active Spot, Pokémon with a Rule Box in play (both yours and your opponent's) have no Abilities, except for Future Pokémon. (Pokémon ex, Pokémon V, etc. have Rule Boxes.)"
       }
     ],
     "attacks": [
@@ -4578,7 +4586,7 @@
     ],
     "resistances": [],
     "retreatCost": [],
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "PLANETA Mochizuki",
@@ -4644,7 +4652,7 @@
     "retreatCost": [
       "Colorless"
     ],
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "akagi",
@@ -4676,10 +4684,10 @@
     "evolvesFrom": "ゲコガシラ",
     "abilities": [
       {
-        "nameJa": "しのびのわざ",
-        "nameEn": "Shadowy Tricks",
-        "textJa": "このポケモンはベンチにいるかぎり、相手のポケモンexからのワザのダメージを受けない。",
-        "textEn": "As long as this Pokémon is on your Bench, prevent all damage done to this Pokémon by attacks from your opponent's Pokémon EX."
+        "nameJa": "テラスタル",
+        "nameEn": "Tera",
+        "textJa": "このポケモンは、ベンチにいるかぎり、ワザのダメージを受けない。",
+        "textEn": "As long as this Pokémon is on your Bench, prevent all damage done to this Pokémon by attacks (both yours and your opponent's)."
       }
     ],
     "attacks": [
@@ -4690,7 +4698,7 @@
           "Water"
         ],
         "convertedEnergyCost": 1,
-        "damage": "",
+        "damage": "170",
         "textJa": "のぞむなら、自分の山札から好きなカードを1枚選び、手札に加える。そして山札を切る。",
         "textEn": "You may search your deck for a card and put it into your hand. Then, shuffle your deck."
       },
@@ -4718,7 +4726,7 @@
     "retreatCost": [
       "Colorless"
     ],
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "5ban Graphics",
@@ -4735,7 +4743,7 @@
     "setIdEn": "tm",
     "numberJa": "084/066",
     "numberEn": "202/167",
-    "nameJa": "ガチグマアルキキex",
+    "nameJa": "ガチグマアカツキex",
     "nameEn": "Bloodmoon Ursaluna ex",
     "supertype": "Pokémon",
     "subtypes": [
@@ -4751,8 +4759,8 @@
       {
         "nameJa": "ろうれんのわざ",
         "nameEn": "Seasoned Skill",
-        "textJa": "このポケモンが使うワザのダメージは、相手のバトルポケモンについているダメージカウンターの数×10ダメージ追加される。",
-        "textEn": "The Blood Moon attack used by this Pokémon costs 1 less Colorless Energy for each Prize card your opponent has taken."
+        "textJa": "相手がすでにとったサイドの枚数ぶん、このポケモンが「ブラッドムーン」を使うための星エネルギーは少なくなる。",
+        "textEn": "Blood Moon used by this Pokémon costs Colorless less for each Prize card your opponent has taken."
       }
     ],
     "attacks": [
@@ -4784,7 +4792,7 @@
       "Colorless",
       "Colorless"
     ],
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "aky CG Works",
@@ -4815,7 +4823,7 @@
     "weaknesses": [],
     "resistances": [],
     "retreatCost": null,
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "Akira Komayama",
@@ -4846,7 +4854,7 @@
     "weaknesses": [],
     "resistances": [],
     "retreatCost": null,
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "hncl",
@@ -4877,7 +4885,7 @@
     "weaknesses": [],
     "resistances": [],
     "retreatCost": null,
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "Naoki Saito",
@@ -4908,12 +4916,12 @@
     "weaknesses": [],
     "resistances": [],
     "retreatCost": null,
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "Atsushi Furusawa",
     "nationalPokedexNumber": null,
-    "textJa": "自分のトラッシュからポケモン（ルール文を持つポケモン以外）を1匹選び、手札に加える。",
+    "textJa": "自分のトラッシュからポケモン（「ルールを持つポケモン」をのぞく）と基本エネルギーを合計3枚まで選び、相手に見せて、手札に加える。",
     "textEn": "Put up to 3 in any combination of Pokémon that don't have a Rule Box and Basic Energy cards from your discard pile into your hand.",
     "imageJa": "images/sets/ch/jp/88.jpg",
     "imageEn": "images/sets/ch/en/88.jpg",
@@ -4937,15 +4945,19 @@
     ],
     "hp": 240,
     "evolvesFrom": "チャデス",
-    "abilities": [
+    "abilities": [],
+    "attacks": [
       {
         "nameJa": "せんじがえし",
         "nameEn": "Re-Brew",
-        "textJa": "自分のトラッシュにある基本エネルギーを、すべて相手に見せる。その後、相手のポケモン1匹にダメカンを、見せたエネルギーの数×2個のせる。その後、見せたエネルギーをすべて山札にもどして切る。",
-        "textEn": "Put 2 damage counters on 1 of your opponent's Pokémon for each Basic Energy card in your discard pile. Then, shuffle those Energy cards into your deck."
-      }
-    ],
-    "attacks": [
+        "cost": [
+          "Colorless"
+        ],
+        "convertedEnergyCost": 1,
+        "damage": "",
+        "textJa": "自分のトラッシュにある「基本草エネルギー」をすべて相手に見せ、その枚数×2個ぶんのダメカンを、相手のポケモン1匹にのせる。その後、見せたエネルギーを山札にもどして切る。",
+        "textEn": "Put 2 damage counters on 1 of your opponent's Pokémon for each Basic Grass Energy card in your discard pile. Then, shuffle those Energy cards into your deck."
+      },
       {
         "nameJa": "まっちゃブラッシュ",
         "nameEn": "Matcha Splash",
@@ -5001,10 +5013,10 @@
     "evolvesFrom": "ゲコガシラ",
     "abilities": [
       {
-        "nameJa": "しのびのわざ",
-        "nameEn": "Shadowy Tricks",
-        "textJa": "このポケモンはベンチにいるかぎり、相手のポケモンexからのワザのダメージを受けない。",
-        "textEn": "As long as this Pokémon is on your Bench, prevent all damage done to this Pokémon by attacks from your opponent's Pokémon EX."
+        "nameJa": "テラスタル",
+        "nameEn": "Tera",
+        "textJa": "このポケモンは、ベンチにいるかぎり、ワザのダメージを受けない。",
+        "textEn": "As long as this Pokémon is on your Bench, prevent all damage done to this Pokémon by attacks (both yours and your opponent's)."
       }
     ],
     "attacks": [
@@ -5015,7 +5027,7 @@
           "Water"
         ],
         "convertedEnergyCost": 1,
-        "damage": "",
+        "damage": "170",
         "textJa": "のぞむなら、自分の山札から好きなカードを1枚選び、手札に加える。そして山札を切る。",
         "textEn": "You may search your deck for a card and put it into your hand. Then, shuffle your deck."
       },
@@ -5060,7 +5072,7 @@
     "setIdEn": "tm",
     "numberJa": "091/066",
     "numberEn": "216/167",
-    "nameJa": "ガチグマアルキキex",
+    "nameJa": "ガチグマアカツキex",
     "nameEn": "Bloodmoon Ursaluna ex",
     "supertype": "Pokémon",
     "subtypes": [
@@ -5076,8 +5088,8 @@
       {
         "nameJa": "ろうれんのわざ",
         "nameEn": "Seasoned Skill",
-        "textJa": "このポケモンが使うワザのダメージは、相手のバトルポケモンについているダメージカウンターの数×10ダメージ追加される。",
-        "textEn": "The Blood Moon attack used by this Pokémon costs 1 less Colorless Energy for each Prize card your opponent has taken."
+        "textJa": "相手がすでにとったサイドの枚数ぶん、このポケモンが「ブラッドムーン」を使うための星エネルギーは少なくなる。",
+        "textEn": "Blood Moon used by this Pokémon costs Colorless less for each Prize card your opponent has taken."
       }
     ],
     "attacks": [
@@ -5176,7 +5188,7 @@
     "regulationMark": "H",
     "artist": "Toshinao Aoki",
     "nationalPokedexNumber": null,
-    "textJa": "自分のトラッシュからポケモン（ルール文を持つポケモン以外）を1匹選び、手札に加える。",
+    "textJa": "自分のトラッシュからポケモン（「ルールを持つポケモン」をのぞく）と基本エネルギーを合計3枚まで選び、相手に見せて、手札に加える。",
     "textEn": "Put up to 3 in any combination of Pokémon that don't have a Rule Box and Basic Energy cards from your discard pile into your hand.",
     "imageJa": "images/sets/ch/jp/93.jpg",
     "imageEn": "images/sets/ch/en/93.jpg",
@@ -5188,7 +5200,7 @@
     "setIdEn": "tm",
     "numberJa": "094/066",
     "numberEn": "222/167",
-    "nameJa": "ガチグマアルキキex",
+    "nameJa": "ガチグマアカツキex",
     "nameEn": "Bloodmoon Ursaluna ex",
     "supertype": "Pokémon",
     "subtypes": [
@@ -5204,8 +5216,8 @@
       {
         "nameJa": "ろうれんのわざ",
         "nameEn": "Seasoned Skill",
-        "textJa": "このポケモンが使うワザのダメージは、相手のバトルポケモンについているダメージカウンターの数×10ダメージ追加される。",
-        "textEn": "The Blood Moon attack used by this Pokémon costs 1 less Colorless Energy for each Prize card your opponent has taken."
+        "textJa": "相手がすでにとったサイドの枚数ぶん、このポケモンが「ブラッドムーン」を使うための星エネルギーは少なくなる。",
+        "textEn": "Blood Moon used by this Pokémon costs Colorless less for each Prize card your opponent has taken."
       }
     ],
     "attacks": [
@@ -5238,7 +5250,7 @@
       "Colorless"
     ],
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "UR",
     "regulationMark": "H",
     "artist": "aky CG Works",
     "nationalPokedexNumber": 901,
@@ -5269,20 +5281,20 @@
     "retreatCost": [],
     "regulationMark": "H",
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "UR",
     "artist": "Toyste Beach",
     "nationalPokedexNumber": null,
     "textJa": "このカードをつけているポケモンは、にげるためのエネルギーが1個ぶん少なくなる。そのポケモンの残りHPが「30」以下なら、にげるためのエネルギーは、すべてなくなる。",
-    "textEn": "The Retreat Cost of the Pokémon this card is attached to is 1 less. If that Pokémon's remaining HP is 30 or less, it has no Retreat Cost.",
+    "textEn": "The Retreat Cost of the Pokémon this card is attached to is Colorless less. If that Pokémon's remaining HP is 30 or less, it has no Retreat Cost.",
     "imageJa": "images/sets/ch/jp/95.jpg",
     "imageEn": "images/sets/ch/en/95.jpg"
   },
   {
     "id": "ch-96",
     "setIdJa": "ch",
-    "setIdEn": null,
+    "setIdEn": "tm",
     "numberJa": "096/066",
-    "numberEn": null,
+    "numberEn": "226/167",
     "nameJa": "ルミナスエネルギー",
     "nameEn": "Luminous Energy",
     "supertype": "Energy",
@@ -5298,7 +5310,7 @@
     "retreatCost": [],
     "regulationMark": "H",
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "UR",
     "artist": null,
     "nationalPokedexNumber": null,
     "textJa": "このカードをつけているポケモンは、すべてのエネルギーとして1個ぶん使える。ただし、このカード以外の特殊エネルギーがついているなら、かわりに「無色エネルギー1個ぶん」として使える。基本エネルギーカードとしては扱わない。",

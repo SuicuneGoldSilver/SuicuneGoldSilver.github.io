@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "id": "seb-1",
     "setIdJa": "seb",
@@ -559,7 +559,7 @@
     "setIdEn": "sv8",
     "numberJa": "011/106",
     "numberEn": "18",
-    "nameJa": "パルデアケンタロス",
+    "nameJa": "パルデア ケンタロス",
     "nameEn": "Paldean Tauros",
     "supertype": "Pokémon",
     "subtypes": [
@@ -1327,7 +1327,7 @@
     "setIdEn": "sv8",
     "numberJa": "024/106",
     "numberEn": "39",
-    "nameJa": "パルデアケンタロス",
+    "nameJa": "パルデア ケンタロス",
     "nameEn": "Paldean Tauros",
     "supertype": "Pokémon",
     "subtypes": [
@@ -6366,7 +6366,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "PLANETA Tsuji",
     "nationalPokedexNumber": 632,
@@ -6423,7 +6423,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "PLANETA Igarashi",
     "nationalPokedexNumber": 952,
@@ -6481,7 +6481,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "N-DESIGN Inc.",
     "nationalPokedexNumber": 350,
@@ -6543,7 +6543,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "aky CG Works",
     "nationalPokedexNumber": 25,
@@ -6614,7 +6614,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 770,
@@ -6682,7 +6682,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 635,
@@ -6741,7 +6741,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 978,
@@ -6801,7 +6801,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "PLANETA Igarashi",
     "nationalPokedexNumber": 289,
@@ -6823,7 +6823,7 @@
     "textJa": "自分の山札から「ポケモンex」を3枚まで選び、相手に見せて、手札に加える。そして山札を切る。",
     "textEn": "Search your deck for up to 3 Pokémon ex, reveal them, and put them into your hand. Then, shuffle your deck.",
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "Akira Komayama",
     "imageJa": "images/sets/seb/jp/127.jpg",
@@ -6844,7 +6844,7 @@
     "textJa": "自分の雷ポケモン全員のHPを、それぞれ「60」回復する。",
     "textEn": "Heal 60 damage from each of your Lightning Pokémon.",
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "Naoki Saito",
     "imageJa": "images/sets/seb/jp/128.jpg",
@@ -6865,7 +6865,7 @@
     "textJa": "次の相手の番、自分のポケモン全員が、相手のポケモンから受けるワザのダメージは「-30」される。（新しく場に出したポケモンもふくむ。）",
     "textEn": "During your opponent's next turn, all of your Pokémon take 30 less damage from attacks from your opponent's Pokémon (after applying Weakness and Resistance). (This includes new Pokémon that come into play.)",
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "Taira Akitsu",
     "imageJa": "images/sets/seb/jp/129.jpg",
@@ -7215,7 +7215,7 @@
     ],
     "regulationMark": "H",
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "UR",
     "artist": "aky CG Works",
     "nationalPokedexNumber": 25,
     "imageJa": "images/sets/seb/jp/136.jpg",
@@ -7242,7 +7242,7 @@
     "retreatCost": [],
     "regulationMark": "H",
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "UR",
     "artist": "Toyste Beach",
     "nationalPokedexNumber": null,
     "textJa": "自分のトラッシュからポケモンまたは基本エネルギーを1枚選び、相手に見せて、手札に加える。",
@@ -7266,7 +7266,7 @@
     "textEn": "Each Stage 2 Pokémon in play (both yours and your opponent's) gets -30 HP.",
     "regulationMark": "H",
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "UR",
     "artist": "Ayumi Odashima",
     "imageJa": "images/sets/seb/jp/138.jpg",
     "imageEn": "images/sets/seb/en/138.jpg"

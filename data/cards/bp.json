@@ -66,7 +66,7 @@
             "Grass"
         ],
         "hp": 90,
-        "evolvesFrom": "キャタピー",
+        "evolvesFrom": "Caterpie",
         "abilities": [],
         "attacks": [
             {
@@ -119,7 +119,7 @@
             "Grass"
         ],
         "hp": 120,
-        "evolvesFrom": "トランセル",
+        "evolvesFrom": "Metapod",
         "abilities": [],
         "attacks": [
             {
@@ -221,7 +221,7 @@
             "Grass"
         ],
         "hp": 120,
-        "evolvesFrom": "パラス",
+        "evolvesFrom": "Paras",
         "abilities": [],
         "attacks": [
             {
@@ -449,7 +449,7 @@
             "Grass"
         ],
         "hp": 100,
-        "evolvesFrom": "チョボマキ",
+        "evolvesFrom": "Shelmet",
         "abilities": [],
         "attacks": [
             {
@@ -552,7 +552,7 @@
             "Grass"
         ],
         "hp": 90,
-        "evolvesFrom": "ニャオハ",
+        "evolvesFrom": "Sprigatito",
         "abilities": [],
         "attacks": [
             {
@@ -604,7 +604,7 @@
             "Grass"
         ],
         "hp": 160,
-        "evolvesFrom": "ニャローテ",
+        "evolvesFrom": "Floragato",
         "abilities": [
             {
                 "nameJa": "ショータイム",
@@ -716,7 +716,7 @@
             "Fire"
         ],
         "hp": 130,
-        "evolvesFrom": "ブーバー",
+        "evolvesFrom": "Magmar",
         "abilities": [
             {
                 "nameJa": "マグマのはどう",
@@ -843,7 +843,7 @@
             "Fire"
         ],
         "hp": 140,
-        "evolvesFrom": "Nのダルマッカ",
+        "evolvesFrom": "N's Darumaka",
         "abilities": [],
         "attacks": [
             {
@@ -1104,7 +1104,7 @@
             "Water"
         ],
         "hp": 110,
-        "evolvesFrom": "テッポウオ",
+        "evolvesFrom": "Remoraid",
         "abilities": [],
         "attacks": [
             {
@@ -1220,7 +1220,7 @@
             "Water"
         ],
         "hp": 90,
-        "evolvesFrom": "ハスボー",
+        "evolvesFrom": "Lotad",
         "abilities": [],
         "attacks": [
             {
@@ -1272,7 +1272,7 @@
             "Water"
         ],
         "hp": 140,
-        "evolvesFrom": "ハスブレロ",
+        "evolvesFrom": "Lombre",
         "abilities": [
             {
                 "nameJa": "バイタルサンバ",
@@ -1388,7 +1388,7 @@
             "Water"
         ],
         "hp": 240,
-        "evolvesFrom": "ホエルコ",
+        "evolvesFrom": "Wailmer",
         "abilities": [],
         "attacks": [
             {
@@ -1497,7 +1497,7 @@
             "Lightning"
         ],
         "hp": 100,
-        "evolvesFrom": "ナンジャモのビリリダマ",
+        "evolvesFrom": "Iono's Voltorb",
         "abilities": [],
         "attacks": [
             {
@@ -1664,7 +1664,7 @@
             "Lightning"
         ],
         "hp": 280,
-        "evolvesFrom": "ナンジャモのズピカ",
+        "evolvesFrom": "Iono's Tadbulb",
         "abilities": [
             {
                 "nameJa": "エレキストリーマー",
@@ -1782,7 +1782,7 @@
             "Lightning"
         ],
         "hp": 120,
-        "evolvesFrom": "ナンジャモのカイデン",
+        "evolvesFrom": "Iono's Wattrel",
         "abilities": [
             {
                 "nameJa": "フラッシュドロー",
@@ -2031,7 +2031,7 @@
             "Psychic"
         ],
         "hp": 90,
-        "evolvesFrom": "カゲボウズ",
+        "evolvesFrom": "Shuppet",
         "abilities": [],
         "attacks": [
             {
@@ -2167,7 +2167,7 @@
             "Psychic"
         ],
         "hp": 100,
-        "evolvesFrom": "ダンバル",
+        "evolvesFrom": "Beldum",
         "abilities": [],
         "attacks": [
             {
@@ -2236,7 +2236,7 @@
             "Psychic"
         ],
         "hp": 170,
-        "evolvesFrom": "メタング",
+        "evolvesFrom": "Metang",
         "abilities": [],
         "attacks": [
             {
@@ -2296,7 +2296,7 @@
         "setIdEn": "jt",
         "numberJa": "040/100",
         "numberEn": "064/159",
-        "nameJa": "Ｎのシンボラー",
+        "nameJa": "Nのシンボラー",
         "nameEn": "N's Sigilyph",
         "supertype": "Pokémon",
         "subtypes": [
@@ -2424,7 +2424,7 @@
             "Psychic"
         ],
         "hp": 70,
-        "evolvesFrom": "リーリエのアブリー",
+        "evolvesFrom": "Lillie's Cutiefly",
         "abilities": [
             {
                 "nameJa": "おさそいウインク",
@@ -2605,7 +2605,7 @@
             "Fighting"
         ],
         "hp": 100,
-        "evolvesFrom": "ウリムー",
+        "evolvesFrom": "Swinub",
         "abilities": [],
         "attacks": [
             {
@@ -2671,7 +2671,7 @@
             "Fighting"
         ],
         "hp": 340,
-        "evolvesFrom": "イノムー",
+        "evolvesFrom": "Piloswine",
         "abilities": [
             {
                 "nameJa": "マンモスキャリー",
@@ -2785,7 +2785,7 @@
             "Fighting"
         ],
         "hp": 90,
-        "evolvesFrom": "ヨーギラス",
+        "evolvesFrom": "Larvitar",
         "abilities": [],
         "attacks": [
             {
@@ -3026,7 +3026,7 @@
             "Fighting"
         ],
         "hp": 120,
-        "evolvesFrom": "イワンコ",
+        "evolvesFrom": "Rockruff",
         "abilities": [
             {
                 "nameJa": "とげをまとう",
@@ -3151,7 +3151,7 @@
             "Fighting"
         ],
         "hp": 140,
-        "evolvesFrom": "ホップのスナヘビ",
+        "evolvesFrom": "Hop's Silicobra",
         "abilities": [],
         "attacks": [
             {
@@ -3348,7 +3348,7 @@
             "Darkness"
         ],
         "hp": 130,
-        "evolvesFrom": "ドガース",
+        "evolvesFrom": "Koffing",
         "abilities": [],
         "attacks": [
             {
@@ -3412,7 +3412,7 @@
             "Darkness"
         ],
         "hp": 190,
-        "evolvesFrom": "サナギラス",
+        "evolvesFrom": "Pupitar",
         "abilities": [
             {
                 "nameJa": "いあつのがんこう",
@@ -3463,7 +3463,7 @@
         "setIdEn": "jt",
         "numberJa": "059/100",
         "numberEn": "096/159",
-        "nameJa": "Ｎのチョロネコ",
+        "nameJa": "Nのチョロネコ",
         "nameEn": "N's Purrloin",
         "supertype": "Pokémon",
         "subtypes": [
@@ -3515,7 +3515,7 @@
         "setIdEn": "jt",
         "numberJa": "060/100",
         "numberEn": "097/159",
-        "nameJa": "Ｎのゾロア",
+        "nameJa": "Nのゾロア",
         "nameEn": "N's Zorua",
         "supertype": "Pokémon",
         "subtypes": [
@@ -3566,7 +3566,7 @@
         "setIdEn": "jt",
         "numberJa": "061/100",
         "numberEn": "098/159",
-        "nameJa": "Ｎのゾロアークex",
+        "nameJa": "Nのゾロアークex",
         "nameEn": "N's Zoroark ex",
         "supertype": "Pokémon",
         "subtypes": [
@@ -3577,7 +3577,7 @@
             "Darkness"
         ],
         "hp": 280,
-        "evolvesFrom": "Ｎのゾロア",
+        "evolvesFrom": "N's Zorua",
         "abilities": [
             {
                 "nameJa": "とりひき",
@@ -3637,7 +3637,7 @@
             "Darkness"
         ],
         "hp": 140,
-        "evolvesFrom": "ヤンチャム",
+        "evolvesFrom": "Pancham",
         "abilities": [],
         "attacks": [
             {
@@ -3703,7 +3703,7 @@
             "Metal"
         ],
         "hp": 120,
-        "evolvesFrom": "カブルモ",
+        "evolvesFrom": "Karrablast",
         "abilities": [],
         "attacks": [
             {
@@ -3762,7 +3762,7 @@
         "setIdEn": "jt",
         "numberJa": "064/100",
         "numberEn": "103/159",
-        "nameJa": "Ｎのギアル",
+        "nameJa": "Nのギアル",
         "nameEn": "N's Klink",
         "supertype": "Pokémon",
         "subtypes": [
@@ -3818,7 +3818,7 @@
         "setIdEn": "jt",
         "numberJa": "065/100",
         "numberEn": "104/159",
-        "nameJa": "Ｎのギギアル",
+        "nameJa": "Nのギギアル",
         "nameEn": "N's Klang",
         "supertype": "Pokémon",
         "subtypes": [
@@ -3828,7 +3828,7 @@
             "Metal"
         ],
         "hp": 90,
-        "evolvesFrom": "Ｎのギアル",
+        "evolvesFrom": "N's Klink",
         "abilities": [],
         "attacks": [
             {
@@ -3888,7 +3888,7 @@
         "setIdEn": "jt",
         "numberJa": "066/100",
         "numberEn": "105/159",
-        "nameJa": "Ｎのギギギアル",
+        "nameJa": "Nのギギギアル",
         "nameEn": "N's Klinklang",
         "supertype": "Pokémon",
         "subtypes": [
@@ -3898,7 +3898,7 @@
             "Metal"
         ],
         "hp": 160,
-        "evolvesFrom": "Ｎのギギアル",
+        "evolvesFrom": "N's Klang",
         "abilities": [],
         "attacks": [
             {
@@ -4032,7 +4032,7 @@
             "Metal"
         ],
         "hp": 170,
-        "evolvesFrom": "ホップのアオガラス",
+        "evolvesFrom": "Hop's Corvisquire",
         "abilities": [],
         "attacks": [
             {
@@ -4233,7 +4233,7 @@
             "Dragon"
         ],
         "hp": 100,
-        "evolvesFrom": "タツベイ",
+        "evolvesFrom": "Bagon",
         "abilities": [],
         "attacks": [
             {
@@ -4295,7 +4295,7 @@
             "Dragon"
         ],
         "hp": 320,
-        "evolvesFrom": "コモルー",
+        "evolvesFrom": "Shelgon",
         "abilities": [],
         "attacks": [
             {
@@ -4594,7 +4594,7 @@
             "Colorless"
         ],
         "hp": 120,
-        "evolvesFrom": "オタチ",
+        "evolvesFrom": "Sentret",
         "abilities": [],
         "attacks": [
             {
@@ -4721,7 +4721,7 @@
             "Colorless"
         ],
         "hp": 270,
-        "evolvesFrom": "ノコッチ",
+        "evolvesFrom": "Dunsparce",
         "abilities": [],
         "attacks": [
             {
@@ -4842,7 +4842,7 @@
             "Colorless"
         ],
         "hp": 110,
-        "evolvesFrom": "オンバット",
+        "evolvesFrom": "Noibat",
         "abilities": [
             {
                 "nameJa": "チューニングエコー",
@@ -5025,7 +5025,7 @@
             "Colorless"
         ],
         "hp": 90,
-        "evolvesFrom": "ホップのココガラ",
+        "evolvesFrom": "Hop's Rookidee",
         "abilities": [],
         "attacks": [
             {
@@ -5147,7 +5147,7 @@
             "Colorless"
         ],
         "hp": 120,
-        "evolvesFrom": "ホップのウールー",
+        "evolvesFrom": "Hop's Wooloo",
         "abilities": [
             {
                 "nameJa": "チャレンジホーン",
@@ -5780,7 +5780,7 @@
             "Water"
         ],
         "hp": 240,
-        "evolvesFrom": "ホエルコ",
+        "evolvesFrom": "Wailmer",
         "abilities": [],
         "attacks": [
             {
@@ -5837,7 +5837,7 @@
             "Lightning"
         ],
         "hp": 120,
-        "evolvesFrom": "ナンジャモのカイデン",
+        "evolvesFrom": "Iono's Wattrel",
         "abilities": [
             {
                 "nameJa": "フラッシュドロー",
@@ -5902,7 +5902,7 @@
             "Psychic"
         ],
         "hp": 70,
-        "evolvesFrom": "リーリエのアブリー",
+        "evolvesFrom": "Lillie's Cutiefly",
         "abilities": [
             {
                 "nameJa": "おさそいウインク",
@@ -6021,7 +6021,7 @@
             "Fighting"
         ],
         "hp": 120,
-        "evolvesFrom": "イワンコ",
+        "evolvesFrom": "Rockruff",
         "abilities": [
             {
                 "nameJa": "とげをまとう",
@@ -6072,7 +6072,7 @@
         "setIdEn": null,
         "numberJa": "108/100",
         "numberEn": null,
-        "nameJa": "Ｎのゾロア",
+        "nameJa": "Nのゾロア",
         "nameEn": "N's Zorua",
         "supertype": "Pokémon",
         "subtypes": [
@@ -6196,7 +6196,7 @@
             "Colorless"
         ],
         "hp": 120,
-        "evolvesFrom": "オタチ",
+        "evolvesFrom": "Sentret",
         "abilities": [],
         "attacks": [
             {
@@ -6406,7 +6406,7 @@
             "Colorless"
         ],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "5ban Graphics",
         "nationalPokedexNumber": 721,
@@ -6432,7 +6432,7 @@
             "Lightning"
         ],
         "hp": 280,
-        "evolvesFrom": "ナンジャモのズピカ",
+        "evolvesFrom": "Iono's Tadbulb",
         "abilities": [
             {
                 "nameJa": "エレキストリーマー",
@@ -6469,7 +6469,7 @@
             "Colorless"
         ],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "5ban Graphics & DOM",
         "nationalPokedexNumber": 939,
@@ -6529,7 +6529,7 @@
             "Colorless"
         ],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "5ban Graphics & DOM",
         "nationalPokedexNumber": 35,
@@ -6555,7 +6555,7 @@
             "Fighting"
         ],
         "hp": 340,
-        "evolvesFrom": "イノムー",
+        "evolvesFrom": "Piloswine",
         "abilities": [
             {
                 "nameJa": "マンモスキャリー",
@@ -6592,7 +6592,7 @@
             "Colorless"
         ],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "N-DESIGN Inc.",
         "nationalPokedexNumber": 473,
@@ -6607,7 +6607,7 @@
         "setIdEn": "jt",
         "numberJa": "117/100",
         "numberEn": "175/159",
-        "nameJa": "Ｎのゾロアークex",
+        "nameJa": "Nのゾロアークex",
         "nameEn": "N's Zoroark ex",
         "supertype": "Pokémon",
         "subtypes": [
@@ -6618,7 +6618,7 @@
             "Darkness"
         ],
         "hp": 280,
-        "evolvesFrom": "Ｎのゾロア",
+        "evolvesFrom": "N's Zorua",
         "abilities": [
             {
                 "nameJa": "とりひき",
@@ -6653,7 +6653,7 @@
             "Colorless"
         ],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "takuyoa & DOM",
         "nationalPokedexNumber": 571,
@@ -6725,7 +6725,7 @@
             "Colorless"
         ],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "aky CG Works & DOM",
         "nationalPokedexNumber": 888,
@@ -6751,7 +6751,7 @@
             "Dragon"
         ],
         "hp": 320,
-        "evolvesFrom": "コモルー",
+        "evolvesFrom": "Shelgon",
         "abilities": [],
         "attacks": [
             {
@@ -6789,7 +6789,7 @@
             "Colorless"
         ],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "5ban Graphics",
         "nationalPokedexNumber": 373,
@@ -6815,7 +6815,7 @@
             "Colorless"
         ],
         "hp": 270,
-        "evolvesFrom": "ノコッチ",
+        "evolvesFrom": "Dunsparce",
         "abilities": [],
         "attacks": [
             {
@@ -6855,7 +6855,7 @@
             "Colorless"
         ],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "5ban Graphics",
         "nationalPokedexNumber": 982,
@@ -6885,7 +6885,7 @@
         "resistances": [],
         "retreatCost": [],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "yuu",
         "nationalPokedexNumber": null,
@@ -6915,7 +6915,7 @@
         "resistances": [],
         "retreatCost": [],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "Hideki Ishikawa",
         "nationalPokedexNumber": null,
@@ -6945,7 +6945,7 @@
         "resistances": [],
         "retreatCost": [],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "Teeziro",
         "nationalPokedexNumber": null,
@@ -7034,7 +7034,7 @@
             "Lightning"
         ],
         "hp": 280,
-        "evolvesFrom": "ナンジャモのズピカ",
+        "evolvesFrom": "Iono's Tadbulb",
         "abilities": [
             {
                 "nameJa": "エレキストリーマー",
@@ -7146,7 +7146,7 @@
         "setIdEn": "jt",
         "numberJa": "127/100",
         "numberEn": "185/159",
-        "nameJa": "Ｎのゾロアークex",
+        "nameJa": "Nのゾロアークex",
         "nameEn": "N's Zoroark ex",
         "supertype": "Pokémon",
         "subtypes": [
@@ -7157,7 +7157,7 @@
             "Darkness"
         ],
         "hp": 280,
-        "evolvesFrom": "Ｎのゾロア",
+        "evolvesFrom": "N's Zorua",
         "abilities": [
             {
                 "nameJa": "とりひき",
@@ -7290,7 +7290,7 @@
             "Dragon"
         ],
         "hp": 320,
-        "evolvesFrom": "コモルー",
+        "evolvesFrom": "Shelgon",
         "abilities": [],
         "attacks": [
             {
@@ -7354,7 +7354,7 @@
             "Lightning"
         ],
         "hp": 280,
-        "evolvesFrom": "ナンジャモのズピカ",
+        "evolvesFrom": "Iono's Tadbulb",
         "abilities": [
             {
                 "nameJa": "エレキストリーマー",
@@ -7392,7 +7392,7 @@
         ],
         "regulationMark": "I",
         "rarity": "Hyper Rare",
-        "rarityJa": "MUR",
+        "rarityJa": "UR",
         "artist": "5ban Graphics & DOM",
         "nationalPokedexNumber": 939,
         "imageJa": "images/sets/bp/jp/130.jpg",
@@ -7406,7 +7406,7 @@
         "setIdEn": "jt",
         "numberJa": "131/100",
         "numberEn": "189/159",
-        "nameJa": "Ｎのゾロアークex",
+        "nameJa": "Nのゾロアークex",
         "nameEn": "N's Zoroark ex",
         "supertype": "Pokémon",
         "subtypes": [
@@ -7417,7 +7417,7 @@
             "Darkness"
         ],
         "hp": 280,
-        "evolvesFrom": "Ｎのゾロア",
+        "evolvesFrom": "N's Zorua",
         "abilities": [
             {
                 "nameJa": "とりひき",
@@ -7453,7 +7453,7 @@
         ],
         "regulationMark": "I",
         "rarity": "Hyper Rare",
-        "rarityJa": "MUR",
+        "rarityJa": "UR",
         "artist": "takuyoa & DOM",
         "nationalPokedexNumber": 571,
         "imageJa": "images/sets/bp/jp/131.jpg",
@@ -7483,7 +7483,7 @@
         "retreatCost": [],
         "regulationMark": "I",
         "rarity": "Hyper Rare",
-        "rarityJa": "MUR",
+        "rarityJa": "UR",
         "artist": null,
         "nationalPokedexNumber": null,
         "imageJa": "images/sets/bp/jp/132.jpg",

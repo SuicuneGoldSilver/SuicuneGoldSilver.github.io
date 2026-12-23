@@ -26,7 +26,7 @@
         ],
         "damage": "20+",
         "textJa": "相手のバトルポケモンが「ポケモンex」なら、40ダメージ追加。",
-        "textEn": "If your opponent's Active Pok��mon is a Pokémon ex, this attack does 40 more damage."
+        "textEn": "If your opponent's Active Pokémon is a Pokémon ex, this attack does 40 more damage."
       }
     ],
     "weaknesses": [
@@ -644,7 +644,7 @@
       "Stadium"
     ],
     "textJa": "おたがいのプレイヤーは、自分の番ごとに1回、自分の山札から「マリィのポケモン」を1枚選び、相手に見せて、手札に加えてよい。そして山札を切る。",
-    "textEn": null,
+    "textEn": "Once during each player's turn, that player may search their deck for a Marnie's Pokémon, reveal it, and put it into their hand. Then, that player shuffles their deck.",
     "regulationMark": "I",
     "rarity": "Promo",
     "rarityJa": "プロモ",

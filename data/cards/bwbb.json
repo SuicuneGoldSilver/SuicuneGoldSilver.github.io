@@ -3789,7 +3789,7 @@
     "setIdJa": "bwbb",
     "setIdEn": "blk",
     "numberJa": "065/086",
-    "numberEn": "060/086",
+    "numberEn": "138/86",
     "nameJa": "シュバルゴ",
     "nameEn": "Escavalier",
     "supertype": "Pokémon",
@@ -9079,7 +9079,7 @@
       "Colorless"
     ],
     "regulationMark": "I",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "",
     "nationalPokedexNumber": null,
@@ -9144,7 +9144,7 @@
       "Colorless"
     ],
     "regulationMark": "I",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "",
     "nationalPokedexNumber": null,
@@ -9209,7 +9209,7 @@
       "Colorless"
     ],
     "regulationMark": "I",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "",
     "nationalPokedexNumber": null,
@@ -9271,7 +9271,7 @@
       "Colorless"
     ],
     "regulationMark": "I",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "",
     "nationalPokedexNumber": null,
@@ -9337,7 +9337,7 @@
       "Colorless"
     ],
     "regulationMark": "I",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "",
     "nationalPokedexNumber": null,
@@ -9402,7 +9402,7 @@
       "Colorless"
     ],
     "regulationMark": "I",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "",
     "nationalPokedexNumber": null,
@@ -9414,9 +9414,9 @@
     "setIdJa": "bwbb",
     "setIdEn": "blk",
     "numberJa": "165/086",
-    "numberEn": "162/86",
+    "numberEn": "163/86",
     "nameJa": "Nの筋書き",
-    "nameEn": "Fennel",
+    "nameEn": "N's Plan",
     "supertype": "Trainer",
     "subtypes": [
       "Supporter"
@@ -9442,9 +9442,9 @@
     "setIdJa": "bwbb",
     "setIdEn": "blk",
     "numberJa": "166/086",
-    "numberEn": "163/86",
+    "numberEn": "162/86",
     "nameJa": "マコモ",
-    "nameEn": "N's Plan",
+    "nameEn": "Fennel",
     "supertype": "Trainer",
     "subtypes": [
       "Supporter"
@@ -9936,7 +9936,7 @@
     ],
     "regulationMark": "I",
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "BWR",
     "artist": "",
     "nationalPokedexNumber": null,
     "imageJa": "images/sets/bwbb/jp/174.jpg",

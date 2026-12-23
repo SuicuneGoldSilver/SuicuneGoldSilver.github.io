@@ -3513,7 +3513,7 @@
     "setIdEn": "tf",
     "numberJa": "057/071",
     "numberEn": "129/162",
-    "nameJa": "ノコッチ",
+    "nameJa": "ノコッチラ",
     "nameEn": "Dudunsparce",
     "supertype": "Pokémon",
     "subtypes": [
@@ -3794,7 +3794,7 @@
     "textJa": "このカードを使ったら、自分の番は終わる。\n自分の山札からグッズを2枚まで選び、相手に見せて、手札に加える。そして山札を切る。",
     "textEn": "Search your deck for up to 2 Item cards, reveal them, and put them into your hand. Then, shuffle your deck. Your turn ends.",
     "imageJa": "images/sets/wf/jp/61.jpg",
-    "imageEn": "images/sets/wf/en/63.jpg",
+    "imageEn": "images/sets/wf/en/61.jpg",
     "enAvailable": true
   },
   {
@@ -3856,7 +3856,7 @@
     "textJa": "自分の山札から、HPが「70」以下のたねポケモンを2枚まで選び、ベンチに出す。そして山札を切る。",
     "textEn": "Search your deck for up to 2 Basic Pokémon with 70 HP or less and put them onto your Bench. Then, shuffle your deck.",
     "imageJa": "images/sets/wf/jp/63.jpg",
-    "imageEn": "images/sets/wf/en/64.jpg",
+    "imageEn": "images/sets/wf/en/63.jpg",
     "enAvailable": true
   },
   {
@@ -3885,9 +3885,9 @@
     "artist": "Toyste Beach",
     "nationalPokedexNumber": null,
     "textJa": "このカードをつけているポケモンは、にげるためのエネルギーが1個ぶん少なくなる。そのポケモンの残りHPが「30」以下なら、にげるためのエネルギーは、すべてなくなる。",
-    "textEn": "The Retreat Cost of the Pokémon this card is attached to is 1 less. If that Pokémon's remaining HP is 30 or less, it has no Retreat Cost.",
+    "textEn": "The Retreat Cost of the Pokémon this card is attached to is Colorless less. If that Pokémon's remaining HP is 30 or less, it has no Retreat Cost.",
     "imageJa": "images/sets/wf/jp/64.jpg",
-    "imageEn": "images/sets/wf/en/66.jpg",
+    "imageEn": "images/sets/wf/en/64.jpg",
     "enAvailable": true
   },
   {
@@ -3918,7 +3918,7 @@
     "textJa": "このカードをつけている「古代」のポケモンは、最大HPが「+60」され、そのポケモンは特殊状態にならず、受けている特殊状態は、すべて回復する。",
     "textEn": "The Ancient Pokémon this card is attached to gets +60 HP, recovers from all Special Conditions, and can't be affected by any Special Conditions.",
     "imageJa": "images/sets/wf/jp/65.jpg",
-    "imageEn": "images/sets/wf/en/61.jpg",
+    "imageEn": "images/sets/wf/en/65.jpg",
     "enAvailable": true
   },
   {
@@ -3949,7 +3949,7 @@
     "textJa": "このカードをつけているポケモンが使うワザの、相手のバトル場の「ポケモンex」へのダメージは「+50」される。",
     "textEn": "Attacks used by the Pokémon this card is attached to do 50 more damage to your opponent's Active Pokémon ex (before applying Weakness and Resistance).",
     "imageJa": "images/sets/wf/jp/66.jpg",
-    "imageEn": "images/sets/wf/en/65.jpg",
+    "imageEn": "images/sets/wf/en/66.jpg",
     "enAvailable": true
   },
   {
@@ -3980,7 +3980,7 @@
     "textJa": "自分の山札を上から6枚見て、その中からカードを2枚選び、手札に加える。残りのカードはトラッシュする。",
     "textEn": "Look at the top 6 cards of your deck and put 2 of them into your hand. Discard the other cards.",
     "imageJa": "images/sets/wf/jp/67.jpg",
-    "imageEn": "images/sets/wf/en/68.jpg",
+    "imageEn": "images/sets/wf/en/67.jpg",
     "enAvailable": true
   },
   {
@@ -4011,7 +4011,7 @@
     "textJa": "相手の手札を見て、その中からグッズを2枚まで選び、トラッシュする。",
     "textEn": "Your opponent reveals their hand, and you discard up to 2 Item cards you find there.",
     "imageJa": "images/sets/wf/jp/68.jpg",
-    "imageEn": "images/sets/wf/en/67.jpg",
+    "imageEn": "images/sets/wf/en/68.jpg",
     "enAvailable": true
   },
   {
@@ -4929,7 +4929,7 @@
       "Colorless",
       "Colorless"
     ],
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "PLANETA Tsuji",
@@ -4998,7 +4998,7 @@
       "Colorless",
       "Colorless"
     ],
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "5ban Graphics",
@@ -5061,7 +5061,7 @@
     "retreatCost": [
       "Colorless"
     ],
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "takuyoa",
@@ -5127,7 +5127,7 @@
     "retreatCost": [
       "Colorless"
     ],
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "5ban Graphics",
@@ -5189,7 +5189,7 @@
       "Colorless",
       "Colorless"
     ],
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "Satoshi Shirai",
@@ -5253,7 +5253,7 @@
       "Colorless",
       "Colorless"
     ],
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "aky CG Works",
@@ -5284,7 +5284,7 @@
     "weaknesses": [],
     "resistances": [],
     "retreatCost": null,
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "Hideki Ishikawa",
@@ -5315,7 +5315,7 @@
     "weaknesses": [],
     "resistances": [],
     "retreatCost": null,
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "GOSSAN",
@@ -5346,7 +5346,7 @@
     "weaknesses": [],
     "resistances": [],
     "retreatCost": null,
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "GIDORA",
@@ -5674,7 +5674,7 @@
       "Colorless"
     ],
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "UR",
     "regulationMark": "H",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 1018,
@@ -5737,7 +5737,7 @@
       "Colorless"
     ],
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "UR",
     "regulationMark": "H",
     "artist": "takuyoa",
     "nationalPokedexNumber": 1009,
@@ -5801,7 +5801,7 @@
       "Colorless"
     ],
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "UR",
     "regulationMark": "H",
     "artist": "aky CG Works",
     "nationalPokedexNumber": 1024,

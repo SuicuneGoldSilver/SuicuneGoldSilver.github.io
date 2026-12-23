@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "id": "mc-1",
     "setIdJa": "mc",
@@ -2132,23 +2132,22 @@
     "abilities": [
       {
         "nameJa": "マイティソウル",
-        "nameEn": "Zero to Hero",
+        "nameEn": "Hero's Spirit",
         "textJa": "このカードは、「イルカマン」の特性「マイティチェンジ」の効果によってしか場に出せない。",
-        "textEn": "Once during your turn, when this Pokémon moves from the Active Spot to the Bench, you may search your deck for a Palafin ex and switch it with this Pokémon. Any attached cards, damage counters, Special Conditions, turns in play, and any other effects remain on the new Pokémon. If you switched a Pokémon in this way, put this card into your deck. Then, shuffle your deck."
+        "textEn": "Put this Pokémon into play only with the effect of Palafin's Zero to Hero Ability."
       }
     ],
     "attacks": [
       {
         "nameJa": "ギガインパクト",
-        "nameEn": "Wave Splash",
+        "nameEn": "Giga Impact",
         "cost": [
-          "Water",
-          "Colorless"
+          "Water"
         ],
-        "convertedEnergyCost": 2,
-        "damage": "30",
+        "convertedEnergyCost": 1,
+        "damage": "250",
         "textJa": "次の自分の番、このポケモンはワザが使えない。",
-        "textEn": ""
+        "textEn": "During your next turn, this Pokémon can't attack."
       }
     ],
     "weaknesses": [
@@ -6603,7 +6602,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 1017,
@@ -6677,7 +6676,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 1017,
@@ -6692,7 +6691,7 @@
     "numberJa": "116/101",
     "numberEn": "193/167",
     "nameJa": "イルカマンex",
-    "nameEn": "Palafin",
+    "nameEn": "Palafin ex",
     "supertype": "Pokémon",
     "subtypes": [
       "Stage 1",
@@ -6706,23 +6705,22 @@
     "abilities": [
       {
         "nameJa": "マイティソウル",
-        "nameEn": "Zero to Hero",
+        "nameEn": "Hero's Spirit",
         "textJa": "このカードは、「イルカマン」の特性「マイティチェンジ」の効果によってしか場に出せない。",
-        "textEn": "Once during your turn, when this Pokémon moves from the Active Spot to the Bench, you may search your deck for a Palafin ex and switch it with this Pokémon. Any attached cards, damage counters, Special Conditions, turns in play, and any other effects remain on the new Pokémon. If you switched a Pokémon in this way, put this card into your deck. Then, shuffle your deck."
+        "textEn": "Put this Pokémon into play only with the effect of Palafin's Zero to Hero Ability."
       }
     ],
     "attacks": [
       {
         "nameJa": "ギガインパクト",
-        "nameEn": "Wave Splash",
+        "nameEn": "Giga Impact",
         "cost": [
-          "Water",
-          "Colorless"
+          "Water"
         ],
-        "convertedEnergyCost": 2,
-        "damage": "30",
+        "convertedEnergyCost": 1,
+        "damage": "250",
         "textJa": "次の自分の番、このポケモンはワザが使えない。",
-        "textEn": ""
+        "textEn": "During your next turn, this Pokémon can't attack."
       }
     ],
     "weaknesses": [
@@ -6736,7 +6734,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "PLANETA Mochizuki",
     "nationalPokedexNumber": 964,
@@ -6808,7 +6806,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 1017,
@@ -6872,7 +6870,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "PLANETA Yamashita",
     "nationalPokedexNumber": 405,
@@ -6939,7 +6937,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 1017,
@@ -7005,7 +7003,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 887,
@@ -7068,7 +7066,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "PLANETA Tsuji",
     "nationalPokedexNumber": 242,
@@ -7099,7 +7097,7 @@
     "textJa": "このカードは、2つの効果から1つを選んで使う。◆自分のバトルポケモンをベンチポケモンと入れ替える。◆この番、自分のポケモンが使うワザの、相手のバトル場の「ポケモンex・V」へのダメージは「+30」される。",
     "textEn": "Choose 1:    • Switch your Active Pokémon with 1 of your Benched Pokémon.  • During this turn, attacks used by your Pokémon do 30 more damage to your opponent's Active Pokémon ex and Active Pokémon V (before applying Weakness and Resistance).",
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "GIDORA",
     "nationalPokedexNumber": null,
@@ -7130,7 +7128,7 @@
     "textJa": "このカードは、先攻プレイヤーの最初の番でも使える。自分の手札をすべてトラッシュし、山札を5枚引く。",
     "textEn": "If you go first, you may use this card during your first turn.    Discard your hand and draw 5 cards.",
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "Kantaro",
     "nationalPokedexNumber": null,
@@ -7161,7 +7159,7 @@
     "textJa": "このカードは、前の相手の番に、自分のポケモンがきぜつしていなければ使えない。自分の山札を上から8枚見て、その中からカードを3枚まで選び、手札に加える。残りのカードは山札にもどして切る。",
     "textEn": "You can use this card only if any of your Pokémon were Knocked Out during your opponent's last turn.    Look at the top 8 cards of your deck and put up to 3 of them into your hand. Shuffle the other cards back into your deck.",
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "GOSSAN",
     "nationalPokedexNumber": null,
@@ -7571,7 +7569,7 @@
     ],
     "regulationMark": "H",
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "UR",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 1017,
     "imageJa": "images/sets/mc/jp/131.jpg",
@@ -7599,7 +7597,7 @@
     "retreatCost": [],
     "regulationMark": "H",
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "UR",
     "artist": "Eske Yoshinob",
     "nationalPokedexNumber": null,
     "textJa": "相手の場のポケモンについている特殊エネルギーを1個選び、トラッシュする。",
@@ -7628,7 +7626,7 @@
     "retreatCost": [],
     "regulationMark": "H",
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "UR",
     "artist": "AYUMI ODASHIMA",
     "nationalPokedexNumber": null,
     "textJa": "自分の山札から、HPが「70」以下のたねポケモンを2枚まで選び、ベンチに出す。そして山札を切る。",

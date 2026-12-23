@@ -1308,7 +1308,7 @@
         "nameJa": "ハッスルプレー",
         "nameEn": "Hustle Play",
         "textJa": "相手のベンチポケモンの数ぶん、このポケモンがワザを使うための★エネルギーが少なくなる。",
-        "textEn": "Attacks used by this Pokémon cost 1 Colorless less for each of your opponent's Benched Pokémon."
+        "textEn": "Attacks used by this Pokémon cost Colorless less for each of your opponent's Benched Pokémon."
       }
     ],
     "attacks": [
@@ -4982,7 +4982,7 @@
     "retreatCost": [
       "Colorless"
     ],
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "5ban Graphics",
@@ -5016,7 +5016,7 @@
         "nameJa": "ハッスルプレー",
         "nameEn": "Hustle Play",
         "textJa": "相手のベンチポケモンの数ぶん、このポケモンがワザを使うための★エネルギーが少なくなる。",
-        "textEn": "Attacks used by this Pokémon cost 1 Colorless less for each of your opponent's Benched Pokémon."
+        "textEn": "Attacks used by this Pokémon cost Colorless less for each of your opponent's Benched Pokémon."
       }
     ],
     "attacks": [
@@ -5047,7 +5047,7 @@
       "Colorless",
       "Colorless"
     ],
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "N-DESIGN Inc.",
@@ -5117,7 +5117,7 @@
       "Colorless",
       "Colorless"
     ],
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "5ban Graphics",
@@ -5188,7 +5188,7 @@
       "Colorless",
       "Colorless"
     ],
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "5ban Graphics",
@@ -5253,7 +5253,7 @@
       "Colorless",
       "Colorless"
     ],
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "5ban Graphics",
@@ -5325,7 +5325,7 @@
       "Colorless",
       "Colorless"
     ],
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "Eske Yoshinob",
@@ -5356,7 +5356,7 @@
     "weaknesses": [],
     "resistances": [],
     "retreatCost": null,
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "Taira Akitsu",
@@ -5387,7 +5387,7 @@
     "weaknesses": [],
     "resistances": [],
     "retreatCost": null,
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "Ryuta Fuse",
@@ -5418,7 +5418,7 @@
     "weaknesses": [],
     "resistances": [],
     "retreatCost": null,
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "regulationMark": "H",
     "artist": "En Morikura",
@@ -5748,7 +5748,7 @@
       "Colorless"
     ],
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "UR",
     "regulationMark": "H",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 1011,
@@ -5818,7 +5818,7 @@
       "Colorless"
     ],
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "UR",
     "regulationMark": "H",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 1018,
@@ -5889,7 +5889,7 @@
       "Colorless"
     ],
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "UR",
     "regulationMark": "H",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 1021,

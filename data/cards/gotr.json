@@ -115,7 +115,7 @@
             "Grass"
         ],
         "hp": 120,
-        "evolvesFrom": "キノココ",
+        "evolvesFrom": "Shroomish",
         "abilities": [],
         "attacks": [
             {
@@ -287,7 +287,7 @@
             "Grass"
         ],
         "hp": 120,
-        "evolvesFrom": "カリキリ",
+        "evolvesFrom": "Fomantis",
         "abilities": [],
         "attacks": [
             {
@@ -444,7 +444,7 @@
             "Grass"
         ],
         "hp": 130,
-        "evolvesFrom": "ロケット団のタマンチュラ",
+        "evolvesFrom": "Team Rocket's Tarountula",
         "abilities": [
             {
                 "nameJa": "チャージアップ",
@@ -551,7 +551,7 @@
             "Grass"
         ],
         "hp": 90,
-        "evolvesFrom": "ミニーブ",
+        "evolvesFrom": "Smoliv",
         "abilities": [],
         "attacks": [
             {
@@ -612,7 +612,7 @@
             "Grass"
         ],
         "hp": 310,
-        "evolvesFrom": "オリーニョ",
+        "evolvesFrom": "Dolliv",
         "abilities": [],
         "attacks": [
             {
@@ -735,7 +735,7 @@
             "Fire"
         ],
         "hp": 140,
-        "evolvesFrom": "ガーディ",
+        "evolvesFrom": "Growlithe",
         "abilities": [],
         "attacks": [
             {
@@ -919,7 +919,7 @@
             "Fire"
         ],
         "hp": 130,
-        "evolvesFrom": "ロケット団のデルビル",
+        "evolvesFrom": "Team Rocket's Houndour",
         "abilities": [],
         "attacks": [
             {
@@ -1039,7 +1039,7 @@
             "Fire"
         ],
         "hp": 100,
-        "evolvesFrom": "アチャモ",
+        "evolvesFrom": "Torchic",
         "abilities": [],
         "attacks": [
             {
@@ -1100,7 +1100,7 @@
             "Fire"
         ],
         "hp": 170,
-        "evolvesFrom": "ワカシャモ",
+        "evolvesFrom": "Combusken",
         "abilities": [],
         "attacks": [
             {
@@ -1337,7 +1337,7 @@
             "Water"
         ],
         "hp": 110,
-        "evolvesFrom": "パールル",
+        "evolvesFrom": "Clamperl",
         "abilities": [
             {
                 "nameJa": "ダイバーキャッチ",
@@ -1395,7 +1395,7 @@
             "Water"
         ],
         "hp": 90,
-        "evolvesFrom": "パールル",
+        "evolvesFrom": "Clamperl",
         "abilities": [],
         "attacks": [
             {
@@ -1508,7 +1508,7 @@
             "Water"
         ],
         "hp": 150,
-        "evolvesFrom": "ユキカブリ",
+        "evolvesFrom": "Snover",
         "abilities": [],
         "attacks": [
             {
@@ -1685,7 +1685,7 @@
             "Water"
         ],
         "hp": 130,
-        "evolvesFrom": "サシカマス",
+        "evolvesFrom": "Arrokuda",
         "abilities": [],
         "attacks": [
             {
@@ -1811,7 +1811,7 @@
             "Water"
         ],
         "hp": 300,
-        "evolvesFrom": "アルクジラ",
+        "evolvesFrom": "Cetoddle",
         "abilities": [
             {
                 "nameJa": "ゆきにまぎれる",
@@ -1999,7 +1999,7 @@
             "Lightning"
         ],
         "hp": 90,
-        "evolvesFrom": "ロケット団のメリープ",
+        "evolvesFrom": "Team Rocket's Mareep",
         "abilities": [],
         "attacks": [
             {
@@ -2050,7 +2050,7 @@
             "Lightning"
         ],
         "hp": 140,
-        "evolvesFrom": "ロケット団のモココ",
+        "evolvesFrom": "Team Rocket's Flaaffy",
         "abilities": [
             {
                 "nameJa": "ダークインパルス",
@@ -2164,7 +2164,7 @@
             "Psychic"
         ],
         "hp": 130,
-        "evolvesFrom": "ロケット団のスリープ",
+        "evolvesFrom": "Team Rocket's Drowzee",
         "abilities": [],
         "attacks": [
             {
@@ -2468,7 +2468,7 @@
             "Psychic"
         ],
         "hp": 80,
-        "evolvesFrom": "ロケット団のサッチムシ",
+        "evolvesFrom": "Team Rocket's Blipbug",
         "abilities": [],
         "attacks": [
             {
@@ -2534,7 +2534,7 @@
             "Psychic"
         ],
         "hp": 130,
-        "evolvesFrom": "ロケット団のレドームシ",
+        "evolvesFrom": "Team Rocket's Dottler",
         "abilities": [
             {
                 "nameJa": "ロケットブレイン",
@@ -2647,7 +2647,7 @@
             "Fighting"
         ],
         "hp": 110,
-        "evolvesFrom": "マンキー",
+        "evolvesFrom": "Mankey",
         "abilities": [],
         "attacks": [
             {
@@ -2697,7 +2697,7 @@
             "Fighting"
         ],
         "hp": 150,
-        "evolvesFrom": "オコリザル",
+        "evolvesFrom": "Primeape",
         "abilities": [
             {
                 "nameJa": "ふんどのつぼ",
@@ -2804,7 +2804,7 @@
             "Fighting"
         ],
         "hp": 100,
-        "evolvesFrom": "ロケット団のヨーギラス",
+        "evolvesFrom": "Team Rocket's Larvitar",
         "abilities": [],
         "attacks": [
             {
@@ -2854,7 +2854,7 @@
             "Fighting"
         ],
         "hp": 180,
-        "evolvesFrom": "ロケット団のサナギラス",
+        "evolvesFrom": "Team Rocket's Pupitar",
         "abilities": [
             {
                 "nameJa": "すなおこし",
@@ -2978,7 +2978,7 @@
             "Fighting"
         ],
         "hp": 140,
-        "evolvesFrom": "ノズパス",
+        "evolvesFrom": "Nosepass",
         "abilities": [],
         "attacks": [
             {
@@ -3090,7 +3090,7 @@
             "Fighting"
         ],
         "hp": 120,
-        "evolvesFrom": "アサナン",
+        "evolvesFrom": "Meditite",
         "abilities": [],
         "attacks": [
             {
@@ -3263,7 +3263,7 @@
             "Darkness"
         ],
         "hp": 130,
-        "evolvesFrom": "ロケット団のアーボ",
+        "evolvesFrom": "Team Rocket's Ekans",
         "abilities": [
             {
                 "nameJa": "にらみをきかす",
@@ -3371,7 +3371,7 @@
             "Darkness"
         ],
         "hp": 90,
-        "evolvesFrom": "ロケット団のニドラン♀",
+        "evolvesFrom": "Team Rocket's Nidoran F",
         "abilities": [],
         "attacks": [
             {
@@ -3432,7 +3432,7 @@
             "Darkness"
         ],
         "hp": 170,
-        "evolvesFrom": "ロケット団のニドリーナ",
+        "evolvesFrom": "Team Rocket's Nidorina",
         "abilities": [],
         "attacks": [
             {
@@ -3554,7 +3554,7 @@
             "Darkness"
         ],
         "hp": 100,
-        "evolvesFrom": "ロケット団のニドラン♂",
+        "evolvesFrom": "Team Rocket's Nidoran M",
         "abilities": [],
         "attacks": [
             {
@@ -3618,7 +3618,7 @@
             "Darkness"
         ],
         "hp": 330,
-        "evolvesFrom": "ロケット団のニドリーノ",
+        "evolvesFrom": "Team Rocket's Nidorino",
         "abilities": [],
         "attacks": [
             {
@@ -3738,7 +3738,7 @@
             "Darkness"
         ],
         "hp": 80,
-        "evolvesFrom": "ロケット団のズバット",
+        "evolvesFrom": "Team Rocket's Zubat",
         "abilities": [
             {
                 "nameJa": "こっそりかみつく",
@@ -3800,7 +3800,7 @@
             "Darkness"
         ],
         "hp": 310,
-        "evolvesFrom": "ロケット団のゴルバット",
+        "evolvesFrom": "Team Rocket's Golbat",
         "abilities": [
             {
                 "nameJa": "かみつきまわる",
@@ -3914,7 +3914,7 @@
             "Darkness"
         ],
         "hp": 150,
-        "evolvesFrom": "ロケット団のベトベター",
+        "evolvesFrom": "Team Rocket's Grimer",
         "abilities": [],
         "attacks": [
             {
@@ -4036,7 +4036,7 @@
             "Darkness"
         ],
         "hp": 130,
-        "evolvesFrom": "ロケット団のドガース",
+        "evolvesFrom": "Team Rocket's Koffing",
         "abilities": [],
         "attacks": [
             {
@@ -4212,7 +4212,7 @@
             "Metal"
         ],
         "hp": 130,
-        "evolvesFrom": "クヌギダマ",
+        "evolvesFrom": "Pineco",
         "abilities": [],
         "attacks": [
             {
@@ -4451,7 +4451,7 @@
             "Colorless"
         ],
         "hp": 90,
-        "evolvesFrom": "ロケット団のコラッタ",
+        "evolvesFrom": "Team Rocket's Rattata",
         "abilities": [],
         "attacks": [
             {
@@ -4561,7 +4561,7 @@
             "Colorless"
         ],
         "hp": 260,
-        "evolvesFrom": "ロケット団のニャース",
+        "evolvesFrom": "Team Rocket's Meowth",
         "abilities": [],
         "attacks": [
             {
@@ -4736,7 +4736,7 @@
             "Colorless"
         ],
         "hp": 90,
-        "evolvesFrom": "ロケット団のポリゴン",
+        "evolvesFrom": "Team Rocket's Porygon",
         "abilities": [],
         "attacks": [
             {
@@ -4787,7 +4787,7 @@
             "Colorless"
         ],
         "hp": 140,
-        "evolvesFrom": "ロケット団のポリゴン2",
+        "evolvesFrom": "Team Rocket's Porygon2",
         "abilities": [
             {
                 "nameJa": "さいこうちく",
@@ -4898,7 +4898,7 @@
             "Colorless"
         ],
         "hp": 100,
-        "evolvesFrom": "スバメ",
+        "evolvesFrom": "Taillow",
         "abilities": [],
         "attacks": [
             {
@@ -5387,7 +5387,7 @@
             "Grass"
         ],
         "hp": 130,
-        "evolvesFrom": "ロケット団のタマンチュラ",
+        "evolvesFrom": "Team Rocket's Tarountula",
         "abilities": [
             {
                 "nameJa": "チャージアップ",
@@ -5445,7 +5445,7 @@
             "Fire"
         ],
         "hp": 130,
-        "evolvesFrom": "ロケット団のデルビル",
+        "evolvesFrom": "Team Rocket's Houndour",
         "abilities": [],
         "attacks": [
             {
@@ -5506,7 +5506,7 @@
             "Fire"
         ],
         "hp": 170,
-        "evolvesFrom": "ワカシャモ",
+        "evolvesFrom": "Combusken",
         "abilities": [],
         "attacks": [
             {
@@ -5687,7 +5687,7 @@
             "Psychic"
         ],
         "hp": 130,
-        "evolvesFrom": "ロケット団のレドームシ",
+        "evolvesFrom": "Team Rocket's Dottler",
         "abilities": [
             {
                 "nameJa": "ロケットブレイン",
@@ -5751,7 +5751,7 @@
             "Darkness"
         ],
         "hp": 130,
-        "evolvesFrom": "ロケット団のドガース",
+        "evolvesFrom": "Team Rocket's Koffing",
         "abilities": [],
         "attacks": [
             {
@@ -5924,7 +5924,7 @@
             "Colorless"
         ],
         "hp": 90,
-        "evolvesFrom": "ロケット団のコラッタ",
+        "evolvesFrom": "Team Rocket's Rattata",
         "abilities": [],
         "attacks": [
             {
@@ -6097,7 +6097,7 @@
             "Grass"
         ],
         "hp": 310,
-        "evolvesFrom": "オリーニョ",
+        "evolvesFrom": "Dolliv",
         "abilities": [],
         "attacks": [
             {
@@ -6135,7 +6135,7 @@
             "Colorless"
         ],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "PLANETA Tsuji",
         "nationalPokedexNumber": null,
@@ -6206,7 +6206,7 @@
             "Colorless"
         ],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "5ban Graphics & DOM",
         "nationalPokedexNumber": null,
@@ -6231,7 +6231,7 @@
             "Water"
         ],
         "hp": 300,
-        "evolvesFrom": "アルクジラ",
+        "evolvesFrom": "Cetoddle",
         "abilities": [
             {
                 "nameJa": "ゆきにまぎれる",
@@ -6269,7 +6269,7 @@
             "Colorless"
         ],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "PLANETA Tsuji",
         "nationalPokedexNumber": null,
@@ -6335,7 +6335,7 @@
             "Colorless"
         ],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "aky CG Works & DOM",
         "nationalPokedexNumber": null,
@@ -6400,7 +6400,7 @@
             "Colorless"
         ],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "PLANETA Mochizuki",
         "nationalPokedexNumber": null,
@@ -6425,7 +6425,7 @@
             "Darkness"
         ],
         "hp": 330,
-        "evolvesFrom": "ロケット団のニドリーノ",
+        "evolvesFrom": "Team Rocket's Nidorino",
         "abilities": [],
         "attacks": [
             {
@@ -6467,7 +6467,7 @@
             "Colorless"
         ],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "5ban Graphics & DOM",
         "nationalPokedexNumber": null,
@@ -6492,7 +6492,7 @@
             "Darkness"
         ],
         "hp": 310,
-        "evolvesFrom": "ロケット団のゴルバット",
+        "evolvesFrom": "Team Rocket's Golbat",
         "abilities": [
             {
                 "nameJa": "かみつきまわる",
@@ -6530,7 +6530,7 @@
             "Colorless"
         ],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "5ban Graphics & DOM",
         "nationalPokedexNumber": null,
@@ -6555,7 +6555,7 @@
             "Colorless"
         ],
         "hp": 260,
-        "evolvesFrom": "ロケット団のニャース",
+        "evolvesFrom": "Team Rocket's Meowth",
         "abilities": [],
         "attacks": [
             {
@@ -6594,7 +6594,7 @@
             "Colorless"
         ],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "5ban Graphics & DOM",
         "nationalPokedexNumber": null,
@@ -6623,7 +6623,7 @@
         "resistances": [],
         "retreatCost": [],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "hncl",
         "nationalPokedexNumber": null,
@@ -6654,7 +6654,7 @@
         "resistances": [],
         "retreatCost": [],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "Hideki Ishikawa",
         "nationalPokedexNumber": null,
@@ -6685,7 +6685,7 @@
         "resistances": [],
         "retreatCost": [],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "akagi",
         "nationalPokedexNumber": null,
@@ -6716,7 +6716,7 @@
         "resistances": [],
         "retreatCost": [],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "GOSSAN",
         "nationalPokedexNumber": null,
@@ -6747,7 +6747,7 @@
         "resistances": [],
         "retreatCost": [],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "Naoki Saito",
         "nationalPokedexNumber": null,
@@ -6911,7 +6911,7 @@
             "Darkness"
         ],
         "hp": 330,
-        "evolvesFrom": "ロケット団のニドリーノ",
+        "evolvesFrom": "Team Rocket's Nidorino",
         "abilities": [],
         "attacks": [
             {
@@ -6978,7 +6978,7 @@
             "Darkness"
         ],
         "hp": 310,
-        "evolvesFrom": "ロケット団のゴルバット",
+        "evolvesFrom": "Team Rocket's Golbat",
         "abilities": [
             {
                 "nameJa": "かみつきまわる",
@@ -7145,7 +7145,7 @@
         ],
         "regulationMark": "I",
         "rarity": "Hyper Rare",
-        "rarityJa": "MUR",
+        "rarityJa": "UR",
         "artist": "aky CG Works & DOM",
         "nationalPokedexNumber": null,
         "imageJa": "images/sets/gotr/jp/130.jpg",
@@ -7169,7 +7169,7 @@
             "Darkness"
         ],
         "hp": 310,
-        "evolvesFrom": "ロケット団のゴルバット",
+        "evolvesFrom": "Team Rocket's Golbat",
         "abilities": [
             {
                 "nameJa": "かみつきまわる",
@@ -7208,7 +7208,7 @@
         ],
         "regulationMark": "I",
         "rarity": "Hyper Rare",
-        "rarityJa": "MUR",
+        "rarityJa": "UR",
         "artist": "5ban Graphics & DOM",
         "nationalPokedexNumber": null,
         "imageJa": "images/sets/gotr/jp/131.jpg",
@@ -7236,7 +7236,7 @@
         "retreatCost": [],
         "regulationMark": "H",
         "rarity": "Hyper Rare",
-        "rarityJa": "MUR",
+        "rarityJa": "UR",
         "artist": "AYUMI ODASHIMA",
         "nationalPokedexNumber": null,
         "textJa": "おたがいのポケモン全員についている「ポケモンのどうぐ」の効果は、すべてなくなる。",

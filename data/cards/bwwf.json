@@ -7032,37 +7032,38 @@
     "setIdJa": "bwwf",
     "setIdEn": "wht",
     "numberJa": "123/086",
-    "numberEn": "126/86",
+    "numberEn": "43/86",
     "nameJa": "ゴチルゼル",
-    "nameEn": "Frillish",
+    "nameEn": "Gothitelle",
     "supertype": "Pokémon",
     "subtypes": [
-      "Basic"
+      "Stage 2"
     ],
     "types": [
       "Psychic"
     ],
-    "hp": "80",
-    "evolvesFrom": null,
+    "hp": "150",
+    "evolvesFrom": "Gothorita",
     "abilities": [
       {
         "nameJa": "ねじれたみらい",
-        "nameEn": "Twisted Future",
+        "nameEn": "Distorted Future",
         "textJa": "このポケモンがバトル場にいるなら、自分の番に1回使える。相手は相手自身の手札をすべて山札にもどして切る。その後、相手は山札を3枚引く。",
-        "textEn": "While this Pokémon is in the Active spot, once during your turn, you may use this Ability. Your opponent shuffles their hand into their deck. Then, your opponent draws 3 cards."
+        "textEn": "Once during your turn, if this Pokémon is in the Active Spot, you may have your opponent shuffle their hand into their deck and draw 3 cards."
       }
     ],
     "attacks": [
       {
         "nameJa": "シンクロショット",
-        "nameEn": "Oceanic Gloom",
+        "nameEn": "Synchro Shot",
         "cost": [
-          "Psychic"
+          "Psychic",
+          "Colorless"
         ],
-        "convertedEnergyCost": 1,
-        "damage": "20",
+        "convertedEnergyCost": 2,
+        "damage": "90+",
         "textJa": "自分の手札と相手の手札が同じ枚数なら、90ダメージ追加。",
-        "textEn": "During your opponent's next turn, they can't play any Item cards from their hand."
+        "textEn": "If you have the same number of cards in your hand as your opponent, this attack does 90 more damage."
       }
     ],
     "weaknesses": [
@@ -7079,7 +7080,6 @@
     ],
     "retreatCost": [
       "Colorless",
-      "Colorless",
       "Colorless"
     ],
     "regulationMark": "I",
@@ -7095,15 +7095,15 @@
     "setIdJa": "bwwf",
     "setIdEn": "wht",
     "numberJa": "124/086",
-    "numberEn": "127/86",
+    "numberEn": "126/86",
     "nameJa": "プルリル",
-    "nameEn": "Roggenrola",
+    "nameEn": "Frillish",
     "supertype": "Pokémon",
     "subtypes": [
       "Basic"
     ],
     "types": [
-      "Fighting"
+      "Psychic"
     ],
     "hp": 80,
     "evolvesFrom": null,
@@ -7111,14 +7111,14 @@
     "attacks": [
       {
         "nameJa": "うみのかげ",
-        "nameEn": "Harden",
+        "nameEn": "Oceanic Gloom",
         "cost": [
-          "Fighting"
+          "Psychic"
         ],
         "convertedEnergyCost": 1,
-        "damage": "",
+        "damage": "20",
         "textJa": "次の相手の番、相手は手札からグッズを出して使えない。",
-        "textEn": "During your opponent's next turn, prevent all damage done to this Pokémon by attacks if that damage is 40 or less."
+        "textEn": "During your opponent's next turn, they can't play any Item cards from their hand."
       }
     ],
     "weaknesses": [
@@ -7145,8 +7145,70 @@
     "setIdJa": "bwwf",
     "setIdEn": "wht",
     "numberJa": "125/086",
-    "numberEn": "128/86",
+    "numberEn": "127/86",
     "nameJa": "ダンゴロ",
+    "nameEn": "Roggenrola",
+    "supertype": "Pokémon",
+    "subtypes": [
+      "Basic"
+    ],
+    "types": [
+      "Fighting"
+    ],
+    "hp": "80",
+    "evolvesFrom": null,
+    "abilities": [],
+    "attacks": [
+      {
+        "nameJa": "かたくなる",
+        "nameEn": "Harden",
+        "cost": [
+          "Fighting"
+        ],
+        "convertedEnergyCost": 1,
+        "damage": "",
+        "textJa": "次の相手の番、このポケモンは「40」以下のワザのダメージを受けない。",
+        "textEn": "During your opponent's next turn, prevent all damage done to this Pokémon by attacks if that damage is 40 or less."
+      },
+      {
+        "nameJa": "いわころがり",
+        "nameEn": "Rolling Rocks",
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "convertedEnergyCost": 2,
+        "damage": "30",
+        "textJa": "",
+        "textEn": ""
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ],
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "regulationMark": "I",
+    "rarity": "Illustration Rare",
+    "rarityJa": "AR",
+    "artist": "",
+    "nationalPokedexNumber": null,
+    "imageJa": "images/sets/bwwf/jp/125.jpg",
+    "imageEn": "images/sets/bwwf/en/125.jpg"
+  },
+  {
+    "id": "bwwf-126",
+    "setIdJa": "bwwf",
+    "setIdEn": "wht",
+    "numberJa": "126/086",
+    "numberEn": "128/86",
+    "nameJa": "ガントル",
     "nameEn": "Boldore",
     "supertype": "Pokémon",
     "subtypes": [
@@ -7160,18 +7222,18 @@
     "abilities": [],
     "attacks": [
       {
-        "nameJa": "かたくなる",
+        "nameJa": "うちおとす",
         "nameEn": "Smack Down",
         "cost": [
           "Fighting"
         ],
         "convertedEnergyCost": 1,
         "damage": "30+",
-        "textJa": "次の相手の番、このポケモンは「40」以下のワザのダメージを受けない。",
+        "textJa": "相手のバトルポケモンの抵抗力がタイプなら、50ダメージ追加。",
         "textEn": "If your opponent's Active Pokémon has Fighting Resistance, this attack does 50 more damage."
       },
       {
-        "nameJa": "いわころがり",
+        "nameJa": "パワージェム",
         "nameEn": "Power Gem",
         "cost": [
           "Fighting",
@@ -7201,16 +7263,16 @@
     "rarityJa": "AR",
     "artist": "",
     "nationalPokedexNumber": null,
-    "imageJa": "images/sets/bwwf/jp/125.jpg",
-    "imageEn": "images/sets/bwwf/en/125.jpg"
+    "imageJa": "images/sets/bwwf/jp/126.jpg",
+    "imageEn": "images/sets/bwwf/en/126.jpg"
   },
   {
-    "id": "bwwf-126",
+    "id": "bwwf-127",
     "setIdJa": "bwwf",
     "setIdEn": "wht",
-    "numberJa": "126/086",
+    "numberJa": "127/086",
     "numberEn": "129/86",
-    "nameJa": "ガントル",
+    "nameJa": "ギガイアス",
     "nameEn": "Gigalith",
     "supertype": "Pokémon",
     "subtypes": [
@@ -7224,18 +7286,18 @@
     "abilities": [],
     "attacks": [
       {
-        "nameJa": "うちおとす",
+        "nameJa": "リベンジキャノン",
         "nameEn": "Vengeful Cannon",
         "cost": [
           "Fighting"
         ],
         "convertedEnergyCost": 1,
         "damage": "20×",
-        "textJa": "相手のバトルポケモンの抵抗力がタイプなら、50ダメージ追加。",
+        "textJa": "自分のベンチのポケモン全員にのっているダメカンの数×20ダメージ。",
         "textEn": "This attack does 20 damage for each damage counter on all of your Benched Fighting Pokémon."
       },
       {
-        "nameJa": "パワージェム",
+        "nameJa": "ヘビーインパクト",
         "nameEn": "Heavy Impact",
         "cost": [
           "Fighting",
@@ -7265,66 +7327,6 @@
     "rarityJa": "AR",
     "artist": "",
     "nationalPokedexNumber": null,
-    "imageJa": "images/sets/bwwf/jp/126.jpg",
-    "imageEn": "images/sets/bwwf/en/126.jpg"
-  },
-  {
-    "id": "bwwf-127",
-    "setIdJa": "bwwf",
-    "setIdEn": "wht",
-    "numberJa": "127/086",
-    "numberEn": "130/86",
-    "nameJa": "ギガイアス",
-    "nameEn": "Sawk",
-    "supertype": "Pokémon",
-    "subtypes": [
-      "Basic"
-    ],
-    "types": [
-      "Fighting"
-    ],
-    "hp": "110",
-    "evolvesFrom": null,
-    "abilities": [],
-    "attacks": [
-      {
-        "nameJa": "リベンジキャノン",
-        "nameEn": "Elbow Strike",
-        "cost": [
-          "Fighting"
-        ],
-        "convertedEnergyCost": 1,
-        "damage": "30",
-        "textJa": "自分のベンチのポケモン全員にのっているダメカンの数×20ダメージ。",
-        "textEn": ""
-      },
-      {
-        "nameJa": "ヘビーインパクト",
-        "nameEn": "Rising Chop",
-        "cost": [
-          "Fighting"
-        ],
-        "convertedEnergyCost": 1,
-        "damage": "90",
-        "textJa": "",
-        "textEn": "If your opponent's Active Pokémon isn't a Pokémon ex, this attack does nothing. This attack's damage isn't affected by Weakness or Resistance."
-      }
-    ],
-    "weaknesses": [
-      {
-        "type": "Psychic",
-        "value": "×2"
-      }
-    ],
-    "resistances": [],
-    "retreatCost": [
-      "Colorless"
-    ],
-    "regulationMark": "I",
-    "rarity": "Illustration Rare",
-    "rarityJa": "AR",
-    "artist": "",
-    "nationalPokedexNumber": null,
     "imageJa": "images/sets/bwwf/jp/127.jpg",
     "imageEn": "images/sets/bwwf/en/127.jpg"
   },
@@ -7333,7 +7335,7 @@
     "setIdJa": "bwwf",
     "setIdEn": "wht",
     "numberJa": "128/086",
-    "numberEn": null,
+    "numberEn": "130/86",
     "nameJa": "ダゲキ",
     "nameEn": "Sawk",
     "supertype": "Pokémon",
@@ -9234,7 +9236,7 @@
     "resistances": [],
     "retreatCost": [],
     "regulationMark": "I",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "",
     "nationalPokedexNumber": null,
@@ -9299,7 +9301,7 @@
       "Colorless"
     ],
     "regulationMark": "I",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "",
     "nationalPokedexNumber": null,
@@ -9364,7 +9366,7 @@
       "Colorless"
     ],
     "regulationMark": "I",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "",
     "nationalPokedexNumber": null,
@@ -9429,7 +9431,7 @@
       "Colorless"
     ],
     "regulationMark": "I",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "",
     "nationalPokedexNumber": null,
@@ -9492,7 +9494,7 @@
       "Colorless"
     ],
     "regulationMark": "I",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "",
     "nationalPokedexNumber": null,
@@ -9552,7 +9554,7 @@
       "Colorless"
     ],
     "regulationMark": "I",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "",
     "nationalPokedexNumber": null,
@@ -10079,7 +10081,7 @@
     ],
     "regulationMark": "I",
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "BWR",
     "artist": "",
     "nationalPokedexNumber": null,
     "imageJa": "images/sets/bwwf/jp/174.jpg",

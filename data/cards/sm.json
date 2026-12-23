@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "id": "sm-1",
     "setIdJa": "sm",
@@ -6182,7 +6182,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 1012,
@@ -6246,7 +6246,7 @@
     "resistances": [],
     "retreatCost": [],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 815,
@@ -6311,7 +6311,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 131,
@@ -6376,7 +6376,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 596,
@@ -6435,7 +6435,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "PLANETA Mochizuki",
     "nationalPokedexNumber": 927,
@@ -6499,7 +6499,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "PLANETA Yamashita",
     "nationalPokedexNumber": 308,
@@ -6567,7 +6567,7 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "PLANETA Mochizuki",
     "nationalPokedexNumber": 952,
@@ -6577,9 +6577,9 @@
   {
     "id": "sm-122",
     "setIdJa": "sm",
-    "setIdEn": "scr",
+    "setIdEn": null,
     "numberJa": "122/102",
-    "numberEn": "173/142",
+    "numberEn": null,
     "nameJa": "テラパゴスex",
     "nameEn": "Terapagos ex",
     "supertype": "Pokémon",
@@ -6633,12 +6633,12 @@
       "Colorless"
     ],
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 1024,
     "imageJa": "images/sets/sm/jp/122.jpg",
-    "imageEn": "images/sets/sm/en/122.jpg"
+    "imageEn": null
   },
   {
     "id": "sm-123",
@@ -6655,7 +6655,7 @@
     "textJa": "自分の山札から、それぞれちがうタイプの基本エネルギーを2枚まで選び、相手に見せて、どちらか1枚を手札に加え、残りのエネルギーを自分のポケモンにつける。そして山札を切る。",
     "textEn": "Search your deck for up to 2 Basic Energy cards of different types, reveal them, and put 1 of them into your hand. Attach the other to 1 of your Pokémon. Then, shuffle your deck.",
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "GIDORA",
     "imageJa": "images/sets/sm/jp/123.jpg",
@@ -6676,7 +6676,7 @@
     "textJa": "自分の手札をすべて山札にもどして切る。その後、山札を4枚引く。相手のサイドの残り枚数が3枚以下なら、引く枚数は8枚になる。",
     "textEn": "Shuffle your hand into your deck. Then, draw 4 cards. If your opponent has 3 or fewer Prize cards remaining, draw 8 cards instead.",
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "Sanosuke Sakuma",
     "imageJa": "images/sets/sm/jp/124.jpg",
@@ -6697,7 +6697,7 @@
     "textJa": "自分の手札を2枚選び、好きな順番に入れ替えて、山札の下にもどす。その後、山札を4枚引く。（自分の手札を2枚もどせないなら、このカードは使えない。）",
     "textEn": "Put 2 cards from your hand on the bottom of your deck in any order. If you put 2 cards on the bottom of your deck in this way, draw 4 cards. (If you can't put 2 cards from your hand on the bottom of your deck, you can't use this card.)",
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "Hideki Ishikawa",
     "imageJa": "images/sets/sm/jp/125.jpg",
@@ -6718,7 +6718,7 @@
     "textJa": "このカードは、相手のサイドの残り枚数が2枚のときにしか使えない。この番、自分の「テラスタル」のポケモンが使うワザのダメージで、相手のバトルポケモンがきぜつしたなら、サイドを1枚多くとる。",
     "textEn": "You can use this card only if your opponent has exactly 2 Prize cards remaining. During this turn, if your opponent's Active Pokémon is Knocked Out by damage from an attack used by your Tera Pokémon, take 1 more Prize card.",
     "regulationMark": "H",
-    "rarity": "Special Illustration Rare",
+    "rarity": "Ultra Rare",
     "rarityJa": "SR",
     "artist": "Naoki Saito",
     "imageJa": "images/sets/sm/jp/126.jpg",
@@ -7076,7 +7076,7 @@
     ],
     "regulationMark": "H",
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "UR",
     "artist": "5ban Graphics",
     "nationalPokedexNumber": 1024,
     "imageJa": "images/sets/sm/jp/133.jpg",
@@ -7103,7 +7103,7 @@
     "retreatCost": [],
     "regulationMark": "H",
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "UR",
     "artist": "Toyste Beach",
     "nationalPokedexNumber": null,
     "textJa": "このカードをつけているたねポケモンの最大HPは「50」多くなる。",
@@ -7127,7 +7127,7 @@
     "textEn": "Each player who has any Tera Pokémon in play can have up to 8 Pokémon on their Bench. If a player no longer has any Tera Pokémon in play, that player discards Pokémon from their Bench until they have 5. When this card leaves play, both players discard Pokémon from their Bench until they have 5, and the player who played this card discards first.",
     "regulationMark": "H",
     "rarity": "Hyper Rare",
-    "rarityJa": "MUR",
+    "rarityJa": "UR",
     "artist": "MARINA Chikazawa",
     "imageJa": "images/sets/sm/jp/135.jpg",
     "imageEn": "images/sets/sm/en/135.jpg"

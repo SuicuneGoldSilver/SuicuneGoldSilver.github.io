@@ -66,7 +66,7 @@
             "Grass"
         ],
         "hp": 110,
-        "evolvesFrom": "フシギダネ",
+        "evolvesFrom": "Bulbasaur",
         "abilities": [],
         "attacks": [
             {
@@ -120,7 +120,7 @@
             "Grass"
         ],
         "hp": 380,
-        "evolvesFrom": "フシギソウ",
+        "evolvesFrom": "Ivysaur",
         "abilities": [
             {
                 "nameJa": "ソーラートランス",
@@ -233,7 +233,7 @@
             "Grass"
         ],
         "hp": 140,
-        "evolvesFrom": "タマタマ",
+        "evolvesFrom": "Exeggcute",
         "abilities": [],
         "attacks": [
             {
@@ -420,7 +420,7 @@
             "Grass"
         ],
         "hp": 100,
-        "evolvesFrom": "タネボー",
+        "evolvesFrom": "Seedot",
         "abilities": [],
         "attacks": [
             {
@@ -483,7 +483,7 @@
             "Grass"
         ],
         "hp": 160,
-        "evolvesFrom": "コノハナ",
+        "evolvesFrom": "Nuzleaf",
         "abilities": [],
         "attacks": [
             {
@@ -608,7 +608,7 @@
             "Fire"
         ],
         "hp": 120,
-        "evolvesFrom": "ロコン",
+        "evolvesFrom": "Vulpix",
         "abilities": [],
         "attacks": [
             {
@@ -735,7 +735,7 @@
             "Fire"
         ],
         "hp": 340,
-        "evolvesFrom": "ドンメル",
+        "evolvesFrom": "Numel",
         "abilities": [],
         "attacks": [
             {
@@ -916,7 +916,7 @@
             "Fire"
         ],
         "hp": 100,
-        "evolvesFrom": "ヒバニー",
+        "evolvesFrom": "Scorbunny",
         "abilities": [],
         "attacks": [
             {
@@ -966,7 +966,7 @@
             "Fire"
         ],
         "hp": 160,
-        "evolvesFrom": "ラビフット",
+        "evolvesFrom": "Raboot",
         "abilities": [
             {
                 "nameJa": "しゅんぱつりょく",
@@ -1202,7 +1202,7 @@
             "Fighting"
         ],
         "hp": 120,
-        "evolvesFrom": "サンド",
+        "evolvesFrom": "Sandshrew",
         "abilities": [],
         "attacks": [
             {
@@ -1445,7 +1445,7 @@
             "Fighting"
         ],
         "hp": 150,
-        "evolvesFrom": "マクノシタ",
+        "evolvesFrom": "Makuhita",
         "abilities": [
             {
                 "nameJa": "どすこいキャッチャー",
@@ -1666,7 +1666,7 @@
             "Fighting"
         ],
         "hp": 340,
-        "evolvesFrom": "リオル",
+        "evolvesFrom": "Riolu",
         "abilities": [],
         "attacks": [
             {
@@ -1779,7 +1779,7 @@
             "Fighting"
         ],
         "hp": 130,
-        "evolvesFrom": "グレッグル",
+        "evolvesFrom": "Croagunk",
         "abilities": [],
         "attacks": [
             {
@@ -1995,7 +1995,7 @@
             "Fighting"
         ],
         "hp": 110,
-        "evolvesFrom": "コジオ",
+        "evolvesFrom": "Nacli",
         "abilities": [],
         "attacks": [
             {
@@ -2048,7 +2048,7 @@
             "Fighting"
         ],
         "hp": 180,
-        "evolvesFrom": "ジオヅム",
+        "evolvesFrom": "Naclstack",
         "abilities": [
             {
                 "nameJa": "ちからのしお",
@@ -2110,7 +2110,7 @@
             "Darkness"
         ],
         "hp": 130,
-        "evolvesFrom": "ヘイガニ",
+        "evolvesFrom": "Corphish",
         "abilities": [],
         "attacks": [
             {
@@ -2414,7 +2414,7 @@
             "Darkness"
         ],
         "hp": 120,
-        "evolvesFrom": "クスネ",
+        "evolvesFrom": "Nickit",
         "abilities": [],
         "attacks": [
             {
@@ -2527,7 +2527,7 @@
             "Darkness"
         ],
         "hp": 100,
-        "evolvesFrom": "シルシュルー",
+        "evolvesFrom": "Shroodle",
         "abilities": [],
         "attacks": [
             {
@@ -2578,7 +2578,7 @@
             "Metal"
         ],
         "hp": 200,
-        "evolvesFrom": "イワーク",
+        "evolvesFrom": "Onix",
         "abilities": [],
         "attacks": [
             {
@@ -2846,7 +2846,7 @@
             "Metal"
         ],
         "hp": 90,
-        "evolvesFrom": "カヌチャン",
+        "evolvesFrom": "Tinkatink",
         "abilities": [
             {
                 "nameJa": "でたとこハンマー",
@@ -2909,7 +2909,7 @@
             "Metal"
         ],
         "hp": 160,
-        "evolvesFrom": "ナカヌチャン",
+        "evolvesFrom": "Tinkatuff",
         "abilities": [],
         "attacks": [
             {
@@ -2965,7 +2965,7 @@
             "Metal"
         ],
         "hp": 130,
-        "evolvesFrom": "コレクレー",
+        "evolvesFrom": "Gimmighoul",
         "abilities": [],
         "attacks": [
             {
@@ -3089,7 +3089,7 @@
             "Colorless"
         ],
         "hp": 100,
-        "evolvesFrom": "オニスズメ",
+        "evolvesFrom": "Spearow",
         "abilities": [],
         "attacks": [
             {
@@ -3271,7 +3271,7 @@
             "Colorless"
         ],
         "hp": 100,
-        "evolvesFrom": "ヤングース",
+        "evolvesFrom": "Yungoos",
         "abilities": [
             {
                 "nameJa": "しょうこあつめ",
@@ -3597,7 +3597,7 @@
             "Grass"
         ],
         "hp": 110,
-        "evolvesFrom": "フシギダネ",
+        "evolvesFrom": "Bulbasaur",
         "abilities": [],
         "attacks": [
             {
@@ -3650,7 +3650,7 @@
             "Grass"
         ],
         "hp": 140,
-        "evolvesFrom": "タマタマ",
+        "evolvesFrom": "Exeggcute",
         "abilities": [],
         "attacks": [
             {
@@ -3878,7 +3878,7 @@
             "Fighting"
         ],
         "hp": 180,
-        "evolvesFrom": "ジオヅム",
+        "evolvesFrom": "Naclstack",
         "abilities": [
             {
                 "nameJa": "ちからのしお",
@@ -4048,7 +4048,7 @@
             "Metal"
         ],
         "hp": 200,
-        "evolvesFrom": "イワーク",
+        "evolvesFrom": "Onix",
         "abilities": [],
         "attacks": [
             {
@@ -4176,7 +4176,7 @@
             "Colorless"
         ],
         "hp": 100,
-        "evolvesFrom": "ヤングース",
+        "evolvesFrom": "Yungoos",
         "abilities": [
             {
                 "nameJa": "しょうこあつめ",
@@ -4235,7 +4235,7 @@
             "Grass"
         ],
         "hp": 380,
-        "evolvesFrom": "フシギソウ",
+        "evolvesFrom": "Ivysaur",
         "abilities": [
             {
                 "nameJa": "ソーラートランス",
@@ -4274,7 +4274,7 @@
             "Colorless"
         ],
         "regulationMark": null,
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "5ban Graphics",
         "nationalPokedexNumber": null,
@@ -4299,7 +4299,7 @@
             "Fire"
         ],
         "hp": 340,
-        "evolvesFrom": "ドンメル",
+        "evolvesFrom": "Numel",
         "abilities": [],
         "attacks": [
             {
@@ -4342,7 +4342,7 @@
             "Colorless"
         ],
         "regulationMark": null,
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "5ban Graphics",
         "nationalPokedexNumber": null,
@@ -4367,7 +4367,7 @@
             "Fighting"
         ],
         "hp": 340,
-        "evolvesFrom": "リオル",
+        "evolvesFrom": "Riolu",
         "abilities": [],
         "attacks": [
             {
@@ -4406,7 +4406,7 @@
             "Colorless"
         ],
         "regulationMark": null,
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "takuyoa",
         "nationalPokedexNumber": null,
@@ -4472,7 +4472,7 @@
             "Colorless"
         ],
         "regulationMark": null,
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "aky CG Works",
         "nationalPokedexNumber": null,
@@ -4543,7 +4543,7 @@
             "Colorless"
         ],
         "regulationMark": null,
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "aky CG Works",
         "nationalPokedexNumber": null,
@@ -4572,7 +4572,7 @@
         "resistances": [],
         "retreatCost": [],
         "regulationMark": null,
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "Toyste Beach",
         "nationalPokedexNumber": null,
@@ -4603,7 +4603,7 @@
         "resistances": [],
         "retreatCost": [],
         "regulationMark": null,
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "Toyste Beach",
         "nationalPokedexNumber": null,
@@ -4633,7 +4633,7 @@
         "resistances": [],
         "retreatCost": [],
         "regulationMark": "H",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "Toyste Beach",
         "nationalPokedexNumber": null,
@@ -4662,7 +4662,7 @@
         "resistances": [],
         "retreatCost": [],
         "regulationMark": "I",
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "Studio Bora Inc.",
         "nationalPokedexNumber": null,
@@ -4692,7 +4692,7 @@
         "resistances": [],
         "retreatCost": [],
         "regulationMark": null,
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "Hideki Ishikowa",
         "nationalPokedexNumber": null,
@@ -4723,7 +4723,7 @@
         "resistances": [],
         "retreatCost": [],
         "regulationMark": null,
-        "rarity": "Special Illustration Rare",
+        "rarity": "Ultra Rare",
         "rarityJa": "SR",
         "artist": "Atsushi Furusawa",
         "nationalPokedexNumber": null,
@@ -4750,7 +4750,7 @@
             "Grass"
         ],
         "hp": 380,
-        "evolvesFrom": "フシギソウ",
+        "evolvesFrom": "Ivysaur",
         "abilities": [
             {
                 "nameJa": "ソーラートランス",
@@ -4814,7 +4814,7 @@
             "Fighting"
         ],
         "hp": 340,
-        "evolvesFrom": "リオル",
+        "evolvesFrom": "Riolu",
         "abilities": [],
         "attacks": [
             {
@@ -4992,7 +4992,7 @@
     {
         "id": "mb-92",
         "setIdJa": "mb",
-        "setIdEn": "megaevolution",
+        "setIdEn": "meg",
         "numberJa": "092/063",
         "numberEn": "188/132",
         "nameJa": "メガルカリオex",
@@ -5006,7 +5006,7 @@
             "Fighting"
         ],
         "hp": 340,
-        "evolvesFrom": "リオル",
+        "evolvesFrom": "Riolu",
         "abilities": [],
         "attacks": [
             {
@@ -5045,7 +5045,7 @@
             "Colorless"
         ],
         "regulationMark": null,
-        "rarity": "Hyper Rare",
+        "rarity": "Mega Hyper Rare",
         "rarityJa": "MUR",
         "artist": "5ban Graphics",
         "nationalPokedexNumber": null,
